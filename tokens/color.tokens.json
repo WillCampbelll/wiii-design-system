@@ -1,0 +1,3483 @@
+{
+  "$extensions": {
+    "figma-console-mcp": {
+      "exportedAt": "2026-10-21T19:32:19.609Z",
+      "figmaFileKey": "nLTB84OEykCTgWvhiVxRl3",
+      "mcpVersion": "1.40.9"
+    }
+  },
+  "color": {
+    "$extensions": {
+      "figma-console-mcp": {
+        "figmaCollectionId": "VariableCollectionId:53:8",
+        "originalName": "Color"
+      }
+    },
+    "Background": {
+      "Brand": {
+        "Primary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{brand-theme.Brand Theme BG.Primary Dark}"
+                },
+                "Light": {
+                  "reference": "{brand-theme.Brand Theme BG.Primary Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{brand-theme.Brand Theme BG.Primary Dark}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:59:108"
+            }
+          },
+          "$type": "color",
+          "$value": "{brand-theme.Brand Theme BG.Primary Light}"
+        },
+        "Primary Hover": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{brand-theme.Brand Theme BG.Primary Dark Hover}"
+                },
+                "Light": {
+                  "reference": "{brand-theme.Brand Theme BG.Primary Light Hover}"
+                }
+              },
+              "modes": {
+                "Dark": "{brand-theme.Brand Theme BG.Primary Dark Hover}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:59:109"
+            }
+          },
+          "$type": "color",
+          "$value": "{brand-theme.Brand Theme BG.Primary Light Hover}"
+        },
+        "Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{brand-theme.Brand Theme BG.Secondary Dark}"
+                },
+                "Light": {
+                  "reference": "{brand-theme.Brand Theme BG.Secondary Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{brand-theme.Brand Theme BG.Secondary Dark}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:59:110"
+            }
+          },
+          "$type": "color",
+          "$value": "{brand-theme.Brand Theme BG.Secondary Light}"
+        },
+        "Secondary Hover": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{brand-theme.Brand Theme BG.Secondary Dark Hover}"
+                },
+                "Light": {
+                  "reference": "{brand-theme.Brand Theme BG.Secondary Light Hover}"
+                }
+              },
+              "modes": {
+                "Dark": "{brand-theme.Brand Theme BG.Secondary Dark Hover}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:59:111"
+            }
+          },
+          "$type": "color",
+          "$value": "{brand-theme.Brand Theme BG.Secondary Light Hover}"
+        },
+        "Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{brand-theme.Brand Theme BG.Tertiary Dark}"
+                },
+                "Light": {
+                  "reference": "{brand-theme.Brand Theme BG.Tertiary Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{brand-theme.Brand Theme BG.Tertiary Dark}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:59:112"
+            }
+          },
+          "$type": "color",
+          "$value": "{brand-theme.Brand Theme BG.Tertiary Light}"
+        },
+        "Tertiary Hover": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{brand-theme.Brand Theme BG.Tertiary Dark Hover}"
+                },
+                "Light": {
+                  "reference": "{brand-theme.Brand Theme BG.Tertiary Light Hover}"
+                }
+              },
+              "modes": {
+                "Dark": "{brand-theme.Brand Theme BG.Tertiary Dark Hover}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:59:113"
+            }
+          },
+          "$type": "color",
+          "$value": "{brand-theme.Brand Theme BG.Tertiary Light Hover}"
+        }
+      },
+      "Danger": {
+        "Primary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Red.600}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Red.600}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Red.600}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:82:59"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Red.600}"
+        },
+        "Primary Hover": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Red.700}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Red.700}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Red.700}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:82:60"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Red.700}"
+        },
+        "Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Red.800}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Red.200}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Red.800}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:82:61"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Red.200}"
+        },
+        "Secondary Hover": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Red.700}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Red.300}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Red.700}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:82:62"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Red.300}"
+        },
+        "Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Red.900}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Red.50}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Red.900}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:82:63"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Red.50}"
+        },
+        "Tertiary Hover": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Red.800}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Red.100}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Red.800}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:82:64"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Red.100}"
+        }
+      },
+      "Default": {
+        "Ghost Hover": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.50 Transparent}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.950 Transparent}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.50 Transparent}"
+              },
+              "primaryMode": "Light",
+              "variableId": "VariableID:303:80723"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.950 Transparent}"
+        },
+        "Inverted": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Base.White}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.900}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Base.White}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:84:32"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.900}"
+        },
+        "Inverted Hover": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.200}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.700}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.200}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:220:1741"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.700}"
+        },
+        "Primary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.900}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Base.White}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.900}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:56:19"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Base.White}"
+        },
+        "Primary Hover": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.700}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.200}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.700}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:57:20"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.200}"
+        },
+        "Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.800}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.100}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.800}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:57:21"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.100}"
+        },
+        "Secondary Hover": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.600}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.300}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.600}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:57:22"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.300}"
+        },
+        "Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.700}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.200}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.700}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:57:23"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.200}"
+        },
+        "Tertiary Hover": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.600}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.400}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.600}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:57:24"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.400}"
+        }
+      },
+      "Disabled": {
+        "Default": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.700}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.300}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.700}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:84:33"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.300}"
+        }
+      },
+      "Success": {
+        "Primary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Green.500}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Green.500}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Green.500}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:82:41"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Green.500}"
+        },
+        "Primary Hover": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Green.600}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Green.600}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Green.600}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:82:42"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Green.600}"
+        },
+        "Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Green.800}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Green.200}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Green.800}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:82:43"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Green.200}"
+        },
+        "Secondary Hover": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Green.700}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Green.300}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Green.700}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:82:44"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Green.300}"
+        },
+        "Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Green.900}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Green.50}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Green.900}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:82:45"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Green.50}"
+        },
+        "Tertiary Hover": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Green.800}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Green.100}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Green.800}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:82:46"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Green.100}"
+        }
+      },
+      "Warning": {
+        "Primary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Yellow.400}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Yellow.400}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Yellow.400}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:82:50"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Yellow.400}"
+        },
+        "Primary Hover": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Yellow.300}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Yellow.500}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Yellow.300}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:82:51"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Yellow.500}"
+        },
+        "Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Yellow.700}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Yellow.200}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Yellow.700}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:82:52"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Yellow.200}"
+        },
+        "Secondary Hover": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Yellow.600}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Yellow.300}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Yellow.600}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:82:53"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Yellow.300}"
+        },
+        "Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Yellow.800}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Yellow.50}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Yellow.800}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:82:54"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Yellow.50}"
+        },
+        "Tertiary Hover": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Yellow.700}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Yellow.100}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Yellow.700}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "variableId": "VariableID:82:55"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Yellow.100}"
+        }
+      }
+    },
+    "Border": {
+      "Brand": {
+        "Primary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{brand-theme.Brand Theme FG.Primary Dark}"
+                },
+                "Light": {
+                  "reference": "{brand-theme.Brand Theme FG.Primary Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{brand-theme.Brand Theme FG.Primary Dark}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:142:108"
+            }
+          },
+          "$type": "color",
+          "$value": "{brand-theme.Brand Theme FG.Primary Light}"
+        },
+        "Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{brand-theme.Brand Theme FG.Secondary Dark}"
+                },
+                "Light": {
+                  "reference": "{brand-theme.Brand Theme FG.Secondary Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{brand-theme.Brand Theme FG.Secondary Dark}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:142:126"
+            }
+          },
+          "$type": "color",
+          "$value": "{brand-theme.Brand Theme FG.Secondary Light}"
+        },
+        "Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{brand-theme.Brand Theme FG.Tertiary Dark}"
+                },
+                "Light": {
+                  "reference": "{brand-theme.Brand Theme FG.Tertiary Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{brand-theme.Brand Theme FG.Tertiary Dark}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:142:118"
+            }
+          },
+          "$type": "color",
+          "$value": "{brand-theme.Brand Theme FG.Tertiary Light}"
+        }
+      },
+      "Danger": {
+        "Primary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Red.500}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Red.600}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Red.500}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:142:113"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Red.600}"
+        },
+        "Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Red.400}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Red.500}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Red.400}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:142:112"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Red.500}"
+        },
+        "Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Red.500}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Red.400}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Red.500}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:142:111"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Red.400}"
+        }
+      },
+      "Default": {
+        "Primary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.600}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.300}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.600}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:142:122"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.300}"
+        },
+        "Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.500}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.400}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.500}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:142:120"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.400}"
+        },
+        "Strong": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.50}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.900}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.50}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:243:411"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.900}"
+        },
+        "Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.400}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.600}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.400}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:142:125"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.600}"
+        }
+      },
+      "Disabled": {
+        "Default": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.600}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.400}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.600}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:142:110"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.400}"
+        }
+      },
+      "Success": {
+        "Primary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Green.300}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Green.800}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Green.300}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:142:119"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Green.800}"
+        },
+        "Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Green.400}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Green.600}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Green.400}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:142:123"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Green.600}"
+        },
+        "Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Green.600}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Green.500}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Green.600}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:142:115"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Green.500}"
+        }
+      },
+      "Warning": {
+        "Primary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Yellow.200}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Yellow.900}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Yellow.200}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:142:124"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Yellow.900}"
+        },
+        "Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Yellow.400}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Yellow.700}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Yellow.400}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:142:117"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Yellow.700}"
+        },
+        "Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Yellow.600}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Yellow.600}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Yellow.600}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:142:116"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Yellow.600}"
+        }
+      }
+    },
+    "Chip": {
+      "Outlined": {
+        "Border": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{chip-colors.Outlined.Border Dark}"
+                },
+                "Light": {
+                  "reference": "{chip-colors.Outlined.Border Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{chip-colors.Outlined.Border Dark}"
+              },
+              "primaryMode": "Light",
+              "variableId": "VariableID:1144:30462"
+            }
+          },
+          "$type": "color",
+          "$value": "{chip-colors.Outlined.Border Light}"
+        },
+        "Icon": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{chip-colors.Outlined.Icon Dark}"
+                },
+                "Light": {
+                  "reference": "{chip-colors.Outlined.Icon Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{chip-colors.Outlined.Icon Dark}"
+              },
+              "primaryMode": "Light",
+              "variableId": "VariableID:1144:30461"
+            }
+          },
+          "$type": "color",
+          "$value": "{chip-colors.Outlined.Icon Light}"
+        },
+        "Text": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{chip-colors.Outlined.Text Dark}"
+                },
+                "Light": {
+                  "reference": "{chip-colors.Outlined.Text Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{chip-colors.Outlined.Text Dark}"
+              },
+              "primaryMode": "Light",
+              "variableId": "VariableID:1144:30460"
+            }
+          },
+          "$type": "color",
+          "$value": "{chip-colors.Outlined.Text Light}"
+        }
+      },
+      "Tint": {
+        "BG": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{chip-colors.Tint.BG Dark}"
+                },
+                "Light": {
+                  "reference": "{chip-colors.Tint.BG Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{chip-colors.Tint.BG Dark}"
+              },
+              "primaryMode": "Light",
+              "variableId": "VariableID:1112:362679"
+            }
+          },
+          "$type": "color",
+          "$value": "{chip-colors.Tint.BG Light}"
+        },
+        "Border": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{chip-colors.Tint.Border Dark}"
+                },
+                "Light": {
+                  "reference": "{chip-colors.Tint.Border Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{chip-colors.Tint.Border Dark}"
+              },
+              "primaryMode": "Light",
+              "variableId": "VariableID:1112:362682"
+            }
+          },
+          "$type": "color",
+          "$value": "{chip-colors.Tint.Border Light}"
+        },
+        "Icon": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{chip-colors.Tint.Icon Dark}"
+                },
+                "Light": {
+                  "reference": "{chip-colors.Tint.Icon Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{chip-colors.Tint.Icon Dark}"
+              },
+              "primaryMode": "Light",
+              "variableId": "VariableID:1112:362681"
+            }
+          },
+          "$type": "color",
+          "$value": "{chip-colors.Tint.Icon Light}"
+        },
+        "Text": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{chip-colors.Tint.Text Dark}"
+                },
+                "Light": {
+                  "reference": "{chip-colors.Tint.Text Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{chip-colors.Tint.Text Dark}"
+              },
+              "primaryMode": "Light",
+              "variableId": "VariableID:1112:362680"
+            }
+          },
+          "$type": "color",
+          "$value": "{chip-colors.Tint.Text Light}"
+        }
+      }
+    },
+    "Icon": {
+      "Brand": {
+        "On Brand": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{brand-theme.Brand Theme FG.On Primary Dark}"
+                },
+                "Light": {
+                  "reference": "{brand-theme.Brand Theme FG.On Primary Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{brand-theme.Brand Theme FG.On Primary Dark}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:38"
+            }
+          },
+          "$type": "color",
+          "$value": "{brand-theme.Brand Theme FG.On Primary Light}"
+        },
+        "On Brand Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{brand-theme.Brand Theme FG.On Secondary Dark}"
+                },
+                "Light": {
+                  "reference": "{brand-theme.Brand Theme FG.On Secondary Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{brand-theme.Brand Theme FG.On Secondary Dark}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:39"
+            }
+          },
+          "$type": "color",
+          "$value": "{brand-theme.Brand Theme FG.On Secondary Light}"
+        },
+        "On Brand Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{brand-theme.Brand Theme FG.On Tertiary Dark}"
+                },
+                "Light": {
+                  "reference": "{brand-theme.Brand Theme FG.On Tertiary Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{brand-theme.Brand Theme FG.On Tertiary Dark}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:40"
+            }
+          },
+          "$type": "color",
+          "$value": "{brand-theme.Brand Theme FG.On Tertiary Light}"
+        },
+        "Primary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{brand-theme.Brand Theme FG.Primary Dark}"
+                },
+                "Light": {
+                  "reference": "{brand-theme.Brand Theme FG.Primary Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{brand-theme.Brand Theme FG.Primary Dark}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:35"
+            }
+          },
+          "$type": "color",
+          "$value": "{brand-theme.Brand Theme FG.Primary Light}"
+        },
+        "Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{brand-theme.Brand Theme FG.Secondary Dark}"
+                },
+                "Light": {
+                  "reference": "{brand-theme.Brand Theme FG.Secondary Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{brand-theme.Brand Theme FG.Secondary Dark}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:36"
+            }
+          },
+          "$type": "color",
+          "$value": "{brand-theme.Brand Theme FG.Secondary Light}"
+        },
+        "Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{brand-theme.Brand Theme FG.Tertiary Dark}"
+                },
+                "Light": {
+                  "reference": "{brand-theme.Brand Theme FG.Tertiary Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{brand-theme.Brand Theme FG.Tertiary Dark}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:37"
+            }
+          },
+          "$type": "color",
+          "$value": "{brand-theme.Brand Theme FG.Tertiary Light}"
+        }
+      },
+      "Danger": {
+        "On Danger": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.50}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.50}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.50}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:56"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.50}"
+        },
+        "On Danger Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Red.100}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Red.700}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Red.100}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:57"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Red.700}"
+        },
+        "On Danger Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Red.100}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Red.700}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Red.100}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:58"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Red.700}"
+        },
+        "Primary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Red.500}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Red.600}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Red.500}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:53"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Red.600}"
+        },
+        "Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Red.400}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Red.500}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Red.400}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:54"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Red.500}"
+        },
+        "Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Red.500}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Red.400}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Red.500}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:55"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Red.400}"
+        }
+      },
+      "Default": {
+        "Inverted": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.900}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.50}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.900}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:214:1301"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.50}"
+        },
+        "Primary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.50}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.900}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.50}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:32"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.900}"
+        },
+        "Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.200}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.700}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.200}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:33"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.700}"
+        },
+        "Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.400}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.500}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.400}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:34"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.500}"
+        }
+      },
+      "Disabled": {
+        "Default": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.400}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.400}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.400}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:59"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.400}"
+        },
+        "On Disabled": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.500}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.400}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.500}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:62"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.400}"
+        }
+      },
+      "Static": {
+        "Black": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.900}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.900}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.900}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:61"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.900}"
+        },
+        "White": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.50}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.50}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.50}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:60"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.50}"
+        }
+      },
+      "Success": {
+        "On Success": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Green.950}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Green.950}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Green.950}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:44"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Green.950}"
+        },
+        "On Success Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Green.100}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Green.800}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Green.100}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:45"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Green.800}"
+        },
+        "On Success Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Green.100}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Green.800}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Green.100}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:46"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Green.800}"
+        },
+        "Primary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Green.300}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Green.800}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Green.300}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:41"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Green.800}"
+        },
+        "Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Green.400}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Green.600}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Green.400}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:42"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Green.600}"
+        },
+        "Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Green.600}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Green.500}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Green.600}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:43"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Green.500}"
+        }
+      },
+      "Warning": {
+        "On Warning": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Yellow.950}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Yellow.950}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Yellow.950}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:50"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Yellow.950}"
+        },
+        "On Warning Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Yellow.100}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Yellow.800}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Yellow.100}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:51"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Yellow.800}"
+        },
+        "On Warning Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Yellow.100}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Yellow.800}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Yellow.100}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:52"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Yellow.800}"
+        },
+        "Primary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Yellow.200}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Yellow.900}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Yellow.200}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:47"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Yellow.900}"
+        },
+        "Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Yellow.400}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Yellow.700}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Yellow.400}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:48"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Yellow.700}"
+        },
+        "Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Yellow.600}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Yellow.600}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Yellow.600}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "variableId": "VariableID:143:49"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Yellow.600}"
+        }
+      }
+    },
+    "Text": {
+      "Brand": {
+        "On Brand": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{brand-theme.Brand Theme FG.On Primary Dark}"
+                },
+                "Light": {
+                  "reference": "{brand-theme.Brand Theme FG.On Primary Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{brand-theme.Brand Theme FG.On Primary Dark}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:176"
+            }
+          },
+          "$type": "color",
+          "$value": "{brand-theme.Brand Theme FG.On Primary Light}"
+        },
+        "On Brand Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{brand-theme.Brand Theme FG.On Secondary Dark}"
+                },
+                "Light": {
+                  "reference": "{brand-theme.Brand Theme FG.On Secondary Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{brand-theme.Brand Theme FG.On Secondary Dark}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:173"
+            }
+          },
+          "$type": "color",
+          "$value": "{brand-theme.Brand Theme FG.On Secondary Light}"
+        },
+        "On Brand Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{brand-theme.Brand Theme FG.On Tertiary Dark}"
+                },
+                "Light": {
+                  "reference": "{brand-theme.Brand Theme FG.On Tertiary Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{brand-theme.Brand Theme FG.On Tertiary Dark}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:181"
+            }
+          },
+          "$type": "color",
+          "$value": "{brand-theme.Brand Theme FG.On Tertiary Light}"
+        },
+        "Primary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{brand-theme.Brand Theme FG.Primary Dark}"
+                },
+                "Light": {
+                  "reference": "{brand-theme.Brand Theme FG.Primary Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{brand-theme.Brand Theme FG.Primary Dark}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:171"
+            }
+          },
+          "$type": "color",
+          "$value": "{brand-theme.Brand Theme FG.Primary Light}"
+        },
+        "Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{brand-theme.Brand Theme FG.Secondary Dark}"
+                },
+                "Light": {
+                  "reference": "{brand-theme.Brand Theme FG.Secondary Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{brand-theme.Brand Theme FG.Secondary Dark}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:177"
+            }
+          },
+          "$type": "color",
+          "$value": "{brand-theme.Brand Theme FG.Secondary Light}"
+        },
+        "Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{brand-theme.Brand Theme FG.Tertiary Dark}"
+                },
+                "Light": {
+                  "reference": "{brand-theme.Brand Theme FG.Tertiary Light}"
+                }
+              },
+              "modes": {
+                "Dark": "{brand-theme.Brand Theme FG.Tertiary Dark}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:164"
+            }
+          },
+          "$type": "color",
+          "$value": "{brand-theme.Brand Theme FG.Tertiary Light}"
+        }
+      },
+      "Danger": {
+        "On Danger": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.50}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.50}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.50}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:162"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.50}"
+        },
+        "On Danger Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Red.100}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Red.700}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Red.100}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:155"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Red.700}"
+        },
+        "On Danger Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Red.100}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Red.700}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Red.100}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:154"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Red.700}"
+        },
+        "Primary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Red.500}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Red.600}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Red.500}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:157"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Red.600}"
+        },
+        "Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Red.400}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Red.500}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Red.400}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:178"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Red.500}"
+        },
+        "Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Red.500}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Red.400}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Red.500}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:158"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Red.400}"
+        }
+      },
+      "Default": {
+        "Inverted": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.900}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.50}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.900}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:214:1300"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.50}"
+        },
+        "Primary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.50}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.900}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.50}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:175"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.900}"
+        },
+        "Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.200}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.700}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.200}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:172"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.700}"
+        },
+        "Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.400}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.500}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.400}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:159"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.500}"
+        }
+      },
+      "Disabled": {
+        "Default": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.400}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.400}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.400}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:168"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.400}"
+        },
+        "On Disabled": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.500}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.400}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.500}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:153"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.400}"
+        }
+      },
+      "Static": {
+        "Black": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.900}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.900}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.900}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:89:36"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.900}"
+        },
+        "White": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{neutrals-theme.Neutrals Theme.50}"
+                },
+                "Light": {
+                  "reference": "{neutrals-theme.Neutrals Theme.50}"
+                }
+              },
+              "modes": {
+                "Dark": "{neutrals-theme.Neutrals Theme.50}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:89:35"
+            }
+          },
+          "$type": "color",
+          "$value": "{neutrals-theme.Neutrals Theme.50}"
+        }
+      },
+      "Success": {
+        "On Success": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Green.950}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Green.950}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Green.950}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:183"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Green.950}"
+        },
+        "On Success Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Green.100}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Green.800}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Green.100}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:169"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Green.800}"
+        },
+        "On Success Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Green.100}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Green.800}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Green.100}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:180"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Green.800}"
+        },
+        "Primary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Green.300}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Green.800}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Green.300}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:184"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Green.800}"
+        },
+        "Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Green.400}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Green.600}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Green.400}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:179"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Green.600}"
+        },
+        "Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Green.600}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Green.500}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Green.600}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:170"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Green.500}"
+        }
+      },
+      "Warning": {
+        "On Warning": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Yellow.950}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Yellow.950}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Yellow.950}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:174"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Yellow.950}"
+        },
+        "On Warning Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Yellow.100}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Yellow.800}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Yellow.100}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:163"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Yellow.800}"
+        },
+        "On Warning Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Yellow.100}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Yellow.800}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Yellow.100}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:165"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Yellow.800}"
+        },
+        "Primary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Yellow.200}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Yellow.900}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Yellow.200}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:167"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Yellow.900}"
+        },
+        "Secondary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Yellow.400}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Yellow.700}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Yellow.400}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:166"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Yellow.700}"
+        },
+        "Tertiary": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "reference": "{primitives.Colors.Yellow.600}"
+                },
+                "Light": {
+                  "reference": "{primitives.Colors.Yellow.600}"
+                }
+              },
+              "modes": {
+                "Dark": "{primitives.Colors.Yellow.600}"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "TEXT_FILL"
+              ],
+              "variableId": "VariableID:84:160"
+            }
+          },
+          "$type": "color",
+          "$value": "{primitives.Colors.Yellow.600}"
+        }
+      }
+    }
+  }
+}

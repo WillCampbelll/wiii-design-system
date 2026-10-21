@@ -1,0 +1,115 @@
+{
+  "$extensions": {
+    "figma-console-mcp": {
+      "exportedAt": "2026-10-21T19:32:19.609Z",
+      "figmaFileKey": "nLTB84OEykCTgWvhiVxRl3",
+      "mcpVersion": "1.40.9"
+    }
+  },
+  "chip-text": {
+    "$extensions": {
+      "figma-console-mcp": {
+        "figmaCollectionId": "VariableCollectionId:806:11404",
+        "originalName": "Chip Text"
+      }
+    },
+    "Chip": {
+      "Font": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:806:11404",
+            "figmaResolvedType": "STRING",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Mono": {
+                "reference": "{primitives.Typography.Font Family.Mono}"
+              },
+              "Sans": {
+                "reference": "{primitives.Typography.Font Family.Sans}"
+              }
+            },
+            "modes": {
+              "Mono": "{primitives.Typography.Font Family.Mono}"
+            },
+            "primaryMode": "Sans",
+            "variableId": "VariableID:806:11408"
+          }
+        },
+        "$type": "string",
+        "$value": "{primitives.Typography.Font Family.Sans}"
+      },
+      "Line Height": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:806:11404",
+            "figmaResolvedType": "FLOAT",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Mono": {
+                "reference": "{typescale.Label.Line Height}"
+              },
+              "Sans": {
+                "reference": "{typescale.Label.Line Height}"
+              }
+            },
+            "modes": {
+              "Mono": "{typescale.Label.Line Height}"
+            },
+            "primaryMode": "Sans",
+            "variableId": "VariableID:806:11407"
+          }
+        },
+        "$type": "dimension",
+        "$value": "{typescale.Label.Line Height}"
+      },
+      "Size": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:806:11404",
+            "figmaResolvedType": "FLOAT",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Mono": {
+                "reference": "{typescale.Label.Size}"
+              },
+              "Sans": {
+                "reference": "{typescale.Label.Size}"
+              }
+            },
+            "modes": {
+              "Mono": "{typescale.Label.Size}"
+            },
+            "primaryMode": "Sans",
+            "variableId": "VariableID:806:11406"
+          }
+        },
+        "$type": "dimension",
+        "$value": "{typescale.Label.Size}"
+      },
+      "Weight": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:806:11404",
+            "figmaResolvedType": "STRING",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Mono": {
+                "reference": "{typescale.Label.Weight}"
+              },
+              "Sans": {
+                "reference": "{typescale.Label.Weight}"
+              }
+            },
+            "modes": {
+              "Mono": "{typescale.Label.Weight}"
+            },
+            "primaryMode": "Sans",
+            "variableId": "VariableID:806:11405"
+          }
+        },
+        "$type": "string",
+        "$value": "{typescale.Label.Weight}"
+      }
+    }
+  }
+}

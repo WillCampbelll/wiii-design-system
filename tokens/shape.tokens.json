@@ -1,0 +1,50 @@
+{
+  "$extensions": {
+    "figma-console-mcp": {
+      "exportedAt": "2026-10-21T19:32:19.609Z",
+      "figmaFileKey": "nLTB84OEykCTgWvhiVxRl3",
+      "mcpVersion": "1.40.9"
+    }
+  },
+  "shape": {
+    "$extensions": {
+      "figma-console-mcp": {
+        "figmaCollectionId": "VariableCollectionId:147:2",
+        "originalName": "Shape"
+      }
+    },
+    "Shape": {
+      "Corner Radius": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:147:2",
+            "figmaResolvedType": "FLOAT",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Circular": {
+                "reference": "{primitives.Corner Radius.Circular}"
+              },
+              "Round": {
+                "reference": "{roundness.Roundness.Corner Radius}"
+              },
+              "Square": {
+                "reference": "{primitives.Corner Radius.None}"
+              }
+            },
+            "modes": {
+              "Circular": "{primitives.Corner Radius.Circular}",
+              "Round": "{roundness.Roundness.Corner Radius}"
+            },
+            "primaryMode": "Square",
+            "scopes": [
+              "CORNER_RADIUS"
+            ],
+            "variableId": "VariableID:147:32"
+          }
+        },
+        "$type": "dimension",
+        "$value": "{primitives.Corner Radius.None}"
+      }
+    }
+  }
+}

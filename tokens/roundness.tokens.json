@@ -1,0 +1,51 @@
+{
+  "$extensions": {
+    "figma-console-mcp": {
+      "exportedAt": "2026-10-21T19:32:19.609Z",
+      "figmaFileKey": "nLTB84OEykCTgWvhiVxRl3",
+      "mcpVersion": "1.40.9"
+    }
+  },
+  "roundness": {
+    "$extensions": {
+      "figma-console-mcp": {
+        "figmaCollectionId": "VariableCollectionId:460:9820",
+        "originalName": "Roundness"
+      }
+    },
+    "Roundness": {
+      "Corner Radius": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:460:9820",
+            "figmaResolvedType": "FLOAT",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Large": {
+                "reference": "{primitives.Corner Radius.60}"
+              },
+              "Medium": {
+                "reference": "{primitives.Corner Radius.40}"
+              },
+              "Small": {
+                "reference": "{primitives.Corner Radius.20}"
+              },
+              "XLarge": {
+                "reference": "{primitives.Corner Radius.80}"
+              }
+            },
+            "modes": {
+              "Large": "{primitives.Corner Radius.60}",
+              "Medium": "{primitives.Corner Radius.40}",
+              "XLarge": "{primitives.Corner Radius.80}"
+            },
+            "primaryMode": "Small",
+            "variableId": "VariableID:460:9821"
+          }
+        },
+        "$type": "dimension",
+        "$value": "{primitives.Corner Radius.20}"
+      }
+    }
+  }
+}

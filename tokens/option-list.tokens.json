@@ -1,0 +1,49 @@
+{
+  "$extensions": {
+    "figma-console-mcp": {
+      "exportedAt": "2026-10-21T19:32:19.609Z",
+      "figmaFileKey": "nLTB84OEykCTgWvhiVxRl3",
+      "mcpVersion": "1.40.9"
+    }
+  },
+  "option-list": {
+    "$extensions": {
+      "figma-console-mcp": {
+        "figmaCollectionId": "VariableCollectionId:588:22777",
+        "originalName": "Option List"
+      }
+    },
+    "Option List Item Size": {
+      "$extensions": {
+        "figma-console-mcp": {
+          "collectionId": "VariableCollectionId:588:22777",
+          "figmaResolvedType": "STRING",
+          "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+          "lastSyncedValue": {
+            "Large": {
+              "literal": "Large"
+            },
+            "Medium": {
+              "literal": "Medium"
+            },
+            "Small": {
+              "literal": "Small"
+            },
+            "XSmall": {
+              "literal": "XSmall"
+            }
+          },
+          "modes": {
+            "Medium": "Medium",
+            "Small": "Small",
+            "XSmall": "XSmall"
+          },
+          "primaryMode": "Large",
+          "variableId": "VariableID:588:22778"
+        }
+      },
+      "$type": "string",
+      "$value": "Large"
+    }
+  }
+}

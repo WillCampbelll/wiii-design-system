@@ -1,0 +1,552 @@
+{
+  "$extensions": {
+    "figma-console-mcp": {
+      "exportedAt": "2026-10-21T19:32:19.609Z",
+      "figmaFileKey": "nLTB84OEykCTgWvhiVxRl3",
+      "mcpVersion": "1.40.9"
+    }
+  },
+  "neutrals-theme": {
+    "$extensions": {
+      "figma-console-mcp": {
+        "figmaCollectionId": "VariableCollectionId:59:50",
+        "originalName": "Neutrals Theme"
+      }
+    },
+    "Neutrals Theme": {
+      "50": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:59:50",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Gray": {
+                "reference": "{primitives.Colors.Gray.50}"
+              },
+              "Neutral": {
+                "reference": "{primitives.Colors.Neutral.50}"
+              },
+              "Slate": {
+                "reference": "{primitives.Colors.Slate.50}"
+              },
+              "Stone": {
+                "reference": "{primitives.Colors.Stone.50}"
+              },
+              "Zinc": {
+                "reference": "{primitives.Colors.Zinc.50}"
+              }
+            },
+            "modes": {
+              "Gray": "{primitives.Colors.Gray.50}",
+              "Slate": "{primitives.Colors.Slate.50}",
+              "Stone": "{primitives.Colors.Stone.50}",
+              "Zinc": "{primitives.Colors.Zinc.50}"
+            },
+            "primaryMode": "Neutral",
+            "scopes": [
+              "ALL_FILLS",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "variableId": "VariableID:59:89"
+          }
+        },
+        "$type": "color",
+        "$value": "{primitives.Colors.Neutral.50}"
+      },
+      "100": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:59:50",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Gray": {
+                "reference": "{primitives.Colors.Gray.100}"
+              },
+              "Neutral": {
+                "reference": "{primitives.Colors.Neutral.100}"
+              },
+              "Slate": {
+                "reference": "{primitives.Colors.Slate.100}"
+              },
+              "Stone": {
+                "reference": "{primitives.Colors.Stone.100}"
+              },
+              "Zinc": {
+                "reference": "{primitives.Colors.Zinc.100}"
+              }
+            },
+            "modes": {
+              "Gray": "{primitives.Colors.Gray.100}",
+              "Slate": "{primitives.Colors.Slate.100}",
+              "Stone": "{primitives.Colors.Stone.100}",
+              "Zinc": "{primitives.Colors.Zinc.100}"
+            },
+            "primaryMode": "Neutral",
+            "scopes": [
+              "ALL_FILLS",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "variableId": "VariableID:59:96"
+          }
+        },
+        "$type": "color",
+        "$value": "{primitives.Colors.Neutral.100}"
+      },
+      "200": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:59:50",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Gray": {
+                "reference": "{primitives.Colors.Gray.200}"
+              },
+              "Neutral": {
+                "reference": "{primitives.Colors.Neutral.200}"
+              },
+              "Slate": {
+                "reference": "{primitives.Colors.Slate.200}"
+              },
+              "Stone": {
+                "reference": "{primitives.Colors.Stone.200}"
+              },
+              "Zinc": {
+                "reference": "{primitives.Colors.Zinc.200}"
+              }
+            },
+            "modes": {
+              "Gray": "{primitives.Colors.Gray.200}",
+              "Slate": "{primitives.Colors.Slate.200}",
+              "Stone": "{primitives.Colors.Stone.200}",
+              "Zinc": "{primitives.Colors.Zinc.200}"
+            },
+            "primaryMode": "Neutral",
+            "scopes": [
+              "ALL_FILLS",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "variableId": "VariableID:59:90"
+          }
+        },
+        "$type": "color",
+        "$value": "{primitives.Colors.Neutral.200}"
+      },
+      "300": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:59:50",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Gray": {
+                "reference": "{primitives.Colors.Gray.300}"
+              },
+              "Neutral": {
+                "reference": "{primitives.Colors.Neutral.300}"
+              },
+              "Slate": {
+                "reference": "{primitives.Colors.Slate.300}"
+              },
+              "Stone": {
+                "reference": "{primitives.Colors.Stone.300}"
+              },
+              "Zinc": {
+                "reference": "{primitives.Colors.Zinc.300}"
+              }
+            },
+            "modes": {
+              "Gray": "{primitives.Colors.Gray.300}",
+              "Slate": "{primitives.Colors.Slate.300}",
+              "Stone": "{primitives.Colors.Stone.300}",
+              "Zinc": "{primitives.Colors.Zinc.300}"
+            },
+            "primaryMode": "Neutral",
+            "scopes": [
+              "ALL_FILLS",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "variableId": "VariableID:59:91"
+          }
+        },
+        "$type": "color",
+        "$value": "{primitives.Colors.Neutral.300}"
+      },
+      "400": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:59:50",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Gray": {
+                "reference": "{primitives.Colors.Gray.400}"
+              },
+              "Neutral": {
+                "reference": "{primitives.Colors.Neutral.400}"
+              },
+              "Slate": {
+                "reference": "{primitives.Colors.Slate.400}"
+              },
+              "Stone": {
+                "reference": "{primitives.Colors.Stone.400}"
+              },
+              "Zinc": {
+                "reference": "{primitives.Colors.Zinc.400}"
+              }
+            },
+            "modes": {
+              "Gray": "{primitives.Colors.Gray.400}",
+              "Slate": "{primitives.Colors.Slate.400}",
+              "Stone": "{primitives.Colors.Stone.400}",
+              "Zinc": "{primitives.Colors.Zinc.400}"
+            },
+            "primaryMode": "Neutral",
+            "scopes": [
+              "ALL_FILLS",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "variableId": "VariableID:59:87"
+          }
+        },
+        "$type": "color",
+        "$value": "{primitives.Colors.Neutral.400}"
+      },
+      "500": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:59:50",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Gray": {
+                "reference": "{primitives.Colors.Gray.500}"
+              },
+              "Neutral": {
+                "reference": "{primitives.Colors.Neutral.500}"
+              },
+              "Slate": {
+                "reference": "{primitives.Colors.Slate.500}"
+              },
+              "Stone": {
+                "reference": "{primitives.Colors.Stone.500}"
+              },
+              "Zinc": {
+                "reference": "{primitives.Colors.Zinc.500}"
+              }
+            },
+            "modes": {
+              "Gray": "{primitives.Colors.Gray.500}",
+              "Slate": "{primitives.Colors.Slate.500}",
+              "Stone": "{primitives.Colors.Stone.500}",
+              "Zinc": "{primitives.Colors.Zinc.500}"
+            },
+            "primaryMode": "Neutral",
+            "scopes": [
+              "ALL_FILLS",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "variableId": "VariableID:59:93"
+          }
+        },
+        "$type": "color",
+        "$value": "{primitives.Colors.Neutral.500}"
+      },
+      "600": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:59:50",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Gray": {
+                "reference": "{primitives.Colors.Gray.600}"
+              },
+              "Neutral": {
+                "reference": "{primitives.Colors.Neutral.600}"
+              },
+              "Slate": {
+                "reference": "{primitives.Colors.Slate.600}"
+              },
+              "Stone": {
+                "reference": "{primitives.Colors.Stone.600}"
+              },
+              "Zinc": {
+                "reference": "{primitives.Colors.Zinc.600}"
+              }
+            },
+            "modes": {
+              "Gray": "{primitives.Colors.Gray.600}",
+              "Slate": "{primitives.Colors.Slate.600}",
+              "Stone": "{primitives.Colors.Stone.600}",
+              "Zinc": "{primitives.Colors.Zinc.600}"
+            },
+            "primaryMode": "Neutral",
+            "scopes": [
+              "ALL_FILLS",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "variableId": "VariableID:59:86"
+          }
+        },
+        "$type": "color",
+        "$value": "{primitives.Colors.Neutral.600}"
+      },
+      "700": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:59:50",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Gray": {
+                "reference": "{primitives.Colors.Gray.700}"
+              },
+              "Neutral": {
+                "reference": "{primitives.Colors.Neutral.700}"
+              },
+              "Slate": {
+                "reference": "{primitives.Colors.Slate.700}"
+              },
+              "Stone": {
+                "reference": "{primitives.Colors.Stone.700}"
+              },
+              "Zinc": {
+                "reference": "{primitives.Colors.Zinc.700}"
+              }
+            },
+            "modes": {
+              "Gray": "{primitives.Colors.Gray.700}",
+              "Slate": "{primitives.Colors.Slate.700}",
+              "Stone": "{primitives.Colors.Stone.700}",
+              "Zinc": "{primitives.Colors.Zinc.700}"
+            },
+            "primaryMode": "Neutral",
+            "scopes": [
+              "ALL_FILLS",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "variableId": "VariableID:59:88"
+          }
+        },
+        "$type": "color",
+        "$value": "{primitives.Colors.Neutral.700}"
+      },
+      "800": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:59:50",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Gray": {
+                "reference": "{primitives.Colors.Gray.800}"
+              },
+              "Neutral": {
+                "reference": "{primitives.Colors.Neutral.800}"
+              },
+              "Slate": {
+                "reference": "{primitives.Colors.Slate.800}"
+              },
+              "Stone": {
+                "reference": "{primitives.Colors.Stone.800}"
+              },
+              "Zinc": {
+                "reference": "{primitives.Colors.Zinc.800}"
+              }
+            },
+            "modes": {
+              "Gray": "{primitives.Colors.Gray.800}",
+              "Slate": "{primitives.Colors.Slate.800}",
+              "Stone": "{primitives.Colors.Stone.800}",
+              "Zinc": "{primitives.Colors.Zinc.800}"
+            },
+            "primaryMode": "Neutral",
+            "scopes": [
+              "ALL_FILLS",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "variableId": "VariableID:59:95"
+          }
+        },
+        "$type": "color",
+        "$value": "{primitives.Colors.Neutral.800}"
+      },
+      "900": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:59:50",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Gray": {
+                "reference": "{primitives.Colors.Gray.900}"
+              },
+              "Neutral": {
+                "reference": "{primitives.Colors.Neutral.900}"
+              },
+              "Slate": {
+                "reference": "{primitives.Colors.Slate.900}"
+              },
+              "Stone": {
+                "reference": "{primitives.Colors.Stone.900}"
+              },
+              "Zinc": {
+                "reference": "{primitives.Colors.Zinc.900}"
+              }
+            },
+            "modes": {
+              "Gray": "{primitives.Colors.Gray.900}",
+              "Slate": "{primitives.Colors.Slate.900}",
+              "Stone": "{primitives.Colors.Stone.900}",
+              "Zinc": "{primitives.Colors.Zinc.900}"
+            },
+            "primaryMode": "Neutral",
+            "scopes": [
+              "ALL_FILLS",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "variableId": "VariableID:59:92"
+          }
+        },
+        "$type": "color",
+        "$value": "{primitives.Colors.Neutral.900}"
+      },
+      "950": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:59:50",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Gray": {
+                "reference": "{primitives.Colors.Gray.950}"
+              },
+              "Neutral": {
+                "reference": "{primitives.Colors.Neutral.950}"
+              },
+              "Slate": {
+                "reference": "{primitives.Colors.Slate.950}"
+              },
+              "Stone": {
+                "reference": "{primitives.Colors.Stone.950}"
+              },
+              "Zinc": {
+                "reference": "{primitives.Colors.Zinc.950}"
+              }
+            },
+            "modes": {
+              "Gray": "{primitives.Colors.Gray.950}",
+              "Slate": "{primitives.Colors.Slate.950}",
+              "Stone": "{primitives.Colors.Stone.950}",
+              "Zinc": "{primitives.Colors.Zinc.950}"
+            },
+            "primaryMode": "Neutral",
+            "scopes": [
+              "ALL_FILLS",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "variableId": "VariableID:59:94"
+          }
+        },
+        "$type": "color",
+        "$value": "{primitives.Colors.Neutral.950}"
+      },
+      "50 Transparent": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:59:50",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Gray": {
+                "literal": "#F9FAFB12"
+              },
+              "Neutral": {
+                "literal": "#FAFAFA12"
+              },
+              "Slate": {
+                "literal": "#F8FAFC12"
+              },
+              "Stone": {
+                "literal": "#FAFAF912"
+              },
+              "Zinc": {
+                "literal": "#FAFAFA12"
+              }
+            },
+            "modes": {
+              "Gray": "#F9FAFB12",
+              "Slate": "#F8FAFC12",
+              "Stone": "#FAFAF912",
+              "Zinc": "#FAFAFA12"
+            },
+            "primaryMode": "Neutral",
+            "scopes": [
+              "ALL_FILLS",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "variableId": "VariableID:303:80704"
+          }
+        },
+        "$type": "color",
+        "$value": "#FAFAFA12"
+      },
+      "950 Transparent": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:59:50",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Gray": {
+                "literal": "#03071212"
+              },
+              "Neutral": {
+                "literal": "#0A0A0A12"
+              },
+              "Slate": {
+                "literal": "#02061712"
+              },
+              "Stone": {
+                "literal": "#0C0A0912"
+              },
+              "Zinc": {
+                "literal": "#09090B12"
+              }
+            },
+            "modes": {
+              "Gray": "#03071212",
+              "Slate": "#02061712",
+              "Stone": "#0C0A0912",
+              "Zinc": "#09090B12"
+            },
+            "primaryMode": "Neutral",
+            "scopes": [
+              "ALL_FILLS",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "variableId": "VariableID:303:80705"
+          }
+        },
+        "$type": "color",
+        "$value": "#0A0A0A12"
+      }
+    }
+  }
+}

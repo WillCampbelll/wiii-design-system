@@ -1,0 +1,975 @@
+{
+  "$extensions": {
+    "figma-console-mcp": {
+      "exportedAt": "2026-10-21T19:32:19.609Z",
+      "figmaFileKey": "nLTB84OEykCTgWvhiVxRl3",
+      "mcpVersion": "1.40.9"
+    }
+  },
+  "chip-colors": {
+    "$extensions": {
+      "figma-console-mcp": {
+        "figmaCollectionId": "VariableCollectionId:1108:360894",
+        "originalName": "Chip Colors"
+      }
+    },
+    "Filled": {
+      "BG": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:1108:360894",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Brand": {
+                "reference": "{color.Background.Brand.Primary}"
+              },
+              "Danger": {
+                "reference": "{color.Background.Danger.Primary}"
+              },
+              "Lime": {
+                "reference": "{primitives.Colors.Lime.500}"
+              },
+              "Neutral": {
+                "reference": "{color.Background.Default.Inverted}"
+              },
+              "Orange": {
+                "reference": "{primitives.Colors.Orange.500}"
+              },
+              "Pink": {
+                "reference": "{primitives.Colors.Pink.400}"
+              },
+              "Purple": {
+                "reference": "{primitives.Colors.Purple.400}"
+              },
+              "Sky": {
+                "reference": "{primitives.Colors.Sky.400}"
+              },
+              "Success": {
+                "reference": "{color.Background.Success.Primary}"
+              },
+              "Warning": {
+                "reference": "{color.Background.Warning.Primary}"
+              }
+            },
+            "modes": {
+              "Brand": "{color.Background.Brand.Primary}",
+              "Danger": "{color.Background.Danger.Primary}",
+              "Lime": "{primitives.Colors.Lime.500}",
+              "Orange": "{primitives.Colors.Orange.500}",
+              "Pink": "{primitives.Colors.Pink.400}",
+              "Purple": "{primitives.Colors.Purple.400}",
+              "Sky": "{primitives.Colors.Sky.400}",
+              "Success": "{color.Background.Success.Primary}",
+              "Warning": "{color.Background.Warning.Primary}"
+            },
+            "primaryMode": "Neutral",
+            "variableId": "VariableID:1108:360895"
+          }
+        },
+        "$type": "color",
+        "$value": "{color.Background.Default.Inverted}"
+      },
+      "Icon": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:1108:360894",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Brand": {
+                "reference": "{color.Icon.Brand.On Brand}"
+              },
+              "Danger": {
+                "reference": "{color.Icon.Danger.On Danger}"
+              },
+              "Lime": {
+                "reference": "{primitives.Colors.Lime.950}"
+              },
+              "Neutral": {
+                "reference": "{color.Icon.Default.Inverted}"
+              },
+              "Orange": {
+                "reference": "{primitives.Colors.Orange.950}"
+              },
+              "Pink": {
+                "reference": "{primitives.Colors.Pink.950}"
+              },
+              "Purple": {
+                "reference": "{primitives.Colors.Purple.950}"
+              },
+              "Sky": {
+                "reference": "{primitives.Colors.Sky.950}"
+              },
+              "Success": {
+                "reference": "{color.Icon.Success.On Success}"
+              },
+              "Warning": {
+                "reference": "{color.Icon.Warning.On Warning}"
+              }
+            },
+            "modes": {
+              "Brand": "{color.Icon.Brand.On Brand}",
+              "Danger": "{color.Icon.Danger.On Danger}",
+              "Lime": "{primitives.Colors.Lime.950}",
+              "Orange": "{primitives.Colors.Orange.950}",
+              "Pink": "{primitives.Colors.Pink.950}",
+              "Purple": "{primitives.Colors.Purple.950}",
+              "Sky": "{primitives.Colors.Sky.950}",
+              "Success": "{color.Icon.Success.On Success}",
+              "Warning": "{color.Icon.Warning.On Warning}"
+            },
+            "primaryMode": "Neutral",
+            "variableId": "VariableID:1108:360897"
+          }
+        },
+        "$type": "color",
+        "$value": "{color.Icon.Default.Inverted}"
+      },
+      "Text": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:1108:360894",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Brand": {
+                "reference": "{color.Text.Brand.On Brand}"
+              },
+              "Danger": {
+                "reference": "{color.Text.Danger.On Danger}"
+              },
+              "Lime": {
+                "reference": "{primitives.Colors.Lime.950}"
+              },
+              "Neutral": {
+                "reference": "{color.Text.Default.Inverted}"
+              },
+              "Orange": {
+                "reference": "{primitives.Colors.Orange.950}"
+              },
+              "Pink": {
+                "reference": "{primitives.Colors.Pink.950}"
+              },
+              "Purple": {
+                "reference": "{primitives.Colors.Purple.950}"
+              },
+              "Sky": {
+                "reference": "{primitives.Colors.Sky.950}"
+              },
+              "Success": {
+                "reference": "{color.Text.Success.On Success}"
+              },
+              "Warning": {
+                "reference": "{color.Text.Warning.On Warning}"
+              }
+            },
+            "modes": {
+              "Brand": "{color.Text.Brand.On Brand}",
+              "Danger": "{color.Text.Danger.On Danger}",
+              "Lime": "{primitives.Colors.Lime.950}",
+              "Orange": "{primitives.Colors.Orange.950}",
+              "Pink": "{primitives.Colors.Pink.950}",
+              "Purple": "{primitives.Colors.Purple.950}",
+              "Sky": "{primitives.Colors.Sky.950}",
+              "Success": "{color.Text.Success.On Success}",
+              "Warning": "{color.Text.Warning.On Warning}"
+            },
+            "primaryMode": "Neutral",
+            "variableId": "VariableID:1108:360896"
+          }
+        },
+        "$type": "color",
+        "$value": "{color.Text.Default.Inverted}"
+      }
+    },
+    "Outlined": {
+      "Border Dark": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:1108:360894",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Brand": {
+                "reference": "{color.Border.Brand.Primary}"
+              },
+              "Danger": {
+                "reference": "{color.Border.Danger.Primary}"
+              },
+              "Lime": {
+                "reference": "{primitives.Colors.Lime.300}"
+              },
+              "Neutral": {
+                "reference": "{color.Border.Default.Strong}"
+              },
+              "Orange": {
+                "reference": "{primitives.Colors.Orange.400}"
+              },
+              "Pink": {
+                "reference": "{primitives.Colors.Pink.300}"
+              },
+              "Purple": {
+                "reference": "{primitives.Colors.Purple.300}"
+              },
+              "Sky": {
+                "reference": "{primitives.Colors.Sky.300}"
+              },
+              "Success": {
+                "reference": "{color.Border.Success.Primary}"
+              },
+              "Warning": {
+                "reference": "{color.Border.Warning.Primary}"
+              }
+            },
+            "modes": {
+              "Brand": "{color.Border.Brand.Primary}",
+              "Danger": "{color.Border.Danger.Primary}",
+              "Lime": "{primitives.Colors.Lime.300}",
+              "Orange": "{primitives.Colors.Orange.400}",
+              "Pink": "{primitives.Colors.Pink.300}",
+              "Purple": "{primitives.Colors.Purple.300}",
+              "Sky": "{primitives.Colors.Sky.300}",
+              "Success": "{color.Border.Success.Primary}",
+              "Warning": "{color.Border.Warning.Primary}"
+            },
+            "primaryMode": "Neutral",
+            "variableId": "VariableID:1144:30443"
+          }
+        },
+        "$type": "color",
+        "$value": "{color.Border.Default.Strong}"
+      },
+      "Border Light": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:1108:360894",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Brand": {
+                "reference": "{color.Border.Brand.Primary}"
+              },
+              "Danger": {
+                "reference": "{color.Border.Danger.Primary}"
+              },
+              "Lime": {
+                "reference": "{primitives.Colors.Lime.700}"
+              },
+              "Neutral": {
+                "reference": "{color.Border.Default.Strong}"
+              },
+              "Orange": {
+                "reference": "{primitives.Colors.Orange.700}"
+              },
+              "Pink": {
+                "reference": "{primitives.Colors.Pink.700}"
+              },
+              "Purple": {
+                "reference": "{primitives.Colors.Purple.700}"
+              },
+              "Sky": {
+                "reference": "{primitives.Colors.Sky.700}"
+              },
+              "Success": {
+                "reference": "{color.Border.Success.Primary}"
+              },
+              "Warning": {
+                "reference": "{color.Border.Warning.Primary}"
+              }
+            },
+            "modes": {
+              "Brand": "{color.Border.Brand.Primary}",
+              "Danger": "{color.Border.Danger.Primary}",
+              "Lime": "{primitives.Colors.Lime.700}",
+              "Orange": "{primitives.Colors.Orange.700}",
+              "Pink": "{primitives.Colors.Pink.700}",
+              "Purple": "{primitives.Colors.Purple.700}",
+              "Sky": "{primitives.Colors.Sky.700}",
+              "Success": "{color.Border.Success.Primary}",
+              "Warning": "{color.Border.Warning.Primary}"
+            },
+            "primaryMode": "Neutral",
+            "variableId": "VariableID:1144:30439"
+          }
+        },
+        "$type": "color",
+        "$value": "{color.Border.Default.Strong}"
+      },
+      "Icon Dark": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:1108:360894",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Brand": {
+                "reference": "{color.Icon.Brand.Primary}"
+              },
+              "Danger": {
+                "reference": "{color.Icon.Danger.Primary}"
+              },
+              "Lime": {
+                "reference": "{primitives.Colors.Lime.300}"
+              },
+              "Neutral": {
+                "reference": "{color.Icon.Default.Primary}"
+              },
+              "Orange": {
+                "reference": "{primitives.Colors.Orange.400}"
+              },
+              "Pink": {
+                "reference": "{primitives.Colors.Pink.300}"
+              },
+              "Purple": {
+                "reference": "{primitives.Colors.Purple.300}"
+              },
+              "Sky": {
+                "reference": "{primitives.Colors.Sky.300}"
+              },
+              "Success": {
+                "reference": "{color.Icon.Success.Primary}"
+              },
+              "Warning": {
+                "reference": "{color.Icon.Warning.Primary}"
+              }
+            },
+            "modes": {
+              "Brand": "{color.Icon.Brand.Primary}",
+              "Danger": "{color.Icon.Danger.Primary}",
+              "Lime": "{primitives.Colors.Lime.300}",
+              "Orange": "{primitives.Colors.Orange.400}",
+              "Pink": "{primitives.Colors.Pink.300}",
+              "Purple": "{primitives.Colors.Purple.300}",
+              "Sky": "{primitives.Colors.Sky.300}",
+              "Success": "{color.Icon.Success.Primary}",
+              "Warning": "{color.Icon.Warning.Primary}"
+            },
+            "primaryMode": "Neutral",
+            "variableId": "VariableID:1144:30442"
+          }
+        },
+        "$type": "color",
+        "$value": "{color.Icon.Default.Primary}"
+      },
+      "Icon Light": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:1108:360894",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Brand": {
+                "reference": "{color.Icon.Brand.Primary}"
+              },
+              "Danger": {
+                "reference": "{color.Icon.Danger.Primary}"
+              },
+              "Lime": {
+                "reference": "{primitives.Colors.Lime.700}"
+              },
+              "Neutral": {
+                "reference": "{color.Icon.Default.Primary}"
+              },
+              "Orange": {
+                "reference": "{primitives.Colors.Orange.700}"
+              },
+              "Pink": {
+                "reference": "{primitives.Colors.Pink.700}"
+              },
+              "Purple": {
+                "reference": "{primitives.Colors.Purple.700}"
+              },
+              "Sky": {
+                "reference": "{primitives.Colors.Sky.700}"
+              },
+              "Success": {
+                "reference": "{color.Icon.Success.Primary}"
+              },
+              "Warning": {
+                "reference": "{color.Icon.Warning.Primary}"
+              }
+            },
+            "modes": {
+              "Brand": "{color.Icon.Brand.Primary}",
+              "Danger": "{color.Icon.Danger.Primary}",
+              "Lime": "{primitives.Colors.Lime.700}",
+              "Orange": "{primitives.Colors.Orange.700}",
+              "Pink": "{primitives.Colors.Pink.700}",
+              "Purple": "{primitives.Colors.Purple.700}",
+              "Sky": "{primitives.Colors.Sky.700}",
+              "Success": "{color.Icon.Success.Primary}",
+              "Warning": "{color.Icon.Warning.Primary}"
+            },
+            "primaryMode": "Neutral",
+            "variableId": "VariableID:1144:30438"
+          }
+        },
+        "$type": "color",
+        "$value": "{color.Icon.Default.Primary}"
+      },
+      "Text Dark": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:1108:360894",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Brand": {
+                "reference": "{color.Text.Brand.Primary}"
+              },
+              "Danger": {
+                "reference": "{color.Text.Danger.Primary}"
+              },
+              "Lime": {
+                "reference": "{primitives.Colors.Lime.300}"
+              },
+              "Neutral": {
+                "reference": "{color.Text.Default.Primary}"
+              },
+              "Orange": {
+                "reference": "{primitives.Colors.Orange.400}"
+              },
+              "Pink": {
+                "reference": "{primitives.Colors.Pink.300}"
+              },
+              "Purple": {
+                "reference": "{primitives.Colors.Purple.300}"
+              },
+              "Sky": {
+                "reference": "{primitives.Colors.Sky.300}"
+              },
+              "Success": {
+                "reference": "{color.Text.Success.Primary}"
+              },
+              "Warning": {
+                "reference": "{color.Text.Warning.Primary}"
+              }
+            },
+            "modes": {
+              "Brand": "{color.Text.Brand.Primary}",
+              "Danger": "{color.Text.Danger.Primary}",
+              "Lime": "{primitives.Colors.Lime.300}",
+              "Orange": "{primitives.Colors.Orange.400}",
+              "Pink": "{primitives.Colors.Pink.300}",
+              "Purple": "{primitives.Colors.Purple.300}",
+              "Sky": "{primitives.Colors.Sky.300}",
+              "Success": "{color.Text.Success.Primary}",
+              "Warning": "{color.Text.Warning.Primary}"
+            },
+            "primaryMode": "Neutral",
+            "variableId": "VariableID:1144:30441"
+          }
+        },
+        "$type": "color",
+        "$value": "{color.Text.Default.Primary}"
+      },
+      "Text Light": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:1108:360894",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Brand": {
+                "reference": "{color.Text.Brand.Primary}"
+              },
+              "Danger": {
+                "reference": "{color.Text.Danger.Primary}"
+              },
+              "Lime": {
+                "reference": "{primitives.Colors.Lime.700}"
+              },
+              "Neutral": {
+                "reference": "{color.Text.Default.Primary}"
+              },
+              "Orange": {
+                "reference": "{primitives.Colors.Orange.700}"
+              },
+              "Pink": {
+                "reference": "{primitives.Colors.Pink.700}"
+              },
+              "Purple": {
+                "reference": "{primitives.Colors.Purple.700}"
+              },
+              "Sky": {
+                "reference": "{primitives.Colors.Sky.700}"
+              },
+              "Success": {
+                "reference": "{color.Text.Success.Primary}"
+              },
+              "Warning": {
+                "reference": "{color.Text.Warning.Primary}"
+              }
+            },
+            "modes": {
+              "Brand": "{color.Text.Brand.Primary}",
+              "Danger": "{color.Text.Danger.Primary}",
+              "Lime": "{primitives.Colors.Lime.700}",
+              "Orange": "{primitives.Colors.Orange.700}",
+              "Pink": "{primitives.Colors.Pink.700}",
+              "Purple": "{primitives.Colors.Purple.700}",
+              "Sky": "{primitives.Colors.Sky.700}",
+              "Success": "{color.Text.Success.Primary}",
+              "Warning": "{color.Text.Warning.Primary}"
+            },
+            "primaryMode": "Neutral",
+            "variableId": "VariableID:1144:30437"
+          }
+        },
+        "$type": "color",
+        "$value": "{color.Text.Default.Primary}"
+      }
+    },
+    "Tint": {
+      "BG Dark": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:1108:360894",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Brand": {
+                "reference": "{surface.Surface.Brand Subtle}"
+              },
+              "Danger": {
+                "reference": "{color.Background.Danger.Secondary}"
+              },
+              "Lime": {
+                "reference": "{primitives.Colors.Lime.800}"
+              },
+              "Neutral": {
+                "reference": "{color.Background.Default.Tertiary}"
+              },
+              "Orange": {
+                "reference": "{primitives.Colors.Orange.700}"
+              },
+              "Pink": {
+                "reference": "{primitives.Colors.Pink.700}"
+              },
+              "Purple": {
+                "reference": "{primitives.Colors.Purple.800}"
+              },
+              "Sky": {
+                "reference": "{primitives.Colors.Sky.800}"
+              },
+              "Success": {
+                "reference": "{color.Background.Success.Secondary}"
+              },
+              "Warning": {
+                "reference": "{color.Background.Warning.Secondary}"
+              }
+            },
+            "modes": {
+              "Brand": "{surface.Surface.Brand Subtle}",
+              "Danger": "{color.Background.Danger.Secondary}",
+              "Lime": "{primitives.Colors.Lime.800}",
+              "Orange": "{primitives.Colors.Orange.700}",
+              "Pink": "{primitives.Colors.Pink.700}",
+              "Purple": "{primitives.Colors.Purple.800}",
+              "Sky": "{primitives.Colors.Sky.800}",
+              "Success": "{color.Background.Success.Secondary}",
+              "Warning": "{color.Background.Warning.Secondary}"
+            },
+            "primaryMode": "Neutral",
+            "variableId": "VariableID:1112:362675"
+          }
+        },
+        "$type": "color",
+        "$value": "{color.Background.Default.Tertiary}"
+      },
+      "BG Light": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:1108:360894",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Brand": {
+                "reference": "{surface.Surface.Brand Subtle}"
+              },
+              "Danger": {
+                "reference": "{color.Background.Danger.Secondary}"
+              },
+              "Lime": {
+                "reference": "{primitives.Colors.Lime.200}"
+              },
+              "Neutral": {
+                "reference": "{color.Background.Default.Tertiary}"
+              },
+              "Orange": {
+                "reference": "{primitives.Colors.Orange.200}"
+              },
+              "Pink": {
+                "reference": "{primitives.Colors.Pink.300}"
+              },
+              "Purple": {
+                "reference": "{primitives.Colors.Purple.300}"
+              },
+              "Sky": {
+                "reference": "{primitives.Colors.Sky.200}"
+              },
+              "Success": {
+                "reference": "{color.Background.Success.Secondary}"
+              },
+              "Warning": {
+                "reference": "{color.Background.Warning.Secondary}"
+              }
+            },
+            "modes": {
+              "Brand": "{surface.Surface.Brand Subtle}",
+              "Danger": "{color.Background.Danger.Secondary}",
+              "Lime": "{primitives.Colors.Lime.200}",
+              "Orange": "{primitives.Colors.Orange.200}",
+              "Pink": "{primitives.Colors.Pink.300}",
+              "Purple": "{primitives.Colors.Purple.300}",
+              "Sky": "{primitives.Colors.Sky.200}",
+              "Success": "{color.Background.Success.Secondary}",
+              "Warning": "{color.Background.Warning.Secondary}"
+            },
+            "primaryMode": "Neutral",
+            "variableId": "VariableID:1112:361310"
+          }
+        },
+        "$type": "color",
+        "$value": "{color.Background.Default.Tertiary}"
+      },
+      "Border Dark": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:1108:360894",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Brand": {
+                "reference": "{color.Border.Brand.Tertiary}"
+              },
+              "Danger": {
+                "reference": "{color.Border.Danger.Primary}"
+              },
+              "Lime": {
+                "reference": "{primitives.Colors.Lime.200}"
+              },
+              "Neutral": {
+                "reference": "{color.Border.Default.Secondary}"
+              },
+              "Orange": {
+                "reference": "{primitives.Colors.Orange.100}"
+              },
+              "Pink": {
+                "reference": "{primitives.Colors.Pink.200}"
+              },
+              "Purple": {
+                "reference": "{primitives.Colors.Purple.300}"
+              },
+              "Sky": {
+                "reference": "{primitives.Colors.Sky.200}"
+              },
+              "Success": {
+                "reference": "{color.Border.Success.Primary}"
+              },
+              "Warning": {
+                "reference": "{color.Border.Warning.Primary}"
+              }
+            },
+            "modes": {
+              "Brand": "{color.Border.Brand.Tertiary}",
+              "Danger": "{color.Border.Danger.Primary}",
+              "Lime": "{primitives.Colors.Lime.200}",
+              "Orange": "{primitives.Colors.Orange.100}",
+              "Pink": "{primitives.Colors.Pink.200}",
+              "Purple": "{primitives.Colors.Purple.300}",
+              "Sky": "{primitives.Colors.Sky.200}",
+              "Success": "{color.Border.Success.Primary}",
+              "Warning": "{color.Border.Warning.Primary}"
+            },
+            "primaryMode": "Neutral",
+            "variableId": "VariableID:1112:362678"
+          }
+        },
+        "$type": "color",
+        "$value": "{color.Border.Default.Secondary}"
+      },
+      "Border Light": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:1108:360894",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Brand": {
+                "reference": "{color.Border.Brand.Tertiary}"
+              },
+              "Danger": {
+                "reference": "{color.Border.Danger.Primary}"
+              },
+              "Lime": {
+                "reference": "{primitives.Colors.Lime.800}"
+              },
+              "Neutral": {
+                "reference": "{color.Border.Default.Secondary}"
+              },
+              "Orange": {
+                "reference": "{primitives.Colors.Orange.800}"
+              },
+              "Pink": {
+                "reference": "{primitives.Colors.Pink.900}"
+              },
+              "Purple": {
+                "reference": "{primitives.Colors.Purple.800}"
+              },
+              "Sky": {
+                "reference": "{primitives.Colors.Sky.800}"
+              },
+              "Success": {
+                "reference": "{color.Border.Success.Primary}"
+              },
+              "Warning": {
+                "reference": "{color.Border.Warning.Primary}"
+              }
+            },
+            "modes": {
+              "Brand": "{color.Border.Brand.Tertiary}",
+              "Danger": "{color.Border.Danger.Primary}",
+              "Lime": "{primitives.Colors.Lime.800}",
+              "Orange": "{primitives.Colors.Orange.800}",
+              "Pink": "{primitives.Colors.Pink.900}",
+              "Purple": "{primitives.Colors.Purple.800}",
+              "Sky": "{primitives.Colors.Sky.800}",
+              "Success": "{color.Border.Success.Primary}",
+              "Warning": "{color.Border.Warning.Primary}"
+            },
+            "primaryMode": "Neutral",
+            "variableId": "VariableID:1112:361313"
+          }
+        },
+        "$type": "color",
+        "$value": "{color.Border.Default.Secondary}"
+      },
+      "Icon Dark": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:1108:360894",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Brand": {
+                "reference": "{color.Icon.Brand.On Brand Tertiary}"
+              },
+              "Danger": {
+                "reference": "{color.Icon.Danger.On Danger Secondary}"
+              },
+              "Lime": {
+                "reference": "{primitives.Colors.Lime.200}"
+              },
+              "Neutral": {
+                "reference": "{color.Icon.Default.Primary}"
+              },
+              "Orange": {
+                "reference": "{primitives.Colors.Orange.100}"
+              },
+              "Pink": {
+                "reference": "{primitives.Colors.Pink.200}"
+              },
+              "Purple": {
+                "reference": "{primitives.Colors.Purple.300}"
+              },
+              "Sky": {
+                "reference": "{primitives.Colors.Sky.200}"
+              },
+              "Success": {
+                "reference": "{color.Icon.Success.On Success Secondary}"
+              },
+              "Warning": {
+                "reference": "{color.Icon.Warning.On Warning Secondary}"
+              }
+            },
+            "modes": {
+              "Brand": "{color.Icon.Brand.On Brand Tertiary}",
+              "Danger": "{color.Icon.Danger.On Danger Secondary}",
+              "Lime": "{primitives.Colors.Lime.200}",
+              "Orange": "{primitives.Colors.Orange.100}",
+              "Pink": "{primitives.Colors.Pink.200}",
+              "Purple": "{primitives.Colors.Purple.300}",
+              "Sky": "{primitives.Colors.Sky.200}",
+              "Success": "{color.Icon.Success.On Success Secondary}",
+              "Warning": "{color.Icon.Warning.On Warning Secondary}"
+            },
+            "primaryMode": "Neutral",
+            "variableId": "VariableID:1112:362677"
+          }
+        },
+        "$type": "color",
+        "$value": "{color.Icon.Default.Primary}"
+      },
+      "Icon Light": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:1108:360894",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Brand": {
+                "reference": "{color.Icon.Brand.On Brand Tertiary}"
+              },
+              "Danger": {
+                "reference": "{color.Icon.Danger.On Danger Secondary}"
+              },
+              "Lime": {
+                "reference": "{primitives.Colors.Lime.800}"
+              },
+              "Neutral": {
+                "reference": "{color.Icon.Default.Primary}"
+              },
+              "Orange": {
+                "reference": "{primitives.Colors.Orange.800}"
+              },
+              "Pink": {
+                "reference": "{primitives.Colors.Pink.900}"
+              },
+              "Purple": {
+                "reference": "{primitives.Colors.Purple.800}"
+              },
+              "Sky": {
+                "reference": "{primitives.Colors.Sky.800}"
+              },
+              "Success": {
+                "reference": "{color.Icon.Success.On Success Secondary}"
+              },
+              "Warning": {
+                "reference": "{color.Icon.Warning.On Warning Secondary}"
+              }
+            },
+            "modes": {
+              "Brand": "{color.Icon.Brand.On Brand Tertiary}",
+              "Danger": "{color.Icon.Danger.On Danger Secondary}",
+              "Lime": "{primitives.Colors.Lime.800}",
+              "Orange": "{primitives.Colors.Orange.800}",
+              "Pink": "{primitives.Colors.Pink.900}",
+              "Purple": "{primitives.Colors.Purple.800}",
+              "Sky": "{primitives.Colors.Sky.800}",
+              "Success": "{color.Icon.Success.On Success Secondary}",
+              "Warning": "{color.Icon.Warning.On Warning Secondary}"
+            },
+            "primaryMode": "Neutral",
+            "variableId": "VariableID:1112:361312"
+          }
+        },
+        "$type": "color",
+        "$value": "{color.Icon.Default.Primary}"
+      },
+      "Text Dark": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:1108:360894",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Brand": {
+                "reference": "{color.Text.Brand.On Brand Tertiary}"
+              },
+              "Danger": {
+                "reference": "{color.Text.Danger.On Danger Secondary}"
+              },
+              "Lime": {
+                "reference": "{primitives.Colors.Lime.200}"
+              },
+              "Neutral": {
+                "reference": "{color.Text.Default.Primary}"
+              },
+              "Orange": {
+                "reference": "{primitives.Colors.Orange.100}"
+              },
+              "Pink": {
+                "reference": "{primitives.Colors.Pink.200}"
+              },
+              "Purple": {
+                "reference": "{primitives.Colors.Purple.300}"
+              },
+              "Sky": {
+                "reference": "{primitives.Colors.Sky.200}"
+              },
+              "Success": {
+                "reference": "{color.Text.Success.On Success Secondary}"
+              },
+              "Warning": {
+                "reference": "{color.Text.Warning.On Warning Secondary}"
+              }
+            },
+            "modes": {
+              "Brand": "{color.Text.Brand.On Brand Tertiary}",
+              "Danger": "{color.Text.Danger.On Danger Secondary}",
+              "Lime": "{primitives.Colors.Lime.200}",
+              "Orange": "{primitives.Colors.Orange.100}",
+              "Pink": "{primitives.Colors.Pink.200}",
+              "Purple": "{primitives.Colors.Purple.300}",
+              "Sky": "{primitives.Colors.Sky.200}",
+              "Success": "{color.Text.Success.On Success Secondary}",
+              "Warning": "{color.Text.Warning.On Warning Secondary}"
+            },
+            "primaryMode": "Neutral",
+            "variableId": "VariableID:1112:362676"
+          }
+        },
+        "$type": "color",
+        "$value": "{color.Text.Default.Primary}"
+      },
+      "Text Light": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:1108:360894",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Brand": {
+                "reference": "{color.Text.Brand.On Brand Tertiary}"
+              },
+              "Danger": {
+                "reference": "{color.Text.Danger.On Danger Secondary}"
+              },
+              "Lime": {
+                "reference": "{primitives.Colors.Lime.800}"
+              },
+              "Neutral": {
+                "reference": "{color.Text.Default.Primary}"
+              },
+              "Orange": {
+                "reference": "{primitives.Colors.Orange.800}"
+              },
+              "Pink": {
+                "reference": "{primitives.Colors.Pink.900}"
+              },
+              "Purple": {
+                "reference": "{primitives.Colors.Purple.800}"
+              },
+              "Sky": {
+                "reference": "{primitives.Colors.Sky.800}"
+              },
+              "Success": {
+                "reference": "{color.Text.Success.On Success Secondary}"
+              },
+              "Warning": {
+                "reference": "{color.Text.Warning.On Warning Secondary}"
+              }
+            },
+            "modes": {
+              "Brand": "{color.Text.Brand.On Brand Tertiary}",
+              "Danger": "{color.Text.Danger.On Danger Secondary}",
+              "Lime": "{primitives.Colors.Lime.800}",
+              "Orange": "{primitives.Colors.Orange.800}",
+              "Pink": "{primitives.Colors.Pink.900}",
+              "Purple": "{primitives.Colors.Purple.800}",
+              "Sky": "{primitives.Colors.Sky.800}",
+              "Success": "{color.Text.Success.On Success Secondary}",
+              "Warning": "{color.Text.Warning.On Warning Secondary}"
+            },
+            "primaryMode": "Neutral",
+            "variableId": "VariableID:1112:361311"
+          }
+        },
+        "$type": "color",
+        "$value": "{color.Text.Default.Primary}"
+      }
+    }
+  }
+}

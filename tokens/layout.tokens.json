@@ -1,0 +1,505 @@
+{
+  "$extensions": {
+    "figma-console-mcp": {
+      "exportedAt": "2026-10-21T19:32:19.609Z",
+      "figmaFileKey": "nLTB84OEykCTgWvhiVxRl3",
+      "mcpVersion": "1.40.9"
+    }
+  },
+  "layout": {
+    "$extensions": {
+      "figma-console-mcp": {
+        "figmaCollectionId": "VariableCollectionId:146:29",
+        "originalName": "Layout"
+      }
+    },
+    "Border Width": {
+      "Normal": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:146:29",
+            "figmaResolvedType": "FLOAT",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Mode 1": {
+                "reference": "{primitives.Border Width.10}"
+              }
+            },
+            "primaryMode": "Mode 1",
+            "scopes": [
+              "STROKE_FLOAT"
+            ],
+            "variableId": "VariableID:146:118"
+          }
+        },
+        "$type": "dimension",
+        "$value": "{primitives.Border Width.10}"
+      },
+      "Thick": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:146:29",
+            "figmaResolvedType": "FLOAT",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Mode 1": {
+                "reference": "{primitives.Border Width.20}"
+              }
+            },
+            "primaryMode": "Mode 1",
+            "scopes": [
+              "STROKE_FLOAT"
+            ],
+            "variableId": "VariableID:146:116"
+          }
+        },
+        "$type": "dimension",
+        "$value": "{primitives.Border Width.20}"
+      },
+      "Thicker": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:146:29",
+            "figmaResolvedType": "FLOAT",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Mode 1": {
+                "reference": "{primitives.Border Width.30}"
+              }
+            },
+            "primaryMode": "Mode 1",
+            "scopes": [
+              "STROKE_FLOAT"
+            ],
+            "variableId": "VariableID:146:115"
+          }
+        },
+        "$type": "dimension",
+        "$value": "{primitives.Border Width.30}"
+      },
+      "Thin": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:146:29",
+            "figmaResolvedType": "FLOAT",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "Mode 1": {
+                "reference": "{primitives.Border Width.05}"
+              }
+            },
+            "primaryMode": "Mode 1",
+            "scopes": [
+              "STROKE_FLOAT"
+            ],
+            "variableId": "VariableID:146:119"
+          }
+        },
+        "$type": "dimension",
+        "$value": "{primitives.Border Width.05}"
+      }
+    },
+    "Space": {
+      "Horizontal": {
+        "L": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:146:29",
+              "figmaResolvedType": "FLOAT",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Mode 1": {
+                  "reference": "{primitives.Size.160}"
+                }
+              },
+              "primaryMode": "Mode 1",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ],
+              "variableId": "VariableID:146:136"
+            }
+          },
+          "$type": "dimension",
+          "$value": "{primitives.Size.160}"
+        },
+        "M": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:146:29",
+              "figmaResolvedType": "FLOAT",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Mode 1": {
+                  "reference": "{primitives.Size.120}"
+                }
+              },
+              "primaryMode": "Mode 1",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ],
+              "variableId": "VariableID:146:138"
+            }
+          },
+          "$type": "dimension",
+          "$value": "{primitives.Size.120}"
+        },
+        "None": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:146:29",
+              "figmaResolvedType": "FLOAT",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Mode 1": {
+                  "reference": "{primitives.Size.None}"
+                }
+              },
+              "primaryMode": "Mode 1",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ],
+              "variableId": "VariableID:146:114"
+            }
+          },
+          "$type": "dimension",
+          "$value": "{primitives.Size.None}"
+        },
+        "S": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:146:29",
+              "figmaResolvedType": "FLOAT",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Mode 1": {
+                  "reference": "{primitives.Size.80}"
+                }
+              },
+              "primaryMode": "Mode 1",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ],
+              "variableId": "VariableID:146:142"
+            }
+          },
+          "$type": "dimension",
+          "$value": "{primitives.Size.80}"
+        },
+        "XL": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:146:29",
+              "figmaResolvedType": "FLOAT",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Mode 1": {
+                  "reference": "{primitives.Size.200}"
+                }
+              },
+              "primaryMode": "Mode 1",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ],
+              "variableId": "VariableID:146:131"
+            }
+          },
+          "$type": "dimension",
+          "$value": "{primitives.Size.200}"
+        },
+        "XS": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:146:29",
+              "figmaResolvedType": "FLOAT",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Mode 1": {
+                  "reference": "{primitives.Size.40}"
+                }
+              },
+              "primaryMode": "Mode 1",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ],
+              "variableId": "VariableID:146:127"
+            }
+          },
+          "$type": "dimension",
+          "$value": "{primitives.Size.40}"
+        },
+        "XXL": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:146:29",
+              "figmaResolvedType": "FLOAT",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Mode 1": {
+                  "reference": "{primitives.Size.240}"
+                }
+              },
+              "primaryMode": "Mode 1",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ],
+              "variableId": "VariableID:146:137"
+            }
+          },
+          "$type": "dimension",
+          "$value": "{primitives.Size.240}"
+        },
+        "XXS": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:146:29",
+              "figmaResolvedType": "FLOAT",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Mode 1": {
+                  "reference": "{primitives.Size.20}"
+                }
+              },
+              "primaryMode": "Mode 1",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ],
+              "variableId": "VariableID:146:123"
+            }
+          },
+          "$type": "dimension",
+          "$value": "{primitives.Size.20}"
+        },
+        "XXXL": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:146:29",
+              "figmaResolvedType": "FLOAT",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Mode 1": {
+                  "reference": "{primitives.Size.320}"
+                }
+              },
+              "primaryMode": "Mode 1",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ],
+              "variableId": "VariableID:146:141"
+            }
+          },
+          "$type": "dimension",
+          "$value": "{primitives.Size.320}"
+        }
+      },
+      "Vertical": {
+        "L": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:146:29",
+              "figmaResolvedType": "FLOAT",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Mode 1": {
+                  "reference": "{primitives.Size.160}"
+                }
+              },
+              "primaryMode": "Mode 1",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ],
+              "variableId": "VariableID:146:121"
+            }
+          },
+          "$type": "dimension",
+          "$value": "{primitives.Size.160}"
+        },
+        "M": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:146:29",
+              "figmaResolvedType": "FLOAT",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Mode 1": {
+                  "reference": "{primitives.Size.120}"
+                }
+              },
+              "primaryMode": "Mode 1",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ],
+              "variableId": "VariableID:146:122"
+            }
+          },
+          "$type": "dimension",
+          "$value": "{primitives.Size.120}"
+        },
+        "None": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:146:29",
+              "figmaResolvedType": "FLOAT",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Mode 1": {
+                  "reference": "{primitives.Size.None}"
+                }
+              },
+              "primaryMode": "Mode 1",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ],
+              "variableId": "VariableID:146:129"
+            }
+          },
+          "$type": "dimension",
+          "$value": "{primitives.Size.None}"
+        },
+        "S": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:146:29",
+              "figmaResolvedType": "FLOAT",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Mode 1": {
+                  "reference": "{primitives.Size.80}"
+                }
+              },
+              "primaryMode": "Mode 1",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ],
+              "variableId": "VariableID:146:132"
+            }
+          },
+          "$type": "dimension",
+          "$value": "{primitives.Size.80}"
+        },
+        "XL": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:146:29",
+              "figmaResolvedType": "FLOAT",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Mode 1": {
+                  "reference": "{primitives.Size.200}"
+                }
+              },
+              "primaryMode": "Mode 1",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ],
+              "variableId": "VariableID:146:130"
+            }
+          },
+          "$type": "dimension",
+          "$value": "{primitives.Size.200}"
+        },
+        "XS": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:146:29",
+              "figmaResolvedType": "FLOAT",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Mode 1": {
+                  "reference": "{primitives.Size.40}"
+                }
+              },
+              "primaryMode": "Mode 1",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ],
+              "variableId": "VariableID:146:128"
+            }
+          },
+          "$type": "dimension",
+          "$value": "{primitives.Size.40}"
+        },
+        "XXL": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:146:29",
+              "figmaResolvedType": "FLOAT",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Mode 1": {
+                  "reference": "{primitives.Size.240}"
+                }
+              },
+              "primaryMode": "Mode 1",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ],
+              "variableId": "VariableID:146:120"
+            }
+          },
+          "$type": "dimension",
+          "$value": "{primitives.Size.240}"
+        },
+        "XXS": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:146:29",
+              "figmaResolvedType": "FLOAT",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Mode 1": {
+                  "reference": "{primitives.Size.20}"
+                }
+              },
+              "primaryMode": "Mode 1",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ],
+              "variableId": "VariableID:146:144"
+            }
+          },
+          "$type": "dimension",
+          "$value": "{primitives.Size.20}"
+        },
+        "XXXL": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:146:29",
+              "figmaResolvedType": "FLOAT",
+              "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+              "lastSyncedValue": {
+                "Mode 1": {
+                  "reference": "{primitives.Size.320}"
+                }
+              },
+              "primaryMode": "Mode 1",
+              "scopes": [
+                "WIDTH_HEIGHT",
+                "GAP"
+              ],
+              "variableId": "VariableID:146:139"
+            }
+          },
+          "$type": "dimension",
+          "$value": "{primitives.Size.320}"
+        }
+      }
+    }
+  }
+}

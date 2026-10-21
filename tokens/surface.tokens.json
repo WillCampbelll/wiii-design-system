@@ -1,0 +1,179 @@
+{
+  "$extensions": {
+    "figma-console-mcp": {
+      "exportedAt": "2026-10-21T19:32:19.609Z",
+      "figmaFileKey": "nLTB84OEykCTgWvhiVxRl3",
+      "mcpVersion": "1.40.9"
+    }
+  },
+  "surface": {
+    "$extensions": {
+      "figma-console-mcp": {
+        "figmaCollectionId": "VariableCollectionId:458:4499",
+        "originalName": "Surface"
+      }
+    },
+    "Surface": {
+      "Brand Subtle": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:458:4499",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "On Primary BG": {
+                "reference": "{color.Background.Brand.Tertiary}"
+              },
+              "On Secondary BG": {
+                "reference": "{color.Background.Brand.Secondary}"
+              },
+              "On Tertiary BG": {
+                "reference": "{color.Background.Brand.Tertiary}"
+              },
+              "Static": {
+                "reference": "{color.Background.Brand.Tertiary}"
+              }
+            },
+            "modes": {
+              "On Primary BG": "{color.Background.Brand.Tertiary}",
+              "On Secondary BG": "{color.Background.Brand.Secondary}",
+              "On Tertiary BG": "{color.Background.Brand.Tertiary}"
+            },
+            "primaryMode": "Static",
+            "variableId": "VariableID:1185:54984"
+          }
+        },
+        "$type": "color",
+        "$value": "{color.Background.Brand.Tertiary}"
+      },
+      "Default": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:458:4499",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "On Primary BG": {
+                "reference": "{color.Background.Default.Secondary}"
+              },
+              "On Secondary BG": {
+                "reference": "{color.Background.Default.Primary}"
+              },
+              "On Tertiary BG": {
+                "reference": "{color.Background.Default.Secondary}"
+              },
+              "Static": {
+                "reference": "{color.Background.Default.Primary}"
+              }
+            },
+            "modes": {
+              "On Primary BG": "{color.Background.Default.Secondary}",
+              "On Secondary BG": "{color.Background.Default.Primary}",
+              "On Tertiary BG": "{color.Background.Default.Secondary}"
+            },
+            "primaryMode": "Static",
+            "variableId": "VariableID:458:4500"
+          }
+        },
+        "$type": "color",
+        "$value": "{color.Background.Default.Primary}"
+      },
+      "Hover": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:458:4499",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "On Primary BG": {
+                "reference": "{color.Background.Default.Secondary Hover}"
+              },
+              "On Secondary BG": {
+                "reference": "{color.Background.Default.Primary Hover}"
+              },
+              "On Tertiary BG": {
+                "reference": "{color.Background.Default.Secondary Hover}"
+              },
+              "Static": {
+                "reference": "{color.Background.Default.Primary Hover}"
+              }
+            },
+            "modes": {
+              "On Primary BG": "{color.Background.Default.Secondary Hover}",
+              "On Secondary BG": "{color.Background.Default.Primary Hover}",
+              "On Tertiary BG": "{color.Background.Default.Secondary Hover}"
+            },
+            "primaryMode": "Static",
+            "variableId": "VariableID:489:5104"
+          }
+        },
+        "$type": "color",
+        "$value": "{color.Background.Default.Primary Hover}"
+      },
+      "Subtle": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:458:4499",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "On Primary BG": {
+                "reference": "{color.Background.Default.Tertiary}"
+              },
+              "On Secondary BG": {
+                "reference": "{color.Background.Default.Tertiary}"
+              },
+              "On Tertiary BG": {
+                "reference": "{color.Background.Default.Secondary Hover}"
+              },
+              "Static": {
+                "reference": "{color.Background.Default.Tertiary}"
+              }
+            },
+            "modes": {
+              "On Primary BG": "{color.Background.Default.Tertiary}",
+              "On Secondary BG": "{color.Background.Default.Tertiary}",
+              "On Tertiary BG": "{color.Background.Default.Secondary Hover}"
+            },
+            "primaryMode": "Static",
+            "variableId": "VariableID:1022:48909"
+          }
+        },
+        "$type": "color",
+        "$value": "{color.Background.Default.Tertiary}"
+      },
+      "Toggle": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:458:4499",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedValue": {
+              "On Primary BG": {
+                "reference": "{color.Background.Default.Primary Hover}"
+              },
+              "On Secondary BG": {
+                "reference": "{color.Background.Default.Secondary Hover}"
+              },
+              "On Tertiary BG": {
+                "reference": "{color.Background.Default.Secondary}"
+              },
+              "Static": {
+                "reference": "{color.Background.Default.Primary Hover}"
+              }
+            },
+            "modes": {
+              "On Primary BG": "{color.Background.Default.Primary Hover}",
+              "On Secondary BG": "{color.Background.Default.Secondary Hover}",
+              "On Tertiary BG": "{color.Background.Default.Secondary}"
+            },
+            "primaryMode": "Static",
+            "variableId": "VariableID:1305:510"
+          }
+        },
+        "$type": "color",
+        "$value": "{color.Background.Default.Primary Hover}"
+      }
+    }
+  }
+}
