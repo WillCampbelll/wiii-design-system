@@ -1,8 +1,6 @@
 import StyleDictionary from 'style-dictionary';
 
-// Lowercase, and turn anything that isn't a letter or number into a hyphen
-const toCssName = (text) =>
-  text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+import { cssModesFormat, toCssName } from './sd/css-modes.js';
 
 // Fix 1: drop the collection name from the front of every token name
 StyleDictionary.registerTransform({
@@ -28,6 +26,9 @@ StyleDictionary.registerTransform({
   transform: (token) => weights[token.$value],
 });
 
+// Modes: write each Figma mode as a data-attribute block
+StyleDictionary.registerFormat({ name: 'css/wiii-modes', format: cssModesFormat });
+
 export default {
   source: ['tokens/**/*.tokens.json'],
   platforms: {
@@ -38,8 +39,7 @@ export default {
       files: [
         {
           destination: 'tokens.css',
-          format: 'css/variables',
-          options: { outputReferences: true },
+          format: 'css/wiii-modes',
         },
       ],
     },
