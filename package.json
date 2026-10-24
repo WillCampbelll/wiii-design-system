@@ -8,7 +8,9 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "tokens": "style-dictionary build --config sd.config.js"
+    "tokens": "style-dictionary build --config sd.config.js",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
   },
   "dependencies": {
     "react": "^19.2.8",
@@ -27,6 +29,11 @@
     "style-dictionary": "^5.7.0",
     "typescript": "~6.0.2",
     "typescript-eslint": "^8.69.0",
-    "vite": "^8.3.0"
+    "vite": "^8.3.0",
+    "storybook": "^10.6.3",
+    "@storybook/react-vite": "^10.6.3",
+    "@storybook/addon-a11y": "^10.6.3",
+    "@storybook/addon-docs": "^10.6.3",
+    "eslint-plugin-storybook": "^10.6.3"
   }
 }
