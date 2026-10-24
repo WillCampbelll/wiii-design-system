@@ -1,14 +1,104 @@
 import type { Preview } from '@storybook/react-vite'
+import '../src/styles/tokens.css'
+import './preview.css'
 
 const preview: Preview = {
-  parameters: {
-    controls: {
-      matchers: {
-       color: /(background|color)$/i,
-       date: /Date$/i,
+  globalTypes: {
+    theme: {
+      description: 'Color mode',
+      toolbar: {
+        title: 'Theme',
+        icon: 'contrast',
+        items: [
+          { value: 'light', title: 'Light' },
+          { value: 'dark', title: 'Dark' },
+        ],
+        dynamicTitle: true,
+      },
+    },
+    neutral: {
+      description: 'Neutrals theme',
+      toolbar: {
+        title: 'Neutrals',
+        icon: 'paintbrush',
+        items: [
+          { value: 'neutral', title: 'Neutral' },
+          { value: 'slate', title: 'Slate' },
+          { value: 'gray', title: 'Gray' },
+          { value: 'zinc', title: 'Zinc' },
+          { value: 'stone', title: 'Stone' },
+        ],
+        dynamicTitle: true,
+      },
+    },
+    brand: {
+      description: 'Brand theme',
+      toolbar: {
+        title: 'Brand',
+        icon: 'heart',
+        items: [
+          { value: 'neutral', title: 'Neutral' },
+          { value: 'blue', title: 'Blue' },
+        ],
+        dynamicTitle: true,
+      },
+    },
+    typescale: {
+      description: 'Typescale',
+      toolbar: {
+        title: 'Typescale',
+        icon: 'paragraph',
+        items: [
+          { value: 'base', title: 'Base' },
+          { value: 'light', title: 'Light' },
+          { value: 'strong', title: 'Strong' },
+        ],
+        dynamicTitle: true,
+      },
+    },
+    shape: {
+      description: 'Shape',
+      toolbar: {
+        title: 'Shape',
+        icon: 'circlehollow',
+        items: [
+          { value: 'square', title: 'Square' },
+          { value: 'round', title: 'Round' },
+          { value: 'circular', title: 'Circular' },
+        ],
+        dynamicTitle: true,
       },
     },
   },
-};
 
-export default preview;
+  initialGlobals: {
+    theme: 'light',
+    neutral: 'neutral',
+    brand: 'neutral',
+    typescale: 'base',
+    shape: 'square',
+  },
+
+  decorators: [
+    (Story, context) => {
+      const html = document.documentElement
+      html.dataset.theme = context.globals.theme
+      html.dataset.neutral = context.globals.neutral
+      html.dataset.brand = context.globals.brand
+      html.dataset.typescale = context.globals.typescale
+      html.dataset.shape = context.globals.shape
+      return <Story />
+    },
+  ],
+
+  parameters: {
+    controls: {
+      matchers: {
+        color: /(background|color)$/i,
+        date: /Date$/i,
+      },
+    },
+  },
+}
+
+export default preview

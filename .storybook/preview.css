@@ -1,0 +1,5 @@
+body {
+    background: var(--wiii-background-default-primary);
+    color: var(--wiii-text-default-primary);
+    font-family: var(--wiii-typography-font-family-sans), sans-serif;
+  }
