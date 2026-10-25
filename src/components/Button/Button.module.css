@@ -1,0 +1,172 @@
+/* ----------------------------------------------------------------
+   Shared by every button
+   Each style below only sets the --button-* variables;
+   these rules decide where those colors go.
+---------------------------------------------------------------- */
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--wiii-space-horizontal-s);
+    box-sizing: border-box;
+    height: var(--button-height);
+    padding: 0 var(--wiii-space-horizontal-l);
+  
+    background: var(--button-bg, transparent);
+    color: var(--button-text);
+    border: var(--wiii-text-border-width-normal) solid var(--button-border, transparent);
+    border-radius: var(--wiii-shape-corner-radius);
+  
+    font-family: var(--wiii-body-font), sans-serif;
+    font-size: var(--wiii-body-size);
+    font-weight: var(--wiii-body-weight);
+    line-height: var(--wiii-body-line-height-compact);
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  
+  .icon {
+    display: inline-flex;
+    color: var(--button-icon);
+  }
+  
+  .icon svg {
+    width: var(--wiii-size-160);
+    height: var(--wiii-size-160);
+    stroke-width: 1.5; /* 1px at 16px, matching the Figma icons */
+  }
+  
+  /* ----------------------------------------------------------------
+     States: hover, focus, disabled
+  ---------------------------------------------------------------- */
+  .button:hover:not(:disabled) {
+    background: var(--button-bg-hover, var(--button-bg, transparent));
+    color: var(--button-text-hover, var(--button-text));
+    border-color: var(--button-border-hover, var(--button-border, transparent));
+  }
+  
+  .button:hover:not(:disabled) .icon {
+    color: var(--button-icon-hover, var(--button-icon));
+  }
+  
+  .button:focus-visible {
+    outline: var(--wiii-text-border-width-thick) solid var(--button-focus);
+    outline-offset: var(--wiii-border-width-10);
+  }
+  
+  .button:disabled {
+    background: var(--button-bg-disabled, transparent);
+    color: var(--button-text-disabled);
+    border-color: var(--button-border-disabled, transparent);
+    cursor: not-allowed;
+  }
+  
+  .button:disabled .icon {
+    color: var(--button-icon-disabled);
+  }
+  
+  /* ----------------------------------------------------------------
+     Sizes
+  ---------------------------------------------------------------- */
+  .large  { --button-height: var(--wiii-size-480); }
+  .medium { --button-height: var(--wiii-size-400); }
+  .small  { --button-height: var(--wiii-size-320); }
+  
+  /* Icon-only buttons are square */
+  .iconOnly {
+    width: var(--button-height);
+    padding: 0;
+  }
+  
+  /* ----------------------------------------------------------------
+     Styles: one block per Figma Style, using the same tokens as Figma
+  ---------------------------------------------------------------- */
+  .primary {
+    --button-bg: var(--wiii-background-brand-primary);
+    --button-bg-hover: var(--wiii-background-brand-primary-hover);
+    --button-text: var(--wiii-text-brand-on-brand);
+    --button-icon: var(--wiii-icon-brand-on-brand);
+    --button-focus: var(--wiii-border-brand-primary);
+    --button-bg-disabled: var(--wiii-background-disabled-default);
+    --button-text-disabled: var(--wiii-text-disabled-on-disabled);
+    --button-icon-disabled: var(--wiii-icon-disabled-on-disabled);
+  }
+  
+  .outline {
+    --button-border: var(--wiii-border-brand-primary);
+    --button-text: var(--wiii-text-brand-primary);
+    --button-icon: var(--wiii-icon-brand-primary);
+    --button-bg-hover: var(--wiii-background-brand-primary-hover);
+    --button-border-hover: var(--wiii-background-brand-primary-hover);
+    --button-text-hover: var(--wiii-text-brand-on-brand);
+    --button-icon-hover: var(--wiii-icon-brand-on-brand);
+    --button-focus: var(--wiii-border-brand-primary);
+    --button-border-disabled: var(--wiii-border-disabled-default);
+    --button-text-disabled: var(--wiii-text-disabled-default);
+    --button-icon-disabled: var(--wiii-icon-disabled-default);
+  }
+  
+  .ghost {
+    --button-text: var(--wiii-text-brand-primary);
+    --button-icon: var(--wiii-icon-brand-primary);
+    --button-bg-hover: var(--wiii-background-default-ghost-hover);
+    --button-focus: var(--wiii-border-brand-primary);
+    --button-text-disabled: var(--wiii-text-disabled-default);
+    --button-icon-disabled: var(--wiii-icon-disabled-default);
+  }
+  
+  .neutral {
+    --button-bg: var(--wiii-background-default-inverted);
+    --button-bg-hover: var(--wiii-background-default-inverted-hover);
+    --button-text: var(--wiii-text-default-inverted);
+    --button-icon: var(--wiii-icon-default-inverted);
+    --button-focus: var(--wiii-border-default-strong);
+    --button-bg-disabled: var(--wiii-background-disabled-default);
+    --button-text-disabled: var(--wiii-text-disabled-on-disabled);
+    --button-icon-disabled: var(--wiii-icon-disabled-on-disabled);
+  }
+  
+  .neutral-ghost {
+    --button-text: var(--wiii-text-default-primary);
+    --button-icon: var(--wiii-icon-default-primary);
+    --button-bg-hover: var(--wiii-background-default-ghost-hover);
+    --button-focus: var(--wiii-border-default-strong);
+    --button-text-disabled: var(--wiii-text-disabled-default);
+    --button-icon-disabled: var(--wiii-icon-disabled-default);
+  }
+  
+  .danger-primary {
+    --button-bg: var(--wiii-background-danger-primary);
+    --button-bg-hover: var(--wiii-background-danger-primary-hover);
+    --button-text: var(--wiii-text-danger-on-danger);
+    --button-icon: var(--wiii-icon-danger-on-danger);
+    --button-focus: var(--wiii-border-danger-primary);
+    --button-bg-disabled: var(--wiii-background-disabled-default);
+    --button-text-disabled: var(--wiii-text-disabled-on-disabled);
+    --button-icon-disabled: var(--wiii-icon-disabled-on-disabled);
+  }
+  
+  .danger-outline {
+    --button-border: var(--wiii-border-danger-primary);
+    --button-text: var(--wiii-text-danger-primary);
+    --button-icon: var(--wiii-icon-danger-primary);
+    --button-bg-hover: var(--wiii-background-danger-primary-hover);
+    --button-border-hover: var(--wiii-background-danger-primary-hover);
+    --button-text-hover: var(--wiii-text-danger-on-danger);
+    --button-icon-hover: var(--wiii-icon-danger-on-danger);
+    --button-focus: var(--wiii-border-danger-primary);
+    --button-border-disabled: var(--wiii-border-disabled-default);
+    --button-text-disabled: var(--wiii-text-disabled-default);
+    --button-icon-disabled: var(--wiii-icon-disabled-default);
+  }
+  
+  .danger-ghost {
+    --button-text: var(--wiii-text-danger-primary);
+    --button-icon: var(--wiii-icon-danger-primary);
+    --button-bg-hover: var(--wiii-background-danger-tertiary-hover);
+    --button-text-hover: var(--wiii-text-danger-on-danger-tertiary);
+    --button-icon-hover: var(--wiii-icon-danger-on-danger-tertiary);
+    --button-focus: var(--wiii-border-danger-primary);
+    --button-text-disabled: var(--wiii-text-disabled-default);
+    --button-icon-disabled: var(--wiii-icon-disabled-default);
+  }
