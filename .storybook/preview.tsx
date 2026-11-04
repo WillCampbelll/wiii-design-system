@@ -70,6 +70,20 @@ const preview: Preview = {
         dynamicTitle: true,
       },
     },
+    roundness: {
+      description: 'Roundness (only applies when Shape is Round)',
+      toolbar: {
+        title: 'Roundness',
+        icon: 'component',
+        items: [
+          { value: 'small', title: 'Small' },
+          { value: 'medium', title: 'Medium' },
+          { value: 'large', title: 'Large' },
+          { value: 'xlarge', title: 'XLarge' },
+        ],
+        dynamicTitle: true,
+      },
+    },
   },
 
   initialGlobals: {
@@ -78,6 +92,7 @@ const preview: Preview = {
     brand: 'neutral',
     typescale: 'base',
     shape: 'square',
+    roundness: 'small',
   },
 
   decorators: [
@@ -88,6 +103,7 @@ const preview: Preview = {
       html.dataset.brand = context.globals.brand
       html.dataset.typescale = context.globals.typescale
       html.dataset.shape = context.globals.shape
+      html.dataset.roundness = context.globals.roundness
       return <Story />
     },
   ],
