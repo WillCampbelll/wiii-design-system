@@ -1,0 +1,51 @@
+/* ----------------------------------------------------------------
+   Shared by every card
+   Like Button, each style only sets the --card-* variables.
+---------------------------------------------------------------- */
+.card {
+    display: block;
+    box-sizing: border-box;
+    background: var(--card-bg);
+    border: var(--wiii-border-width-normal) solid var(--card-border, transparent);
+    border-radius: var(--wiii-shape-corner-radius);
+    color: var(--wiii-text-default-primary);
+  }
+  
+  /* ----------------------------------------------------------------
+     Styles
+  ---------------------------------------------------------------- */
+  .outlined {
+    --card-bg: var(--wiii-background-default-primary);
+    --card-border: var(--wiii-border-default-primary);
+    --card-bg-hover: var(--wiii-background-default-ghost-hover);
+  }
+  
+  /* Filled cards use Surface, so they contrast with whatever they sit on */
+  .filled {
+    --card-bg: var(--wiii-surface-default);
+    --card-bg-hover: var(--wiii-surface-hover);
+  }
+  
+  /* ----------------------------------------------------------------
+     Tiles: cards that are links or buttons
+  ---------------------------------------------------------------- */
+  .tile {
+    /* Undo the browser's default link and button styles */
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font: inherit;
+    text-align: inherit;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  
+  .tile:hover {
+    background: var(--card-bg-hover);
+  }
+  
+  /* Figma's Focus state: a 2px brand stroke drawn inside the card's edge */
+  .tile:focus-visible {
+    outline: var(--wiii-text-border-width-thick) solid var(--wiii-border-brand-primary);
+    outline-offset: calc(-1 * var(--wiii-text-border-width-thick));
+  }
