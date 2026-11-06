@@ -1,0 +1,148 @@
+/* ----------------------------------------------------------------
+   Shared by every chip
+   Each style only sets the --chip-* variables.
+   The colors come from the Chip Colors and Chip Text modes, which the
+   component sets on itself with data-chip-color and data-chip-text.
+---------------------------------------------------------------- */
+.chip {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    box-sizing: border-box;
+    height: var(--chip-height);
+    padding-left: var(--wiii-space-horizontal-s);
+    vertical-align: middle;
+  
+    background: var(--chip-bg, transparent);
+    color: var(--chip-text);
+    border-radius: var(--wiii-shape-corner-radius);
+  
+    font-family: var(--wiii-chip-font), sans-serif;
+    font-size: var(--wiii-chip-size);
+    font-weight: var(--wiii-chip-weight);
+    line-height: var(--wiii-chip-line-height);
+    white-space: nowrap;
+  }
+  
+  /* The border is drawn on top of everything, like Figma's Inside stroke,
+     so it never changes the chip's size or hides under the X button */
+  .chip::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: var(--wiii-text-border-width-normal) solid var(--chip-border, transparent);
+    border-radius: inherit;
+    pointer-events: none;
+  }
+  
+  /* Text and icon. The right padding sits here, as in Figma. */
+  .content {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--wiii-space-horizontal-xs);
+    padding-right: var(--wiii-space-horizontal-s);
+  }
+  
+  .icon {
+    display: inline-flex;
+    color: var(--chip-icon);
+  }
+  
+  .icon svg {
+    width: var(--chip-icon-size);
+    height: var(--chip-icon-size);
+    stroke-width: var(--chip-icon-stroke);
+  }
+  
+  /* ----------------------------------------------------------------
+     The dismiss (X) button: a square as tall as the chip,
+     pulled 4px left (Figma's -4 gap), with Neutral Ghost's hover
+  ---------------------------------------------------------------- */
+  .dismiss {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: var(--chip-height);
+    height: var(--chip-height);
+    margin: 0 0 0 calc(-1 * var(--wiii-space-horizontal-xs));
+    padding: 0;
+    border: none;
+    border-radius: var(--wiii-shape-corner-radius);
+    background: transparent;
+    color: var(--chip-icon);
+    cursor: pointer;
+  }
+  
+  .dismiss svg {
+    width: var(--chip-dismiss-icon-size);
+    height: var(--chip-dismiss-icon-size);
+    stroke-width: var(--chip-dismiss-icon-stroke);
+  }
+  
+  .dismiss:hover {
+    background: var(--wiii-background-default-ghost-hover);
+  }
+  
+  /* Focus ring in the chip's own icon color, drawn inside the X button,
+     so it always contrasts with the chip's background */
+  .dismiss:focus-visible {
+    outline: var(--wiii-text-border-width-thick) solid var(--chip-icon);
+    outline-offset: calc(-1 * var(--wiii-text-border-width-thick));
+  }
+  
+  /* ----------------------------------------------------------------
+     Sizes
+     Icon strokes stay 1px at every size, like the Figma icons
+     (Lucide draws on a 24px grid, so stroke = 24 / icon size)
+  ---------------------------------------------------------------- */
+  .large {
+    --chip-height: var(--wiii-size-240);
+    --chip-icon-size: var(--wiii-size-160);
+    --chip-icon-stroke: 1.5;
+    --chip-dismiss-icon-size: 0.875rem; /* 14px: no Size token for 14 */
+    --chip-dismiss-icon-stroke: 1.714;
+  }
+  
+  .medium {
+    --chip-height: var(--wiii-size-200);
+    --chip-icon-size: 0.875rem; /* 14px */
+    --chip-icon-stroke: 1.714;
+    --chip-dismiss-icon-size: 0.875rem;
+    --chip-dismiss-icon-stroke: 1.714;
+  }
+  
+  .small {
+    --chip-height: var(--wiii-size-160);
+    --chip-icon-size: var(--wiii-size-120);
+    --chip-icon-stroke: 2;
+    --chip-dismiss-icon-size: var(--wiii-size-120);
+    --chip-dismiss-icon-stroke: 2;
+  }
+  
+  /* With an X, the X button sits flush against the right edge */
+  .dismissible {
+    padding-right: 0;
+  }
+  
+  /* ----------------------------------------------------------------
+     Styles: one block per Figma Style
+  ---------------------------------------------------------------- */
+  .filled {
+    --chip-bg: var(--wiii-filled-bg);
+    --chip-text: var(--wiii-filled-text);
+    --chip-icon: var(--wiii-filled-icon);
+  }
+  
+  .tint {
+    --chip-bg: var(--wiii-chip-tint-bg);
+    --chip-border: var(--wiii-chip-tint-border);
+    --chip-text: var(--wiii-chip-tint-text);
+    --chip-icon: var(--wiii-chip-tint-icon);
+  }
+  
+  .outline {
+    --chip-border: var(--wiii-chip-outlined-border);
+    --chip-text: var(--wiii-chip-outlined-text);
+    --chip-icon: var(--wiii-chip-outlined-icon);
+  }
