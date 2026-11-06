@@ -75,14 +75,21 @@ export function cssModesFormat({ dictionary, platform }) {
     add([':root', ...deps], `  --${t.name}: ${cssValue(t, t.original.$value)};`);
   }
 
-  // 2. One block per non-default mode.
+  // 2. One block per mode, including the default one, so a mode can be
+  //    switched back inside an area that set a different one
+  //    (for example, a square chip on a page set to Round).
   const modeBlocks = new Map();
   for (const t of dictionary.allTokens) {
     const collection = t.path[0];
     const attr = modeAttributes[collection];
     if (!attr) continue;
     const isLocal = localCollections.includes(collection);
-    for (const [mode, raw] of Object.entries(modesOf(t))) {
+    const otherModes = modesOf(t);
+    const defaultMode = figma(t).primaryMode;
+    const allModes = defaultMode
+      ? { [defaultMode]: t.original.$value, ...otherModes }
+      : otherModes;
+    for (const [mode, raw] of Object.entries(allModes)) {
       const self = `[data-${attr}="${toCssName(mode)}"]`;
       const selectors = [self];
       if (!isLocal) {

@@ -595,6 +595,33 @@
   --wiii-shape-corner-radius: var(--wiii-corner-radius-none);
 }
 
+[data-brand="neutral"] {
+  --wiii-brand-theme-bg-primary-dark: var(--wiii-neutrals-theme-100);
+  --wiii-brand-theme-bg-primary-dark-hover: var(--wiii-neutrals-theme-200);
+  --wiii-brand-theme-bg-primary-light: var(--wiii-neutrals-theme-800);
+  --wiii-brand-theme-bg-primary-light-hover: var(--wiii-neutrals-theme-950);
+  --wiii-brand-theme-bg-secondary-dark: var(--wiii-neutrals-theme-600);
+  --wiii-brand-theme-bg-secondary-dark-hover: var(--wiii-neutrals-theme-500);
+  --wiii-brand-theme-bg-secondary-light: var(--wiii-neutrals-theme-200);
+  --wiii-brand-theme-bg-secondary-light-hover: var(--wiii-neutrals-theme-300);
+  --wiii-brand-theme-bg-tertiary-dark: var(--wiii-neutrals-theme-800);
+  --wiii-brand-theme-bg-tertiary-dark-hover: var(--wiii-neutrals-theme-700);
+  --wiii-brand-theme-bg-tertiary-light: var(--wiii-neutrals-theme-100);
+  --wiii-brand-theme-bg-tertiary-light-hover: var(--wiii-neutrals-theme-200);
+  --wiii-brand-theme-fg-on-primary-dark: var(--wiii-neutrals-theme-900);
+  --wiii-brand-theme-fg-on-primary-light: var(--wiii-neutrals-theme-50);
+  --wiii-brand-theme-fg-on-secondary-dark: var(--wiii-neutrals-theme-50);
+  --wiii-brand-theme-fg-on-secondary-light: var(--wiii-neutrals-theme-900);
+  --wiii-brand-theme-fg-on-tertiary-dark: var(--wiii-neutrals-theme-50);
+  --wiii-brand-theme-fg-on-tertiary-light: var(--wiii-neutrals-theme-800);
+  --wiii-brand-theme-fg-primary-dark: var(--wiii-neutrals-theme-50);
+  --wiii-brand-theme-fg-primary-light: var(--wiii-neutrals-theme-900);
+  --wiii-brand-theme-fg-secondary-dark: var(--wiii-neutrals-theme-200);
+  --wiii-brand-theme-fg-secondary-light: var(--wiii-neutrals-theme-700);
+  --wiii-brand-theme-fg-tertiary-dark: var(--wiii-neutrals-theme-300);
+  --wiii-brand-theme-fg-tertiary-light: var(--wiii-neutrals-theme-500);
+}
+
 [data-brand="blue"] {
   --wiii-brand-theme-bg-primary-dark: var(--wiii-colors-blue-600);
   --wiii-brand-theme-bg-primary-dark-hover: var(--wiii-colors-blue-700);
@@ -620,6 +647,26 @@
   --wiii-brand-theme-fg-secondary-light: var(--wiii-colors-blue-600);
   --wiii-brand-theme-fg-tertiary-dark: var(--wiii-colors-blue-400);
   --wiii-brand-theme-fg-tertiary-light: var(--wiii-colors-blue-600);
+}
+
+[data-chip-color="neutral"] {
+  --wiii-filled-bg: var(--wiii-background-default-inverted);
+  --wiii-filled-icon: var(--wiii-icon-default-inverted);
+  --wiii-filled-text: var(--wiii-text-default-inverted);
+  --wiii-outlined-border-dark: var(--wiii-border-default-strong);
+  --wiii-outlined-border-light: var(--wiii-border-default-strong);
+  --wiii-outlined-icon-dark: var(--wiii-icon-default-primary);
+  --wiii-outlined-icon-light: var(--wiii-icon-default-primary);
+  --wiii-outlined-text-dark: var(--wiii-text-default-primary);
+  --wiii-outlined-text-light: var(--wiii-text-default-primary);
+  --wiii-tint-bg-dark: var(--wiii-background-default-tertiary);
+  --wiii-tint-bg-light: var(--wiii-background-default-tertiary);
+  --wiii-tint-border-dark: var(--wiii-border-default-secondary);
+  --wiii-tint-border-light: var(--wiii-border-default-secondary);
+  --wiii-tint-icon-dark: var(--wiii-icon-default-primary);
+  --wiii-tint-icon-light: var(--wiii-icon-default-primary);
+  --wiii-tint-text-dark: var(--wiii-text-default-primary);
+  --wiii-tint-text-light: var(--wiii-text-default-primary);
 }
 
 [data-chip-color="brand"] {
@@ -802,11 +849,136 @@
   --wiii-tint-text-light: var(--wiii-text-warning-on-warning-secondary);
 }
 
+[data-chip-text="sans"] {
+  --wiii-chip-font: var(--wiii-typography-font-family-sans);
+  --wiii-chip-line-height: var(--wiii-label-line-height);
+  --wiii-chip-size: var(--wiii-label-size);
+  --wiii-chip-weight: var(--wiii-label-weight);
+}
+
 [data-chip-text="mono"] {
   --wiii-chip-font: var(--wiii-typography-font-family-mono);
   --wiii-chip-line-height: var(--wiii-label-line-height);
   --wiii-chip-size: var(--wiii-label-size);
   --wiii-chip-weight: var(--wiii-label-weight);
+}
+
+[data-theme="light"] {
+  --wiii-background-brand-primary: var(--wiii-brand-theme-bg-primary-light);
+  --wiii-background-brand-primary-hover: var(--wiii-brand-theme-bg-primary-light-hover);
+  --wiii-background-brand-secondary: var(--wiii-brand-theme-bg-secondary-light);
+  --wiii-background-brand-secondary-hover: var(--wiii-brand-theme-bg-secondary-light-hover);
+  --wiii-background-brand-tertiary: var(--wiii-brand-theme-bg-tertiary-light);
+  --wiii-background-brand-tertiary-hover: var(--wiii-brand-theme-bg-tertiary-light-hover);
+  --wiii-background-danger-primary: var(--wiii-colors-red-600);
+  --wiii-background-danger-primary-hover: var(--wiii-colors-red-700);
+  --wiii-background-danger-secondary: var(--wiii-colors-red-200);
+  --wiii-background-danger-secondary-hover: var(--wiii-colors-red-300);
+  --wiii-background-danger-tertiary: var(--wiii-colors-red-50);
+  --wiii-background-danger-tertiary-hover: var(--wiii-colors-red-100);
+  --wiii-background-default-ghost-hover: var(--wiii-neutrals-theme-950-transparent);
+  --wiii-background-default-inverted: var(--wiii-neutrals-theme-900);
+  --wiii-background-default-inverted-hover: var(--wiii-neutrals-theme-700);
+  --wiii-background-default-primary: var(--wiii-colors-base-white);
+  --wiii-background-default-primary-hover: var(--wiii-neutrals-theme-200);
+  --wiii-background-default-secondary: var(--wiii-neutrals-theme-100);
+  --wiii-background-default-secondary-hover: var(--wiii-neutrals-theme-300);
+  --wiii-background-default-tertiary: var(--wiii-neutrals-theme-200);
+  --wiii-background-default-tertiary-hover: var(--wiii-neutrals-theme-400);
+  --wiii-background-disabled-default: var(--wiii-neutrals-theme-300);
+  --wiii-background-success-primary: var(--wiii-colors-green-500);
+  --wiii-background-success-primary-hover: var(--wiii-colors-green-600);
+  --wiii-background-success-secondary: var(--wiii-colors-green-200);
+  --wiii-background-success-secondary-hover: var(--wiii-colors-green-300);
+  --wiii-background-success-tertiary: var(--wiii-colors-green-50);
+  --wiii-background-success-tertiary-hover: var(--wiii-colors-green-100);
+  --wiii-background-warning-primary: var(--wiii-colors-yellow-400);
+  --wiii-background-warning-primary-hover: var(--wiii-colors-yellow-500);
+  --wiii-background-warning-secondary: var(--wiii-colors-yellow-200);
+  --wiii-background-warning-secondary-hover: var(--wiii-colors-yellow-300);
+  --wiii-background-warning-tertiary: var(--wiii-colors-yellow-50);
+  --wiii-background-warning-tertiary-hover: var(--wiii-colors-yellow-100);
+  --wiii-border-brand-primary: var(--wiii-brand-theme-fg-primary-light);
+  --wiii-border-brand-secondary: var(--wiii-brand-theme-fg-secondary-light);
+  --wiii-border-brand-tertiary: var(--wiii-brand-theme-fg-tertiary-light);
+  --wiii-border-danger-primary: var(--wiii-colors-red-600);
+  --wiii-border-danger-secondary: var(--wiii-colors-red-500);
+  --wiii-border-danger-tertiary: var(--wiii-colors-red-400);
+  --wiii-border-default-primary: var(--wiii-neutrals-theme-300);
+  --wiii-border-default-secondary: var(--wiii-neutrals-theme-400);
+  --wiii-border-default-strong: var(--wiii-neutrals-theme-900);
+  --wiii-border-default-tertiary: var(--wiii-neutrals-theme-600);
+  --wiii-border-disabled-default: var(--wiii-neutrals-theme-400);
+  --wiii-border-success-primary: var(--wiii-colors-green-800);
+  --wiii-border-success-secondary: var(--wiii-colors-green-600);
+  --wiii-border-success-tertiary: var(--wiii-colors-green-500);
+  --wiii-border-warning-primary: var(--wiii-colors-yellow-900);
+  --wiii-border-warning-secondary: var(--wiii-colors-yellow-700);
+  --wiii-border-warning-tertiary: var(--wiii-colors-yellow-600);
+  --wiii-icon-brand-on-brand: var(--wiii-brand-theme-fg-on-primary-light);
+  --wiii-icon-brand-on-brand-secondary: var(--wiii-brand-theme-fg-on-secondary-light);
+  --wiii-icon-brand-on-brand-tertiary: var(--wiii-brand-theme-fg-on-tertiary-light);
+  --wiii-icon-brand-primary: var(--wiii-brand-theme-fg-primary-light);
+  --wiii-icon-brand-secondary: var(--wiii-brand-theme-fg-secondary-light);
+  --wiii-icon-brand-tertiary: var(--wiii-brand-theme-fg-tertiary-light);
+  --wiii-icon-danger-on-danger: var(--wiii-neutrals-theme-50);
+  --wiii-icon-danger-on-danger-secondary: var(--wiii-colors-red-700);
+  --wiii-icon-danger-on-danger-tertiary: var(--wiii-colors-red-700);
+  --wiii-icon-danger-primary: var(--wiii-colors-red-600);
+  --wiii-icon-danger-secondary: var(--wiii-colors-red-500);
+  --wiii-icon-danger-tertiary: var(--wiii-colors-red-400);
+  --wiii-icon-default-inverted: var(--wiii-neutrals-theme-50);
+  --wiii-icon-default-primary: var(--wiii-neutrals-theme-900);
+  --wiii-icon-default-secondary: var(--wiii-neutrals-theme-700);
+  --wiii-icon-default-tertiary: var(--wiii-neutrals-theme-500);
+  --wiii-icon-disabled-default: var(--wiii-neutrals-theme-400);
+  --wiii-icon-disabled-on-disabled: var(--wiii-neutrals-theme-400);
+  --wiii-icon-static-black: var(--wiii-neutrals-theme-900);
+  --wiii-icon-static-white: var(--wiii-neutrals-theme-50);
+  --wiii-icon-success-on-success: var(--wiii-colors-green-950);
+  --wiii-icon-success-on-success-secondary: var(--wiii-colors-green-800);
+  --wiii-icon-success-on-success-tertiary: var(--wiii-colors-green-800);
+  --wiii-icon-success-primary: var(--wiii-colors-green-800);
+  --wiii-icon-success-secondary: var(--wiii-colors-green-600);
+  --wiii-icon-success-tertiary: var(--wiii-colors-green-500);
+  --wiii-icon-warning-on-warning: var(--wiii-colors-yellow-950);
+  --wiii-icon-warning-on-warning-secondary: var(--wiii-colors-yellow-800);
+  --wiii-icon-warning-on-warning-tertiary: var(--wiii-colors-yellow-800);
+  --wiii-icon-warning-primary: var(--wiii-colors-yellow-900);
+  --wiii-icon-warning-secondary: var(--wiii-colors-yellow-700);
+  --wiii-icon-warning-tertiary: var(--wiii-colors-yellow-600);
+  --wiii-text-brand-on-brand: var(--wiii-brand-theme-fg-on-primary-light);
+  --wiii-text-brand-on-brand-secondary: var(--wiii-brand-theme-fg-on-secondary-light);
+  --wiii-text-brand-on-brand-tertiary: var(--wiii-brand-theme-fg-on-tertiary-light);
+  --wiii-text-brand-primary: var(--wiii-brand-theme-fg-primary-light);
+  --wiii-text-brand-secondary: var(--wiii-brand-theme-fg-secondary-light);
+  --wiii-text-brand-tertiary: var(--wiii-brand-theme-fg-tertiary-light);
+  --wiii-text-danger-on-danger: var(--wiii-neutrals-theme-50);
+  --wiii-text-danger-on-danger-secondary: var(--wiii-colors-red-700);
+  --wiii-text-danger-on-danger-tertiary: var(--wiii-colors-red-700);
+  --wiii-text-danger-primary: var(--wiii-colors-red-600);
+  --wiii-text-danger-secondary: var(--wiii-colors-red-500);
+  --wiii-text-danger-tertiary: var(--wiii-colors-red-400);
+  --wiii-text-default-inverted: var(--wiii-neutrals-theme-50);
+  --wiii-text-default-primary: var(--wiii-neutrals-theme-900);
+  --wiii-text-default-secondary: var(--wiii-neutrals-theme-700);
+  --wiii-text-default-tertiary: var(--wiii-neutrals-theme-500);
+  --wiii-text-disabled-default: var(--wiii-neutrals-theme-400);
+  --wiii-text-disabled-on-disabled: var(--wiii-neutrals-theme-400);
+  --wiii-text-static-black: var(--wiii-neutrals-theme-900);
+  --wiii-text-static-white: var(--wiii-neutrals-theme-50);
+  --wiii-text-success-on-success: var(--wiii-colors-green-950);
+  --wiii-text-success-on-success-secondary: var(--wiii-colors-green-800);
+  --wiii-text-success-on-success-tertiary: var(--wiii-colors-green-800);
+  --wiii-text-success-primary: var(--wiii-colors-green-800);
+  --wiii-text-success-secondary: var(--wiii-colors-green-600);
+  --wiii-text-success-tertiary: var(--wiii-colors-green-500);
+  --wiii-text-warning-on-warning: var(--wiii-colors-yellow-950);
+  --wiii-text-warning-on-warning-secondary: var(--wiii-colors-yellow-800);
+  --wiii-text-warning-on-warning-tertiary: var(--wiii-colors-yellow-800);
+  --wiii-text-warning-primary: var(--wiii-colors-yellow-900);
+  --wiii-text-warning-secondary: var(--wiii-colors-yellow-700);
+  --wiii-text-warning-tertiary: var(--wiii-colors-yellow-600);
 }
 
 [data-theme="dark"] {
@@ -927,6 +1099,17 @@
   --wiii-text-warning-tertiary: var(--wiii-colors-yellow-600);
 }
 
+[data-theme="light"],
+[data-theme="light"] [data-chip-color],
+[data-theme="light"][data-chip-color] {
+  --wiii-chip-outlined-border: var(--wiii-outlined-border-light);
+  --wiii-chip-outlined-icon: var(--wiii-outlined-icon-light);
+  --wiii-chip-outlined-text: var(--wiii-outlined-text-light);
+  --wiii-chip-tint-border: var(--wiii-tint-border-light);
+  --wiii-chip-tint-icon: var(--wiii-tint-icon-light);
+  --wiii-chip-tint-text: var(--wiii-tint-text-light);
+}
+
 [data-theme="dark"],
 [data-theme="dark"] [data-chip-color],
 [data-theme="dark"][data-chip-color] {
@@ -938,12 +1121,36 @@
   --wiii-chip-tint-text: var(--wiii-tint-text-dark);
 }
 
+[data-theme="light"],
+[data-theme="light"] [data-chip-color],
+[data-theme="light"][data-chip-color],
+[data-theme="light"] [data-surface],
+[data-theme="light"][data-surface] {
+  --wiii-chip-tint-bg: var(--wiii-tint-bg-light);
+}
+
 [data-theme="dark"],
 [data-theme="dark"] [data-chip-color],
 [data-theme="dark"][data-chip-color],
 [data-theme="dark"] [data-surface],
 [data-theme="dark"][data-surface] {
   --wiii-chip-tint-bg: var(--wiii-tint-bg-dark);
+}
+
+[data-neutral="neutral"] {
+  --wiii-neutrals-theme-50: var(--wiii-colors-neutral-50);
+  --wiii-neutrals-theme-100: var(--wiii-colors-neutral-100);
+  --wiii-neutrals-theme-200: var(--wiii-colors-neutral-200);
+  --wiii-neutrals-theme-300: var(--wiii-colors-neutral-300);
+  --wiii-neutrals-theme-400: var(--wiii-colors-neutral-400);
+  --wiii-neutrals-theme-500: var(--wiii-colors-neutral-500);
+  --wiii-neutrals-theme-600: var(--wiii-colors-neutral-600);
+  --wiii-neutrals-theme-700: var(--wiii-colors-neutral-700);
+  --wiii-neutrals-theme-800: var(--wiii-colors-neutral-800);
+  --wiii-neutrals-theme-900: var(--wiii-colors-neutral-900);
+  --wiii-neutrals-theme-950: var(--wiii-colors-neutral-950);
+  --wiii-neutrals-theme-50-transparent: rgba(250, 250, 250, 0.07058823529411765);
+  --wiii-neutrals-theme-950-transparent: rgba(10, 10, 10, 0.07058823529411765);
 }
 
 [data-neutral="gray"] {
@@ -1010,6 +1217,10 @@
   --wiii-neutrals-theme-950-transparent: #09090B12;
 }
 
+[data-option-list="large"] {
+  --wiii-option-list-item-size: Large;
+}
+
 [data-option-list="medium"] {
   --wiii-option-list-item-size: Medium;
 }
@@ -1020,6 +1231,10 @@
 
 [data-option-list="xsmall"] {
   --wiii-option-list-item-size: XSmall;
+}
+
+[data-roundness="small"] {
+  --wiii-roundness-corner-radius: var(--wiii-corner-radius-20);
 }
 
 [data-roundness="large"] {
@@ -1034,6 +1249,12 @@
   --wiii-roundness-corner-radius: var(--wiii-corner-radius-80);
 }
 
+[data-shape="square"],
+[data-shape="square"] [data-roundness],
+[data-shape="square"][data-roundness] {
+  --wiii-shape-corner-radius: var(--wiii-corner-radius-none);
+}
+
 [data-shape="circular"],
 [data-shape="circular"] [data-roundness],
 [data-shape="circular"][data-roundness] {
@@ -1044,6 +1265,14 @@
 [data-shape="round"] [data-roundness],
 [data-shape="round"][data-roundness] {
   --wiii-shape-corner-radius: var(--wiii-roundness-corner-radius);
+}
+
+[data-surface="static"] {
+  --wiii-surface-brand-subtle: var(--wiii-background-brand-tertiary);
+  --wiii-surface-default: var(--wiii-background-default-primary);
+  --wiii-surface-hover: var(--wiii-background-default-primary-hover);
+  --wiii-surface-subtle: var(--wiii-background-default-tertiary);
+  --wiii-surface-toggle: var(--wiii-background-default-primary-hover);
 }
 
 [data-surface="on-primary-bg"] {
@@ -1068,6 +1297,66 @@
   --wiii-surface-hover: var(--wiii-background-default-secondary-hover);
   --wiii-surface-subtle: var(--wiii-background-default-secondary-hover);
   --wiii-surface-toggle: var(--wiii-background-default-secondary);
+}
+
+[data-typescale="base"] {
+  --wiii-body-font: var(--wiii-typography-font-family-sans);
+  --wiii-body-line-height: var(--wiii-typography-line-height-300);
+  --wiii-body-line-height-compact: var(--wiii-typography-line-height-200);
+  --wiii-body-size: var(--wiii-typography-font-size-300);
+  --wiii-body-weight: var(--wiii-typography-weight-regular);
+  --wiii-body-lg-font: var(--wiii-typography-font-family-sans);
+  --wiii-body-lg-line-height: var(--wiii-typography-line-height-400);
+  --wiii-body-lg-size: var(--wiii-typography-font-size-400);
+  --wiii-body-lg-weight: var(--wiii-typography-weight-regular);
+  --wiii-caption-font: var(--wiii-typography-font-family-sans);
+  --wiii-caption-line-height: var(--wiii-typography-line-height-200);
+  --wiii-caption-size: var(--wiii-typography-font-size-200);
+  --wiii-caption-weight: var(--wiii-typography-weight-regular);
+  --wiii-caption-sm-font: var(--wiii-typography-font-family-sans);
+  --wiii-caption-sm-line-height: var(--wiii-typography-line-height-100);
+  --wiii-caption-sm-size: var(--wiii-typography-font-size-100);
+  --wiii-caption-sm-weight: var(--wiii-typography-weight-regular);
+  --wiii-display-font: var(--wiii-typography-font-family-sans);
+  --wiii-display-line-height: var(--wiii-typography-line-height-1000);
+  --wiii-display-size: var(--wiii-typography-font-size-1000);
+  --wiii-display-weight: var(--wiii-typography-weight-regular);
+  --wiii-heading-lg-font: var(--wiii-typography-font-family-sans);
+  --wiii-heading-lg-line-height: var(--wiii-typography-line-height-900);
+  --wiii-heading-lg-size: var(--wiii-typography-font-size-900);
+  --wiii-heading-lg-weight: var(--wiii-typography-weight-regular);
+  --wiii-heading-md-font: var(--wiii-typography-font-family-sans);
+  --wiii-heading-md-line-height: var(--wiii-typography-line-height-800);
+  --wiii-heading-md-size: var(--wiii-typography-font-size-800);
+  --wiii-heading-md-weight: var(--wiii-typography-weight-regular);
+  --wiii-heading-sm-font: var(--wiii-typography-font-family-sans);
+  --wiii-heading-sm-line-height: var(--wiii-typography-line-height-700);
+  --wiii-heading-sm-size: var(--wiii-typography-font-size-700);
+  --wiii-heading-sm-weight: var(--wiii-typography-weight-regular);
+  --wiii-label-font: var(--wiii-typography-font-family-sans);
+  --wiii-label-line-height: var(--wiii-typography-line-height-200);
+  --wiii-label-size: var(--wiii-typography-font-size-200);
+  --wiii-label-weight: var(--wiii-typography-weight-regular);
+  --wiii-label-lg-font: var(--wiii-typography-font-family-sans);
+  --wiii-label-lg-line-height: var(--wiii-typography-line-height-200);
+  --wiii-label-lg-size: var(--wiii-typography-font-size-300);
+  --wiii-label-lg-weight: var(--wiii-typography-weight-regular);
+  --wiii-text-border-width-normal: var(--wiii-border-width-10);
+  --wiii-text-border-width-thick: var(--wiii-border-width-20);
+  --wiii-text-border-width-thicker: var(--wiii-border-width-30);
+  --wiii-text-border-width-thin: var(--wiii-border-width-05);
+  --wiii-title-lg-font: var(--wiii-typography-font-family-sans);
+  --wiii-title-lg-line-height: var(--wiii-typography-line-height-600);
+  --wiii-title-lg-size: var(--wiii-typography-font-size-600);
+  --wiii-title-lg-weight: var(--wiii-typography-weight-regular);
+  --wiii-title-md-font: var(--wiii-typography-font-family-sans);
+  --wiii-title-md-line-height: var(--wiii-typography-line-height-500);
+  --wiii-title-md-size: var(--wiii-typography-font-size-500);
+  --wiii-title-md-weight: var(--wiii-typography-weight-regular);
+  --wiii-title-sm-font: var(--wiii-typography-font-family-sans);
+  --wiii-title-sm-line-height: var(--wiii-typography-line-height-400);
+  --wiii-title-sm-size: var(--wiii-typography-font-size-400);
+  --wiii-title-sm-weight: var(--wiii-typography-weight-regular);
 }
 
 [data-typescale="light"] {
