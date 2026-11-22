@@ -81,7 +81,8 @@
   }
   
   .dismiss:hover {
-    background: var(--wiii-background-default-ghost-hover);
+    /* The chip's own icon color at 16%, so the hover shows on every color */
+    background: color-mix(in srgb, var(--chip-icon) 16%, transparent);
   }
   
   /* Focus ring in the chip's own icon color, drawn inside the X button,
