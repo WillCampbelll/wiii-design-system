@@ -51,7 +51,12 @@
   .icon svg {
     width: var(--chip-icon-size);
     height: var(--chip-icon-size);
-    stroke-width: var(--chip-icon-stroke);
+    stroke-width: var(--wiii-text-border-width-normal);
+  }
+
+  /* Measure the stroke in screen pixels, not in the icon's 24px grid */
+  .icon svg * {
+    vector-effect: non-scaling-stroke;
   }
   
   /* ----------------------------------------------------------------
@@ -77,7 +82,12 @@
   .dismiss svg {
     width: var(--chip-dismiss-icon-size);
     height: var(--chip-dismiss-icon-size);
-    stroke-width: var(--chip-dismiss-icon-stroke);
+    stroke-width: var(--wiii-text-border-width-normal);
+  }
+  
+  /* Measure the stroke in screen pixels, not in the icon's 24px grid */
+  .dismiss svg * {
+    vector-effect: non-scaling-stroke;
   }
   
   .dismiss:hover {
@@ -94,31 +104,24 @@
   
   /* ----------------------------------------------------------------
      Sizes
-     Icon strokes stay 1px at every size, like the Figma icons
-     (Lucide draws on a 24px grid, so stroke = 24 / icon size)
+     Icon strokes follow Text Border Width/Normal at every size
   ---------------------------------------------------------------- */
   .large {
     --chip-height: var(--wiii-size-240);
     --chip-icon-size: var(--wiii-size-160);
-    --chip-icon-stroke: 1.5;
     --chip-dismiss-icon-size: 0.875rem; /* 14px: no Size token for 14 */
-    --chip-dismiss-icon-stroke: 1.714;
   }
   
   .medium {
     --chip-height: var(--wiii-size-200);
     --chip-icon-size: 0.875rem; /* 14px */
-    --chip-icon-stroke: 1.714;
     --chip-dismiss-icon-size: 0.875rem;
-    --chip-dismiss-icon-stroke: 1.714;
   }
   
   .small {
     --chip-height: var(--wiii-size-160);
     --chip-icon-size: var(--wiii-size-120);
-    --chip-icon-stroke: 2;
     --chip-dismiss-icon-size: var(--wiii-size-120);
-    --chip-dismiss-icon-stroke: 2;
   }
   
   /* With an X, the X button sits flush against the right edge */

@@ -33,7 +33,12 @@
   .icon svg {
     width: var(--wiii-size-160);
     height: var(--wiii-size-160);
-    stroke-width: 1.5; /* 1px at 16px, matching the Figma icons */
+    stroke-width: var(--wiii-text-border-width-normal);
+  }
+
+  /* Measure the stroke in screen pixels, not in the icon's 24px grid */
+  .icon svg * {
+    vector-effect: non-scaling-stroke;
   }
   
   /* ----------------------------------------------------------------
