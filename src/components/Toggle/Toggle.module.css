@@ -1,0 +1,237 @@
+/* ----------------------------------------------------------------
+   Toggle
+   Built like Checkbox: the real <input> (with role="switch") sits
+   invisibly on top of the track we draw.
+
+   Each style sets two palettes on the toggle: --off-* and --on-*.
+   The track then picks one, depending on whether the input is checked.
+---------------------------------------------------------------- */
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--wiii-space-horizontal-s);
+  cursor: pointer;
+}
+
+/* Label positions: the label comes after the switch in the code,
+   so Left reverses the row, and Top reverses a column */
+.left {
+  flex-direction: row-reverse;
+}
+
+.top {
+  flex-direction: column-reverse;
+  align-items: flex-start;
+  gap: var(--wiii-space-vertical-xs);
+}
+
+/* The area the switch takes up */
+.control {
+  position: relative;
+  display: inline-flex;
+  flex-shrink: 0;
+  width: var(--toggle-width);
+  height: var(--toggle-height);
+}
+
+/* The real input: invisible, covering the whole switch */
+.input {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: inherit;
+}
+
+/* ----------------------------------------------------------------
+   Track and thumb
+---------------------------------------------------------------- */
+.track {
+  /* Off palette by default */
+  --track-bg: var(--off-track, transparent);
+  --track-border: var(--off-border, transparent);
+  --thumb-color: var(--off-thumb);
+  --thumb-border: transparent;
+  --thumb-icon: var(--off-icon);
+
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: var(--track-height);
+  transform: translateY(-50%);
+  border-radius: var(--wiii-shape-corner-radius);
+  background: var(--track-bg);
+  /* An inset shadow draws the outline inside the edge, like Figma's Inside stroke */
+  box-shadow: inset 0 0 0 var(--wiii-text-border-width-normal) var(--track-border);
+  transition: background-color 150ms ease, box-shadow 150ms ease;
+}
+
+.thumb {
+  position: absolute;
+  top: calc((var(--track-height) - var(--thumb-size)) / 2);
+  left: var(--thumb-inset);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--thumb-size);
+  height: var(--thumb-size);
+  border-radius: var(--wiii-shape-corner-radius);
+  background: var(--thumb-color);
+  box-shadow: inset 0 0 0 var(--wiii-text-border-width-normal) var(--thumb-border);
+  color: var(--thumb-icon);
+  transition: transform 150ms ease, background-color 150ms ease, box-shadow 150ms ease;
+}
+
+.thumb svg {
+  display: none;
+  width: var(--wiii-size-160);
+  height: var(--wiii-size-160);
+  stroke-width: var(--wiii-text-border-width-normal);
+}
+
+.thumb svg * {
+  vector-effect: non-scaling-stroke;
+}
+
+/* On: switch to the on palette, slide the thumb to the far end */
+.input:checked ~ .track {
+  --track-bg: var(--on-track, transparent);
+  --track-border: var(--on-border, transparent);
+  --thumb-color: var(--on-thumb);
+  --thumb-border: var(--on-thumb-border, transparent);
+  --thumb-icon: var(--on-icon);
+}
+
+.input:checked ~ .track .thumb {
+  transform: translateX(calc(var(--toggle-width) - var(--thumb-size) - 2 * var(--thumb-inset)));
+}
+
+/* × when off, ✓ when on */
+.input:not(:checked) ~ .track .offIcon,
+.input:checked ~ .track .onIcon {
+  display: block;
+}
+
+/* Disabled: gray thumb, white icon, no thumb outline */
+.input:disabled ~ .track {
+  --thumb-color: var(--wiii-icon-disabled-default);
+  --thumb-icon: var(--wiii-icon-default-inverted);
+  --thumb-border: transparent;
+}
+
+/* Focus ring: 2px, 3px outside the switch, only for keyboard focus */
+.control:has(.input:focus-visible)::after {
+  content: '';
+  position: absolute;
+  inset: calc(-1 * 0.1875rem);
+  border: var(--wiii-text-border-width-thick) solid var(--toggle-focus);
+  border-radius: var(--wiii-shape-corner-radius);
+  pointer-events: none;
+}
+
+/* Anyone who has "reduce motion" turned on gets an instant switch */
+@media (prefers-reduced-motion: reduce) {
+  .track,
+  .thumb {
+    transition: none;
+  }
+}
+
+.label {
+  color: var(--wiii-text-default-primary);
+  font-family: var(--wiii-body-font), sans-serif;
+  font-size: var(--wiii-body-size);
+  font-weight: var(--wiii-body-weight);
+  line-height: var(--toggle-label-line-height);
+}
+
+/* ----------------------------------------------------------------
+   Sizes
+---------------------------------------------------------------- */
+.default {
+  --toggle-width: 2.625rem; /* 42px */
+  --toggle-height: var(--wiii-size-240);
+  --track-height: var(--wiii-size-240);
+  --thumb-size: 1.125rem; /* 18px */
+  --thumb-inset: 0.1875rem; /* 3px */
+  --toggle-label-line-height: var(--wiii-body-line-height);
+}
+
+/* Small: the 16px thumb is taller than the 12px track and overhangs it */
+.small {
+  --toggle-width: var(--wiii-size-320);
+  --toggle-height: var(--wiii-size-160);
+  --track-height: var(--wiii-size-120);
+  --thumb-size: var(--wiii-size-160);
+  --thumb-inset: 0px;
+  --toggle-label-line-height: var(--wiii-body-line-height-compact);
+}
+
+/* ----------------------------------------------------------------
+   Styles: the off and on palettes, from the Figma variants
+---------------------------------------------------------------- */
+.filled {
+  --off-track: var(--wiii-surface-toggle);
+  --off-thumb: var(--wiii-icon-default-tertiary);
+  --off-icon: var(--wiii-icon-default-inverted);
+  --on-track: var(--wiii-background-default-inverted);
+  --on-thumb: var(--wiii-icon-default-inverted);
+  --on-icon: var(--wiii-icon-default-primary);
+  --toggle-focus: var(--wiii-border-default-strong);
+}
+
+.outlined {
+  --off-border: var(--wiii-icon-default-tertiary);
+  --off-thumb: var(--wiii-icon-default-tertiary);
+  --off-icon: var(--wiii-icon-default-inverted);
+  --on-border: var(--wiii-icon-default-primary);
+  --on-thumb: var(--wiii-icon-default-primary);
+  --on-icon: var(--wiii-icon-default-inverted);
+  --toggle-focus: var(--wiii-border-default-strong);
+}
+
+.filled.branded {
+  --on-track: var(--wiii-background-brand-primary);
+  --on-thumb: var(--wiii-icon-brand-on-brand);
+  --on-icon: var(--wiii-icon-brand-primary);
+  --toggle-focus: var(--wiii-border-brand-primary);
+}
+
+.outlined.branded {
+  --on-border: var(--wiii-icon-brand-primary);
+  --on-thumb: var(--wiii-icon-brand-primary);
+  --on-icon: var(--wiii-icon-brand-on-brand);
+  --toggle-focus: var(--wiii-border-brand-primary);
+}
+
+/* Small + Filled + On: the thumb gets an outline in the track's color */
+.filled.small {
+  --on-thumb-border: var(--wiii-border-default-strong);
+}
+
+.filled.small.branded {
+  --on-thumb-border: var(--wiii-border-brand-primary);
+}
+
+/* ----------------------------------------------------------------
+   Disabled
+---------------------------------------------------------------- */
+.filled .input:disabled ~ .track {
+  --track-bg: var(--wiii-surface-toggle);
+}
+
+.outlined .input:disabled ~ .track {
+  --track-border: var(--wiii-icon-disabled-default);
+}
+
+.disabled {
+  cursor: not-allowed;
+}
+
+.disabled .label {
+  color: var(--wiii-text-disabled-default);
+}
