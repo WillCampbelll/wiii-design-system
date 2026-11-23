@@ -1,0 +1,101 @@
+/* ----------------------------------------------------------------
+   Radio
+   Built like Checkbox: the real <input> sits invisibly on top of
+   the circle we draw. Each state only sets the --radio-* variables.
+---------------------------------------------------------------- */
+.radio {
+  --radio-color: var(--wiii-icon-default-primary);
+  --radio-label: var(--wiii-text-default-primary);
+
+  display: inline-flex;
+  flex-direction: column;
+}
+
+/* Circle + label, side by side, 8px apart */
+.row {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--wiii-space-horizontal-s);
+  cursor: pointer;
+}
+
+/* The 20px square the circle sits in, like Figma's icon frame */
+.control {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: var(--wiii-size-200);
+  height: var(--wiii-size-200);
+}
+
+/* The real radio: invisible, but covering the whole 20px control */
+.input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: inherit;
+}
+
+/* The circle we draw: 15px across, like the Figma icon/circle */
+.circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 0.9375rem; /* 15px */
+  height: 0.9375rem;
+  border: var(--wiii-text-border-width-normal) solid var(--radio-color);
+  border-radius: 50%;
+}
+
+/* The 8px dot: hidden until selected */
+.dot {
+  display: none;
+  width: var(--wiii-size-80);
+  height: var(--wiii-size-80);
+  border-radius: 50%;
+  background: var(--radio-color);
+}
+
+.input:checked + .circle .dot {
+  display: block;
+}
+
+.label {
+  color: var(--radio-label);
+  font-family: var(--wiii-body-font), sans-serif;
+  font-size: var(--wiii-body-size);
+  font-weight: var(--wiii-body-weight);
+  line-height: var(--wiii-body-line-height);
+}
+
+/* Focus ring: a 2px circle around the 20px control, only for keyboard focus */
+.control:has(.input:focus-visible)::after {
+  content: '';
+  position: absolute;
+  inset: calc(-1 * var(--wiii-border-width-10));
+  border: var(--wiii-text-border-width-thick) solid var(--wiii-border-default-strong);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* ----------------------------------------------------------------
+   States
+---------------------------------------------------------------- */
+.error {
+  --radio-color: var(--wiii-icon-danger-primary);
+}
+
+.disabled {
+  --radio-color: var(--wiii-icon-disabled-default);
+  --radio-label: var(--wiii-text-disabled-default);
+}
+
+.disabled .row {
+  cursor: not-allowed;
+}
