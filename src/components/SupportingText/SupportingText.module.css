@@ -1,0 +1,50 @@
+/* ----------------------------------------------------------------
+   Supporting Text: the helper or error message under a form control.
+   Matches .Supporting Text in Figma: 8px above, 2px in from the left,
+   4px between the icon and the text.
+---------------------------------------------------------------- */
+.supportingText {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--wiii-space-horizontal-xs);
+  margin: 0;
+  padding: var(--wiii-space-vertical-s) 0 0 var(--wiii-space-horizontal-xxs);
+
+  color: var(--supporting-text-color);
+  font-family: var(--wiii-caption-font), sans-serif;
+  font-size: var(--wiii-caption-size);
+  font-weight: var(--wiii-caption-weight);
+  line-height: var(--wiii-caption-line-height);
+}
+
+.icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  color: var(--supporting-text-icon-color, currentColor);
+}
+
+.icon svg {
+  width: var(--wiii-size-160);
+  height: var(--wiii-size-160);
+  stroke-width: var(--wiii-text-border-width-normal);
+}
+
+.icon svg * {
+  vector-effect: non-scaling-stroke;
+}
+
+/* ----------------------------------------------------------------
+   Tones
+---------------------------------------------------------------- */
+.neutral {
+  --supporting-text-color: var(--wiii-text-default-secondary);
+}
+
+.error {
+  --supporting-text-color: var(--wiii-text-danger-primary);
+  --supporting-text-icon-color: var(--wiii-icon-danger-primary);
+}
+
+.disabled {
+  --supporting-text-color: var(--wiii-text-disabled-default);
+}
