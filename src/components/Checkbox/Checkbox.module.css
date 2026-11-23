@@ -1,0 +1,120 @@
+/* ----------------------------------------------------------------
+   Checkbox
+   The real <input> sits invisibly on top of the box we draw, so it
+   still handles clicks, the keyboard, screen readers and forms.
+   Each state only sets the --checkbox-* variables.
+---------------------------------------------------------------- */
+.checkbox {
+  --checkbox-color: var(--wiii-icon-default-primary);
+  --checkbox-mark: var(--wiii-icon-default-inverted);
+  --checkbox-label: var(--wiii-text-default-primary);
+
+  display: inline-flex;
+  flex-direction: column;
+}
+
+/* Box + label, side by side, 8px apart */
+.row {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--wiii-space-horizontal-s);
+  cursor: pointer;
+}
+
+/* The 20px square the box sits in, like Figma's icon frame */
+.control {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: var(--wiii-size-200);
+  height: var(--wiii-size-200);
+}
+
+/* The real checkbox: invisible, but covering the whole 20px control */
+.input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: inherit;
+}
+
+/* The box we draw: a 15px rounded square, like the Figma icon/square */
+.box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 0.9375rem; /* 15px */
+  height: 0.9375rem;
+  border: var(--wiii-text-border-width-normal) solid var(--checkbox-color);
+  border-radius: 0.1042rem; /* 1.67px, the corner of the Figma square */
+  color: var(--checkbox-mark);
+}
+
+/* Check and minus: hidden until needed */
+.box svg {
+  display: none;
+  flex-shrink: 0;
+  width: 0.8125rem; /* 13px */
+  height: 0.8125rem;
+  stroke-width: var(--wiii-text-border-width-normal);
+}
+
+.box svg * {
+  vector-effect: non-scaling-stroke;
+}
+
+.label {
+  color: var(--checkbox-label);
+  font-family: var(--wiii-body-font), sans-serif;
+  font-size: var(--wiii-body-size);
+  font-weight: var(--wiii-body-weight);
+  line-height: var(--wiii-body-line-height);
+}
+
+/* ----------------------------------------------------------------
+   Checked and indeterminate: fill the box, show the right mark.
+   ":checked" and ":indeterminate" come from the real input,
+   and "+" means "the box right after it".
+---------------------------------------------------------------- */
+.input:checked + .box,
+.input:indeterminate + .box {
+  background: var(--checkbox-color);
+}
+
+.input:checked:not(:indeterminate) + .box .check,
+.input:indeterminate + .box .minus {
+  display: block;
+}
+
+/* Focus ring: 2px around the 20px control, only for keyboard focus */
+.control:has(.input:focus-visible)::after {
+  content: '';
+  position: absolute;
+  inset: calc(-1 * var(--wiii-border-width-10));
+  border: var(--wiii-text-border-width-thick) solid var(--wiii-border-default-strong);
+  border-radius: var(--wiii-corner-radius-20);
+  pointer-events: none;
+}
+
+/* ----------------------------------------------------------------
+   States
+---------------------------------------------------------------- */
+.error {
+  --checkbox-color: var(--wiii-icon-danger-primary);
+  --checkbox-mark: var(--wiii-icon-danger-on-danger);
+}
+
+.disabled {
+  --checkbox-color: var(--wiii-icon-disabled-default);
+  --checkbox-label: var(--wiii-text-disabled-default);
+}
+
+.disabled .row {
+  cursor: not-allowed;
+}
