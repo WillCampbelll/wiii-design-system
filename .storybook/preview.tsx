@@ -84,6 +84,19 @@ const preview: Preview = {
         dynamicTitle: true,
       },
     },
+    background: {
+      description: 'Page background, with its matching Surface mode',
+      toolbar: {
+        title: 'Background',
+        icon: 'photo',
+        items: [
+          { value: 'primary', title: 'Primary bg' },
+          { value: 'secondary', title: 'Secondary bg' },
+          { value: 'tertiary', title: 'Tertiary bg' },
+        ],
+        dynamicTitle: true,
+      },
+    },
   },
 
   initialGlobals: {
@@ -93,6 +106,7 @@ const preview: Preview = {
     typescale: 'base',
     shape: 'square',
     roundness: 'small',
+    background: 'primary',
   },
 
   decorators: [
@@ -104,6 +118,9 @@ const preview: Preview = {
       html.dataset.typescale = context.globals.typescale
       html.dataset.shape = context.globals.shape
       html.dataset.roundness = context.globals.roundness
+      // The page background and its Surface mode always change together (see preview.css)
+      html.dataset.background = context.globals.background
+      html.dataset.surface = `on-${context.globals.background}-bg`
       return <Story />
     },
   ],

@@ -1,0 +1,19 @@
+/* ----------------------------------------------------------------
+   Surface: paints a background. The Surface mode that goes with it
+   is set in Surface.tsx (data-surface), so the two always match.
+---------------------------------------------------------------- */
+.surface {
+  color: var(--wiii-text-default-primary);
+}
+
+.primary {
+  background: var(--wiii-background-default-primary);
+}
+
+.secondary {
+  background: var(--wiii-background-default-secondary);
+}
+
+.tertiary {
+  background: var(--wiii-background-default-tertiary);
+}

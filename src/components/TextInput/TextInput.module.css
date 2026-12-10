@@ -1,0 +1,208 @@
+/* ----------------------------------------------------------------
+   Text Input
+   Three parts, top to bottom: the label, the field (the box or
+   underline, with the real <input> filling it), and the message.
+
+   Each style and state only sets variables (--field-*, --border-*,
+   --text-*); the shared rules below draw everything from them.
+---------------------------------------------------------------- */
+.textInput {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+
+  --border-width: var(--wiii-text-border-width-normal);
+  --label-color: var(--wiii-text-default-secondary);
+  --text-color: var(--wiii-text-default-primary);
+  --placeholder-color: var(--wiii-text-default-tertiary);
+}
+
+/* Label above the field (Large, Medium, Small) */
+.label {
+  padding-bottom: var(--wiii-space-vertical-s);
+  overflow: hidden;
+  color: var(--label-color);
+  font-family: var(--wiii-label-font), sans-serif;
+  font-size: var(--wiii-label-size);
+  font-weight: var(--wiii-label-weight);
+  line-height: var(--wiii-label-line-height);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* The field: background, corners and border. The border is an inset
+   shadow, so it sits inside the edge like Figma's Inside stroke and
+   never changes the field's size when it gets thicker. */
+.field {
+  display: flex;
+  align-items: center;
+  height: var(--field-height);
+  border-radius: var(--wiii-shape-corner-radius);
+  background: var(--field-bg);
+  box-shadow: var(--field-border);
+  cursor: text;
+}
+
+/* The real input fills the field, so a click anywhere in it starts typing */
+.input {
+  flex: 1;
+  min-width: 0;
+  /* border-box: the padding sits inside the field's height instead of adding to it */
+  box-sizing: border-box;
+  height: 100%;
+  margin: 0;
+  padding: var(--input-padding-top, 0) var(--input-padding-right, var(--wiii-space-horizontal-l))
+    var(--input-padding-bottom, 0) var(--wiii-space-horizontal-l);
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  /* The field shows focus with its border, so the browser's own outline isn't needed */
+  outline: none;
+
+  color: var(--text-color);
+  caret-color: var(--wiii-icon-default-primary);
+  font-family: var(--wiii-body-font), sans-serif;
+  font-size: var(--wiii-body-size);
+  font-weight: var(--wiii-body-weight);
+  line-height: var(--wiii-body-line-height-compact);
+}
+
+.input::placeholder {
+  color: var(--placeholder-color);
+  /* Firefox fades placeholders by default */
+  opacity: 1;
+  -webkit-text-fill-color: var(--placeholder-color);
+}
+
+/* The alert icon inside the field (Error) */
+.alertIcon {
+  flex-shrink: 0;
+  width: var(--wiii-size-160);
+  height: var(--wiii-size-160);
+  margin-right: var(--wiii-space-horizontal-m);
+  color: var(--wiii-icon-danger-primary);
+}
+
+/* The message underneath: 4px below the field, lined up with the label */
+.textInput .message {
+  padding: var(--wiii-space-vertical-xs) 0 0;
+}
+
+/* ----------------------------------------------------------------
+   Sizes: the height of the field
+---------------------------------------------------------------- */
+.xlarge {
+  --field-height: var(--wiii-size-560);
+}
+
+.large {
+  --field-height: var(--wiii-size-480);
+}
+
+.medium {
+  --field-height: var(--wiii-size-400);
+}
+
+.small {
+  --field-height: var(--wiii-size-320);
+}
+
+/* XLarge: the label sits inside the field, above the text.
+   The label and the text (with 4px between) are centered in the field;
+   the input's padding leaves room for the label at the top. */
+.xlarge {
+  --label-top: calc(
+    (var(--field-height) - var(--wiii-label-line-height) - var(--wiii-space-vertical-xs) -
+        var(--wiii-body-line-height-compact)) / 2
+  );
+  --input-padding-top: calc(var(--label-top) + var(--wiii-label-line-height) + var(--wiii-space-vertical-xs));
+  --input-padding-bottom: var(--label-top);
+}
+
+.xlarge .label {
+  position: absolute;
+  top: var(--label-top);
+  right: var(--wiii-space-horizontal-l);
+  left: var(--wiii-space-horizontal-l);
+  z-index: 1;
+  padding: 0;
+  /* Clicks go through the label to the input underneath */
+  pointer-events: none;
+}
+
+/* XLarge's message lines up with the text inside the field */
+.xlarge .message {
+  padding-left: var(--wiii-space-horizontal-l);
+}
+
+/* ----------------------------------------------------------------
+   Styles
+---------------------------------------------------------------- */
+/* Filled: a background with a line along the bottom */
+.filled {
+  --field-bg: var(--wiii-surface-default);
+  --border-color: var(--wiii-border-default-secondary);
+}
+
+.filled .field {
+  --field-border: none;
+  /* Never fully round: on Circular, Filled stops at Round + XLarge corners */
+  border-radius: var(--wiii-shape-corner-radius-capped);
+  /* The bottom line is a straight strip painted along the bottom of the background.
+     The rounded corners clip its ends, like the square stroke inside Figma's
+     clipped Content frame, so it never curves up the sides. */
+  background-image: linear-gradient(to top, var(--border-color) var(--border-width), transparent var(--border-width));
+}
+
+/* Outlined: a border all the way around */
+.outlined {
+  --field-bg: var(--wiii-background-default-primary);
+  --border-color: var(--wiii-border-default-primary);
+}
+
+.outlined .field {
+  --field-border: inset 0 0 0 var(--border-width) var(--border-color);
+}
+
+/* ----------------------------------------------------------------
+   States
+---------------------------------------------------------------- */
+/* Focus: thicker brand border. Any focus counts, mouse or keyboard,
+   since clicking into a field means you're about to type. */
+.textInput:focus-within {
+  --border-width: var(--wiii-text-border-width-thick);
+  --border-color: var(--wiii-border-brand-primary);
+}
+
+/* Error: thicker red border, and the text makes room for the alert icon.
+   Written as .textInput.error so it outranks the focus rule above
+   and stays red while you type. */
+.textInput.error {
+  --border-width: var(--wiii-text-border-width-thick);
+  --border-color: var(--wiii-border-danger-primary);
+  --input-padding-right: var(--wiii-space-horizontal-s);
+}
+
+.error.xlarge .label {
+  right: calc(var(--wiii-space-horizontal-m) + var(--wiii-size-160) + var(--wiii-space-horizontal-s));
+}
+
+/* Disabled: gray border and text */
+.disabled {
+  --border-color: var(--wiii-border-disabled-default);
+  --label-color: var(--wiii-text-disabled-default);
+  --text-color: var(--wiii-text-disabled-default);
+  --placeholder-color: var(--wiii-text-disabled-default);
+}
+
+.disabled .field,
+.disabled .input {
+  cursor: not-allowed;
+}
+
+/* Safari fades disabled text on its own; use our color as-is */
+.input:disabled {
+  opacity: 1;
+  -webkit-text-fill-color: var(--text-color);
+}

@@ -3,3 +3,12 @@ body {
     color: var(--wiii-text-default-primary);
     font-family: var(--wiii-typography-font-family-sans), sans-serif;
   }
+
+/* The Background toolbar option paints the page. preview.tsx sets the matching Surface mode. */
+html[data-background='secondary'] body {
+  background: var(--wiii-background-default-secondary);
+}
+
+html[data-background='tertiary'] body {
+  background: var(--wiii-background-default-tertiary);
+}

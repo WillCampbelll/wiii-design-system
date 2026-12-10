@@ -593,6 +593,7 @@
 :root,
 [data-roundness] {
   --wiii-shape-corner-radius: var(--wiii-corner-radius-none);
+  --wiii-shape-corner-radius-capped: var(--wiii-corner-radius-none);
 }
 
 [data-brand="neutral"] {
@@ -1253,18 +1254,21 @@
 [data-shape="square"] [data-roundness],
 [data-shape="square"][data-roundness] {
   --wiii-shape-corner-radius: var(--wiii-corner-radius-none);
+  --wiii-shape-corner-radius-capped: var(--wiii-corner-radius-none);
 }
 
 [data-shape="circular"],
 [data-shape="circular"] [data-roundness],
 [data-shape="circular"][data-roundness] {
   --wiii-shape-corner-radius: var(--wiii-corner-radius-circular);
+  --wiii-shape-corner-radius-capped: var(--wiii-corner-radius-80);
 }
 
 [data-shape="round"],
 [data-shape="round"] [data-roundness],
 [data-shape="round"][data-roundness] {
   --wiii-shape-corner-radius: var(--wiii-roundness-corner-radius);
+  --wiii-shape-corner-radius-capped: var(--wiii-roundness-corner-radius);
 }
 
 [data-surface="static"] {

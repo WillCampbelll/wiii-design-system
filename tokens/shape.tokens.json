@@ -44,6 +44,38 @@
         },
         "$type": "dimension",
         "$value": "{primitives.Corner Radius.None}"
+      },
+      "Corner Radius Capped": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:147:2",
+            "figmaResolvedType": "FLOAT",
+            "lastSyncedAt": "2026-12-10T17:20:00.000Z",
+            "lastSyncedValue": {
+              "Circular": {
+                "reference": "{primitives.Corner Radius.80}"
+              },
+              "Round": {
+                "reference": "{roundness.Roundness.Corner Radius}"
+              },
+              "Square": {
+                "reference": "{primitives.Corner Radius.None}"
+              }
+            },
+            "modes": {
+              "Circular": "{primitives.Corner Radius.80}",
+              "Round": "{roundness.Roundness.Corner Radius}"
+            },
+            "primaryMode": "Square",
+            "scopes": [
+              "CORNER_RADIUS"
+            ],
+            "variableId": "VariableID:1613:20646"
+          }
+        },
+        "$description": "Like Shape/Corner Radius, but Circular stops at Round + XLarge (Corner Radius/80) instead of a full pill. For components that should never be fully round, such as Filled text fields.",
+        "$type": "dimension",
+        "$value": "{primitives.Corner Radius.None}"
       }
     }
   }
