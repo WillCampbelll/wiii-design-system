@@ -1,0 +1,235 @@
+/* ----------------------------------------------------------------
+   Tabs
+   Each style and state only sets variables:
+     --tab-text, --tab-icon   label and icon colors
+     --tab-bg                 background (Contained, Pill)
+     --tab-outline            outline drawn inside the edge (Pill, focus)
+     --line-color/-width      the line along the bottom (divider or indicator)
+   The shared .tab rules below draw everything from them.
+---------------------------------------------------------------- */
+
+/* The row of tabs. It hugs its tabs, like the Figma examples. */
+.list {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+}
+
+/* Pills have 8px between them. Underline and Contained tabs touch, so their lines join up;
+   Contained tabs without a divider get the 8px gap too. */
+.pillList,
+.containedList:not(.withDivider) {
+  gap: var(--wiii-space-horizontal-s);
+}
+
+/* ----------------------------------------------------------------
+   One tab
+---------------------------------------------------------------- */
+.tab {
+  --tab-text: var(--wiii-text-default-secondary);
+  --tab-icon: var(--wiii-icon-default-secondary);
+  --tab-bg: transparent;
+  --tab-outline: none;
+  --divider-color: var(--wiii-border-default-secondary);
+  --line-color: transparent;
+  --line-width: 0px;
+
+  position: relative;
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: var(--wiii-space-horizontal-s);
+  box-sizing: border-box;
+  height: var(--tab-height);
+  margin: 0;
+  padding: 0 var(--wiii-space-horizontal-l);
+  border: 0;
+  border-radius: var(--tab-radius);
+  outline: none;
+  /* The bottom line is a straight strip painted along the bottom of the background.
+     Rounded corners clip its ends, like Figma's clipped frame (same as the Filled Text Input). */
+  background-color: var(--tab-bg);
+  background-image: linear-gradient(to top, var(--line-color) var(--line-width), transparent var(--line-width));
+  box-shadow: var(--tab-outline);
+  cursor: pointer;
+
+  color: var(--tab-text);
+  font-family: var(--wiii-body-font), sans-serif;
+  font-size: var(--wiii-body-size);
+  font-weight: var(--wiii-body-weight);
+  line-height: var(--wiii-body-line-height-compact);
+  white-space: nowrap;
+}
+
+.icon {
+  display: inline-flex;
+  color: var(--tab-icon);
+}
+
+.icon svg {
+  width: var(--wiii-size-160);
+  height: var(--wiii-size-160);
+  stroke-width: var(--wiii-text-border-width-normal);
+}
+
+.icon svg * {
+  vector-effect: non-scaling-stroke;
+}
+
+/* Icon-only tabs are square, with the icon centered */
+.iconOnly {
+  width: var(--tab-height);
+  padding: 0;
+}
+
+/* ----------------------------------------------------------------
+   Sizes
+---------------------------------------------------------------- */
+.large {
+  --tab-height: var(--wiii-size-480);
+}
+
+.medium {
+  --tab-height: var(--wiii-size-400);
+}
+
+.small {
+  --tab-height: var(--wiii-size-320);
+}
+
+/* ----------------------------------------------------------------
+   Styles: corners and resting background
+---------------------------------------------------------------- */
+.underline {
+  --tab-radius: var(--wiii-corner-radius-none);
+}
+
+.contained {
+  --tab-radius: var(--wiii-shape-corner-radius);
+  --tab-bg: var(--wiii-surface-subtle);
+}
+
+/* Large and Medium Contained tabs sit on their line: only the top corners round,
+   and they never go fully round (Shape/Corner Radius Capped). Small keeps all four. */
+.contained.large,
+.contained.medium {
+  --tab-radius: var(--wiii-shape-corner-radius-capped) var(--wiii-shape-corner-radius-capped) 0 0;
+}
+
+/* Pills are always fully round, whatever the Shape mode */
+.pill {
+  --tab-radius: var(--wiii-corner-radius-circular);
+  --tab-outline: inset 0 0 0 var(--wiii-text-border-width-normal) var(--wiii-border-default-tertiary);
+}
+
+/* Show Divider: a thin line under every tab (Underline and Contained) */
+.withDivider > .tab {
+  --line-color: var(--divider-color);
+  --line-width: var(--wiii-text-border-width-normal);
+}
+
+/* ----------------------------------------------------------------
+   Hover (tabs that aren't selected or disabled)
+---------------------------------------------------------------- */
+.tab:hover:not([data-state='active']):not(:disabled) {
+  --tab-text: var(--wiii-text-default-primary);
+  --tab-icon: var(--wiii-icon-default-primary);
+}
+
+.contained:hover:not([data-state='active']):not(:disabled) {
+  --tab-bg: var(--wiii-surface-default);
+}
+
+/* A gray indicator on hover; the selected tab's is the brand color */
+.withIndicator > .tab:hover:not([data-state='active']):not(:disabled) {
+  --line-color: var(--wiii-border-default-tertiary);
+  --line-width: var(--wiii-text-border-width-thick);
+}
+
+.pill:hover:not([data-state='active']):not(:disabled) {
+  --tab-bg: var(--wiii-background-brand-primary);
+  --tab-text: var(--wiii-text-brand-on-brand);
+  --tab-icon: var(--wiii-icon-brand-on-brand);
+  --tab-outline: none;
+}
+
+/* ----------------------------------------------------------------
+   Selected (Active in Figma). Radix marks it data-state="active".
+---------------------------------------------------------------- */
+.tab[data-state='active'] {
+  --tab-text: var(--wiii-text-default-primary);
+  --tab-icon: var(--wiii-icon-default-primary);
+}
+
+.contained[data-state='active'] {
+  --tab-bg: var(--wiii-surface-default);
+}
+
+.withIndicator > .tab[data-state='active'] {
+  --line-color: var(--wiii-border-brand-primary);
+  --line-width: var(--wiii-text-border-width-thick);
+}
+
+.pill[data-state='active'] {
+  --tab-bg: var(--wiii-background-brand-primary);
+  --tab-text: var(--wiii-text-brand-on-brand);
+  --tab-icon: var(--wiii-icon-brand-on-brand);
+  --tab-outline: none;
+}
+
+/* ----------------------------------------------------------------
+   Focus (keyboard only)
+---------------------------------------------------------------- */
+/* Underline and Contained: a 2px brand box just inside the tab */
+.underline:focus-visible,
+.contained:focus-visible {
+  --tab-text: var(--wiii-text-default-primary);
+  --tab-icon: var(--wiii-icon-default-primary);
+  --tab-outline: inset 0 0 0 var(--wiii-text-border-width-thick) var(--wiii-border-brand-primary);
+}
+
+.contained:focus-visible {
+  --tab-bg: var(--wiii-surface-default);
+}
+
+/* Pill: a 2px brand ring 3px outside, like Button and Toggle */
+.pill:focus-visible::after {
+  content: '';
+  position: absolute;
+  inset: calc(-1 * 0.1875rem);
+  border: var(--wiii-text-border-width-thick) solid var(--wiii-border-brand-primary);
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+/* ----------------------------------------------------------------
+   Disabled
+---------------------------------------------------------------- */
+.tab:disabled {
+  --tab-text: var(--wiii-text-disabled-default);
+  --tab-icon: var(--wiii-icon-disabled-default);
+  --divider-color: var(--wiii-border-disabled-default);
+  cursor: not-allowed;
+}
+
+.contained:disabled {
+  --tab-bg: var(--wiii-background-disabled-default);
+}
+
+.pill:disabled {
+  --tab-outline: inset 0 0 0 var(--wiii-text-border-width-normal) var(--wiii-border-disabled-default);
+}
+
+/* ----------------------------------------------------------------
+   Panel: the content area. It can take keyboard focus
+   (Tab moves from the tabs into it), so it gets a focus ring.
+---------------------------------------------------------------- */
+.panel {
+  outline: none;
+}
+
+.panel:focus-visible {
+  outline: var(--wiii-text-border-width-thick) solid var(--wiii-border-brand-primary);
+  outline-offset: var(--wiii-size-20);
+}
