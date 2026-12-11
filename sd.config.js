@@ -14,7 +14,8 @@ StyleDictionary.registerTransform({
   name: 'size/px-to-rem',
   type: 'value',
   filter: (token) => token.$type === 'dimension' && typeof token.$value === 'number',
-  transform: (token) => (token.$value === 0 ? '0' : `${token.$value / 16}rem`),
+  // Zero is written as 0px (not a plain 0) so it still works inside calc(), e.g. calc(1rem - 0px)
+  transform: (token) => (token.$value === 0 ? '0px' : `${token.$value / 16}rem`),
 });
 
 // Fix 3: turn weight names into the numbers CSS understands

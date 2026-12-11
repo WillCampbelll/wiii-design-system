@@ -1,0 +1,49 @@
+/* ----------------------------------------------------------------
+   Menu: the parts that aren't shared with Option List
+---------------------------------------------------------------- */
+
+/* The gap between trigger and panel: attached on Square, floating 4px away
+   on Round and Circular (Shape/Floating Offset). Radix marks which side
+   of the trigger the panel opened on, so the gap goes on that side. */
+.panel[data-side='bottom'] {
+  margin-top: var(--wiii-shape-floating-offset);
+}
+
+.panel[data-side='top'] {
+  margin-bottom: var(--wiii-shape-floating-offset);
+}
+
+.panel[data-side='right'] {
+  margin-left: var(--wiii-shape-floating-offset);
+}
+
+.panel[data-side='left'] {
+  margin-right: var(--wiii-shape-floating-offset);
+}
+
+/* The arrow points up while the menu is open */
+.chevron {
+  transition: transform 150ms ease;
+}
+
+.trigger[data-state='open'] .chevron {
+  transform: rotate(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chevron {
+    transition: none;
+  }
+}
+
+/* Icon Button, open: the same color as the panel (Surface/Default), like in Figma */
+.iconTrigger[data-state='open'] {
+  --button-bg: var(--wiii-surface-default);
+  --button-bg-hover: var(--wiii-surface-default);
+}
+
+/* Combo Button: the main button and the arrow button, 1px apart like in Figma */
+.combo {
+  display: inline-flex;
+  gap: 1px;
+}

@@ -1,0 +1,201 @@
+/* ----------------------------------------------------------------
+   Option List: the shared look of floating lists.
+   Menu uses these classes now; Select and Combobox will too.
+   Matches the Option List page in Figma: Option List (the panel),
+   Option List Item, Group Label and Option List Divider.
+---------------------------------------------------------------- */
+
+/* The panel (Option List). Its background is Surface/Default, so it follows
+   the Surface mode of wherever it opens (Menu copies that mode onto the panel). */
+.panel {
+  box-sizing: border-box;
+  min-width: 10rem; /* 160px */
+  overflow: hidden;
+  /* Square: items run edge to edge. Round and Circular: 8px around the edges (Shape/Panel Padding) */
+  padding: var(--wiii-shape-panel-padding);
+  /* Never a pill: on Circular, panels use 16px corners (Shape/Corner Radius Panel) */
+  border-radius: var(--wiii-shape-corner-radius-panel);
+  background: var(--wiii-surface-default);
+  /* Figma effect style "Shadows/Option List" (effect styles aren't variables, so it's written here) */
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.3);
+  color: var(--wiii-text-default-primary);
+  outline: none;
+}
+
+/* ----------------------------------------------------------------
+   Option List Item
+---------------------------------------------------------------- */
+.item {
+  /* Colors at rest, on hover, and the keyboard focus outline. Type = Danger swaps them all. */
+  --item-text: var(--wiii-text-default-primary);
+  --item-icon: var(--wiii-icon-default-primary);
+  --item-hover-bg: var(--wiii-surface-hover);
+  --item-hover-text: var(--wiii-text-default-primary);
+  --item-hover-icon: var(--wiii-icon-default-primary);
+  --item-focus: var(--wiii-border-brand-primary);
+
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--wiii-space-horizontal-s);
+  box-sizing: border-box;
+  padding: var(--item-padding-y) var(--wiii-space-horizontal-l);
+  border-radius: var(--wiii-shape-corner-radius);
+  outline: none;
+  cursor: pointer;
+  user-select: none;
+
+  color: var(--item-text);
+  font-family: var(--wiii-body-font), sans-serif;
+  font-size: var(--wiii-body-size);
+  font-weight: var(--wiii-body-weight);
+  line-height: var(--wiii-body-line-height-compact);
+}
+
+/* Item heights come from the padding above and below the 16px text line */
+.large {
+  --item-padding-y: var(--wiii-space-horizontal-l); /* 48px tall */
+}
+
+.medium {
+  --item-padding-y: var(--wiii-space-horizontal-m); /* 40px */
+}
+
+.small {
+  --item-padding-y: var(--wiii-space-horizontal-s); /* 32px */
+}
+
+.xsmall {
+  --item-padding-y: var(--wiii-space-horizontal-xs); /* 24px */
+}
+
+/* The label (and optional second line) take up the free space */
+.itemText {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--wiii-space-horizontal-xs);
+  min-width: 0;
+}
+
+/* Line 2 in Figma */
+.description {
+  color: var(--wiii-text-default-secondary);
+  font-family: var(--wiii-label-font), sans-serif;
+  font-size: var(--wiii-label-size);
+  font-weight: var(--wiii-label-weight);
+  line-height: var(--wiii-label-line-height);
+}
+
+/* Decorations: the icon on the left, and the shortcut / submenu arrow on the right */
+.icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  color: var(--item-icon);
+}
+
+.icon svg {
+  width: var(--wiii-size-160);
+  height: var(--wiii-size-160);
+  stroke-width: var(--wiii-text-border-width-normal);
+}
+
+.icon svg * {
+  vector-effect: non-scaling-stroke;
+}
+
+/* Option Item Decoration, Type = Text (e.g. a keyboard shortcut) */
+.shortcut {
+  flex-shrink: 0;
+  color: var(--wiii-text-default-tertiary);
+}
+
+/* The highlighted item (Radix marks it data-highlighted), and a submenu item whose submenu is open.
+   The panel's data-input says whether the person is using a mouse or the keyboard. */
+
+/* Hover (mouse): a fill, light gray or light red for Danger */
+.panel:not([data-input='keyboard']) .item[data-highlighted],
+.item[data-state='open'] {
+  --item-text: var(--item-hover-text);
+  --item-icon: var(--item-hover-icon);
+  background: var(--item-hover-bg);
+}
+
+/* Focus (keyboard): a 1px outline just inside the item, no fill (brand, or red for Danger) */
+.panel[data-input='keyboard'] .item[data-highlighted] {
+  box-shadow: inset 0 0 0 var(--wiii-text-border-width-normal) var(--item-focus);
+}
+
+/* Type = Danger: red text and icon; a light red fill on hover; a red focus outline */
+.danger {
+  --item-text: var(--wiii-text-danger-primary);
+  --item-icon: var(--wiii-icon-danger-primary);
+  --item-hover-bg: var(--wiii-background-danger-tertiary-hover);
+  --item-hover-text: var(--wiii-text-danger-on-danger-tertiary);
+  --item-hover-icon: var(--wiii-icon-danger-on-danger-tertiary);
+  --item-focus: var(--wiii-border-danger-primary);
+}
+
+.item[data-disabled] {
+  --item-text: var(--wiii-text-disabled-default);
+  --item-icon: var(--wiii-icon-disabled-default);
+  cursor: not-allowed;
+}
+
+.item[data-disabled] .shortcut,
+.item[data-disabled] .description {
+  color: var(--wiii-text-disabled-default);
+}
+
+/* ----------------------------------------------------------------
+   Group Label
+   More space above when it's the first thing in the list (Top = Yes).
+   That space is measured from the panel's edge, so the panel's own
+   padding is taken off (like the Spacing = 8px Group Labels in Figma).
+---------------------------------------------------------------- */
+.groupLabel {
+  padding: var(--wiii-space-horizontal-s) var(--wiii-space-horizontal-l) var(--wiii-space-horizontal-xs);
+  color: var(--wiii-text-default-tertiary);
+  font-family: var(--wiii-label-font), sans-serif;
+  font-size: var(--wiii-label-size);
+  font-weight: var(--wiii-label-weight);
+  line-height: var(--wiii-label-line-height);
+}
+
+.xsmall .groupLabel,
+.groupLabel.xsmall {
+  padding-top: var(--wiii-space-horizontal-xs);
+}
+
+/* Top = Yes */
+.large {
+  --label-top: var(--wiii-space-horizontal-l);
+}
+
+.medium,
+.small {
+  --label-top: var(--wiii-space-horizontal-m);
+}
+
+.xsmall {
+  --label-top: var(--wiii-space-horizontal-s);
+}
+
+.panel > .groupLabel:first-child,
+.panel > :first-child > .groupLabel:first-child {
+  padding-top: calc(var(--label-top) - var(--wiii-shape-panel-padding));
+}
+
+/* ----------------------------------------------------------------
+   Option List Divider: a 1px line with 8px (or 4px when Small/XSmall) above and below
+---------------------------------------------------------------- */
+.divider {
+  height: var(--wiii-text-border-width-normal);
+  margin: var(--wiii-space-vertical-s) 0;
+  background: var(--wiii-border-default-primary);
+}
+
+.small > .divider,
+.xsmall > .divider {
+  margin: var(--wiii-space-vertical-xs) 0;
+}

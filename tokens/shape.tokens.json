@@ -76,6 +76,102 @@
         "$description": "Like Shape/Corner Radius, but Circular stops at Round + XLarge (Corner Radius/80) instead of a full pill. For components that should never be fully round, such as Filled text fields.",
         "$type": "dimension",
         "$value": "{primitives.Corner Radius.None}"
+      },
+      "Floating Offset": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:147:2",
+            "figmaResolvedType": "FLOAT",
+            "lastSyncedAt": "2026-12-10T23:10:00.000Z",
+            "lastSyncedValue": {
+              "Circular": {
+                "reference": "{layout.Space.Vertical.XS}"
+              },
+              "Round": {
+                "reference": "{layout.Space.Vertical.XS}"
+              },
+              "Square": {
+                "reference": "{layout.Space.Vertical.None}"
+              }
+            },
+            "modes": {
+              "Circular": "{layout.Space.Vertical.XS}",
+              "Round": "{layout.Space.Vertical.XS}"
+            },
+            "primaryMode": "Square",
+            "scopes": [
+              "GAP"
+            ],
+            "variableId": "VariableID:1649:130928"
+          }
+        },
+        "$description": "Gap between a trigger and the panel it opens (Menu, and later Select and Combobox). Square: attached (0). Round and Circular: floats 4px away.",
+        "$type": "dimension",
+        "$value": "{layout.Space.Vertical.None}"
+      },
+      "Corner Radius Panel": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:147:2",
+            "figmaResolvedType": "FLOAT",
+            "lastSyncedAt": "2026-12-10T23:45:00.000Z",
+            "lastSyncedValue": {
+              "Circular": {
+                "reference": "{primitives.Corner Radius.160}"
+              },
+              "Round": {
+                "reference": "{roundness.Roundness.Corner Radius}"
+              },
+              "Square": {
+                "reference": "{primitives.Corner Radius.None}"
+              }
+            },
+            "modes": {
+              "Circular": "{primitives.Corner Radius.160}",
+              "Round": "{roundness.Roundness.Corner Radius}"
+            },
+            "primaryMode": "Square",
+            "scopes": [
+              "CORNER_RADIUS"
+            ],
+            "variableId": "VariableID:1659:131771"
+          }
+        },
+        "$description": "Corners for floating panels (Option List, Menu; later Select, Combobox, Dialog). Like Shape/Corner Radius, but Circular uses 16px (Corner Radius/160) instead of a full pill.",
+        "$type": "dimension",
+        "$value": "{primitives.Corner Radius.None}"
+      },
+      "Panel Padding": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:147:2",
+            "figmaResolvedType": "FLOAT",
+            "lastSyncedAt": "2026-12-10T23:55:00.000Z",
+            "lastSyncedValue": {
+              "Circular": {
+                "reference": "{layout.Space.Horizontal.S}"
+              },
+              "Round": {
+                "reference": "{layout.Space.Horizontal.S}"
+              },
+              "Square": {
+                "reference": "{layout.Space.Horizontal.None}"
+              }
+            },
+            "modes": {
+              "Circular": "{layout.Space.Horizontal.S}",
+              "Round": "{layout.Space.Horizontal.S}"
+            },
+            "primaryMode": "Square",
+            "scopes": [
+              "GAP"
+            ],
+            "variableId": "VariableID:1661:132282"
+          }
+        },
+        "$description": "Padding inside floating panels (Option List, Menu; later Select, Combobox). Square: none, items run edge to edge. Round and Circular: 8px around the edges, like Option List Spacing = 8px.",
+        "$type": "dimension",
+        "$value": "{layout.Space.Horizontal.None}"
       }
     }
   }
