@@ -47,3 +47,23 @@
   display: inline-flex;
   gap: 1px;
 }
+
+/* Where the two halves meet, the corners use Shape/Corner Radius Inner:
+   they follow Roundness on Round, but stay at 4px on Circular while the outer corners go fully round.
+
+   The outer corners are capped at half the button's height. On Circular they would otherwise be
+   100px, and when a box's corners add up to more than its height, CSS shrinks *every* corner to fit,
+   which would squash the 4px inner corners to about 1px. Half the height is still a full pill. */
+.combo > * {
+  --outer-radius: min(var(--wiii-shape-corner-radius), calc(var(--button-height) / 2));
+}
+
+.combo > :first-child {
+  border-radius: var(--outer-radius) var(--wiii-shape-corner-radius-inner) var(--wiii-shape-corner-radius-inner)
+    var(--outer-radius);
+}
+
+.combo > :last-child {
+  border-radius: var(--wiii-shape-corner-radius-inner) var(--outer-radius) var(--outer-radius)
+    var(--wiii-shape-corner-radius-inner);
+}

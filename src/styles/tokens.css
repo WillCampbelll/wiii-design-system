@@ -597,6 +597,7 @@
   --wiii-shape-corner-radius: var(--wiii-corner-radius-none);
   --wiii-shape-corner-radius-capped: var(--wiii-corner-radius-none);
   --wiii-shape-corner-radius-panel: var(--wiii-corner-radius-none);
+  --wiii-shape-corner-radius-inner: var(--wiii-corner-radius-none);
 }
 
 [data-brand="neutral"] {
@@ -1259,6 +1260,7 @@
   --wiii-shape-corner-radius: var(--wiii-corner-radius-none);
   --wiii-shape-corner-radius-capped: var(--wiii-corner-radius-none);
   --wiii-shape-corner-radius-panel: var(--wiii-corner-radius-none);
+  --wiii-shape-corner-radius-inner: var(--wiii-corner-radius-none);
 }
 
 [data-shape="circular"],
@@ -1267,6 +1269,7 @@
   --wiii-shape-corner-radius: var(--wiii-corner-radius-circular);
   --wiii-shape-corner-radius-capped: var(--wiii-corner-radius-80);
   --wiii-shape-corner-radius-panel: var(--wiii-corner-radius-160);
+  --wiii-shape-corner-radius-inner: var(--wiii-corner-radius-40);
 }
 
 [data-shape="round"],
@@ -1275,6 +1278,7 @@
   --wiii-shape-corner-radius: var(--wiii-roundness-corner-radius);
   --wiii-shape-corner-radius-capped: var(--wiii-roundness-corner-radius);
   --wiii-shape-corner-radius-panel: var(--wiii-roundness-corner-radius);
+  --wiii-shape-corner-radius-inner: var(--wiii-roundness-corner-radius);
 }
 
 [data-shape="square"] {
