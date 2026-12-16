@@ -10,7 +10,9 @@
     gap: var(--wiii-space-horizontal-s);
     box-sizing: border-box;
     height: var(--button-height);
-    padding: 0 var(--wiii-space-horizontal-l);
+    /* 16px from the edge to the content, like Figma. The 1px border sits inside that
+       (Figma draws its stroke inside without changing the size), so it's taken off the padding. */
+    padding: 0 calc(var(--wiii-space-horizontal-l) - var(--wiii-text-border-width-normal));
   
     background: var(--button-bg, transparent);
     color: var(--button-text);
