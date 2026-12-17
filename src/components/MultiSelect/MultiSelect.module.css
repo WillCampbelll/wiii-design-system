@@ -1,0 +1,156 @@
+/* ----------------------------------------------------------------
+   Multi-Select: the parts that aren't shared with Text Input, Select
+   or Option List. The field gets its look (sizes, Filled/Outlined,
+   Hover, Focus, Open, Error, Disabled) from TextInput.module.css and
+   Select.module.css; this file adds the chip and the checkbox items.
+---------------------------------------------------------------- */
+
+/* With choices, the chip starts closer to the field's edge than text does:
+   12px on Large and Medium, 8px on Small (Trigger padding in Figma).
+   XLarge keeps 16px, so the chip lines up with the label inside the field. */
+.xlarge {
+  --chip-inset: var(--wiii-space-horizontal-l);
+}
+
+.large,
+.medium {
+  --chip-inset: var(--wiii-space-horizontal-m);
+}
+
+.small {
+  --chip-inset: var(--wiii-space-horizontal-s);
+}
+
+/* The field holds the button and, on top of it, the chip */
+.field {
+  position: relative;
+  cursor: pointer;
+}
+
+/* Hover: Surface/Hover (Filled) or Background/Default/Primary Hover (Outlined), like Select.
+   The field paints the background here, so hovering anywhere on it counts, chip included. */
+.field:hover:not(:has(.trigger:disabled)) {
+  --field-bg: var(--field-bg-hover);
+}
+
+/* The button fills the field. (Select's trigger is the field itself; here it sits inside it.) */
+.trigger {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  border-radius: inherit;
+  background: transparent;
+}
+
+.chosen .trigger {
+  padding-left: var(--chip-inset);
+}
+
+.trigger:disabled {
+  cursor: not-allowed;
+}
+
+/* The chip, on the line where the text would be. XLarge's line sits below the label.
+   Clicks on the chip go through to the button (and open the list); only its × catches them. */
+.chips {
+  position: absolute;
+  top: var(--input-padding-top, 0px);
+  bottom: var(--input-padding-bottom, 0px);
+  left: var(--chip-inset);
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+.chips button {
+  pointer-events: auto;
+}
+
+/* Disabled with choices (no Figma variant): the chip in Button's disabled colors, without the × */
+.chips .chipDisabled {
+  --chip-bg: var(--wiii-background-disabled-default);
+  --chip-text: var(--wiii-text-disabled-on-disabled);
+  --chip-icon: var(--wiii-icon-disabled-on-disabled);
+}
+
+/* ----------------------------------------------------------------
+   The list
+---------------------------------------------------------------- */
+/* The same width as the field. It's as tall as its options, but never
+   taller than the room on screen; past that it scrolls. */
+.content {
+  width: var(--radix-dropdown-menu-trigger-width);
+  min-width: var(--radix-dropdown-menu-trigger-width);
+  max-height: calc(var(--radix-dropdown-menu-content-available-height) - var(--wiii-shape-floating-offset));
+  overflow-y: auto;
+}
+
+/* Attached on Square, floating 4px away on Round and Circular (Shape/Floating Offset).
+   If there's no room below, Radix opens the list above instead. */
+.content[data-side='bottom'] {
+  margin-top: var(--wiii-shape-floating-offset);
+}
+
+.content[data-side='top'] {
+  margin-bottom: var(--wiii-shape-floating-offset);
+}
+
+/* The list's fill and hover color match the field's, like Select */
+.content.outlined {
+  background: var(--wiii-background-default-primary);
+}
+
+.content.outlined .item {
+  --item-hover-bg: var(--wiii-background-default-primary-hover);
+}
+
+.item {
+  flex-shrink: 0;
+}
+
+/* ----------------------------------------------------------------
+   The checkbox on each item (Option Item Decoration, Type = Checkbox):
+   Checkbox's 15px box, centered in the 16px decoration space.
+   It takes the item's icon color, so it grays out on disabled items.
+---------------------------------------------------------------- */
+.checkbox {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: var(--wiii-size-160);
+  height: var(--wiii-size-160);
+}
+
+.box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 0.9375rem; /* 15px, like Checkbox */
+  height: 0.9375rem;
+  border: var(--wiii-text-border-width-normal) solid var(--item-icon);
+  border-radius: 0.1042rem; /* 1.67px, like Checkbox */
+  color: var(--wiii-icon-default-inverted);
+}
+
+.box svg {
+  display: none;
+  flex-shrink: 0;
+  width: 0.8125rem; /* 13px */
+  height: 0.8125rem;
+  stroke-width: var(--wiii-text-border-width-normal);
+}
+
+.box svg * {
+  vector-effect: non-scaling-stroke;
+}
+
+/* Ticked: Radix marks the item data-state="checked" */
+.item[data-state='checked'] .box {
+  background: var(--item-icon);
+}
+
+.item[data-state='checked'] .box svg {
+  display: block;
+}

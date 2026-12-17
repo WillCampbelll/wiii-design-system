@@ -174,7 +174,10 @@ export const AllVariants: Story = {
 }
 
 // The list open, with an option chosen (Open = Yes, Option Chosen = Yes)
+// Left off the Docs page: an open list locks page scrolling and takes focus, which would
+// freeze the Docs page and make it jump. Open it from the sidebar instead.
 export const Open: Story = {
+  tags: ['!autodocs'],
   args: { defaultValue: 'blueberry', defaultOpen: true },
   decorators: [
     (Story) => (

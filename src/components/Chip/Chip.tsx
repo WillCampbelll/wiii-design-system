@@ -27,8 +27,9 @@ export type ChipProps = Omit<HTMLAttributes<HTMLSpanElement>, 'color'> & {
   color?: ChipColor
   /** Typeface. Matches the Chip Text mode in Figma. */
   font?: 'sans' | 'mono'
-  /** Corner shape. Matches the Shape mode set on the chip in Figma. */
-  shape?: 'square' | 'round' | 'circular'
+  /** Corner shape. Matches the Shape mode set on the chip in Figma.
+   *  'inherit' follows the Shape mode around the chip instead (used inside Multi-Select's field). */
+  shape?: 'square' | 'round' | 'circular' | 'inherit'
   /** Icon before the text, e.g. <Tag /> from lucide-react */
   icon?: ReactNode
   /** Shows the dismiss (X) button, and runs when it's clicked */
@@ -68,7 +69,7 @@ export function Chip({
       className={classNames}
       data-chip-color={color}
       data-chip-text={font}
-      data-shape={shape}
+      data-shape={shape === 'inherit' ? undefined : shape}
     >
       <span className={styles.content}>
         {icon && <span className={styles.icon} aria-hidden="true">{icon}</span>}
