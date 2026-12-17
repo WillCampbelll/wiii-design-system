@@ -129,13 +129,13 @@
   .large {
     --chip-height: var(--wiii-size-240);
     --chip-icon-size: var(--wiii-size-160);
-    --chip-dismiss-icon-size: 0.875rem; /* 14px: no Size token for 14 */
+    --chip-dismiss-icon-size: var(--wiii-size-140);
   }
   
   .medium {
     --chip-height: var(--wiii-size-200);
-    --chip-icon-size: 0.875rem; /* 14px */
-    --chip-dismiss-icon-size: 0.875rem;
+    --chip-icon-size: var(--wiii-size-140);
+    --chip-dismiss-icon-size: var(--wiii-size-140);
   }
   
   .small {
