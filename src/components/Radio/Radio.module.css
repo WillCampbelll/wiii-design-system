@@ -49,7 +49,8 @@
   box-sizing: border-box;
   width: 0.9375rem; /* 15px */
   height: 0.9375rem;
-  border: var(--wiii-text-border-width-normal) solid var(--radio-color);
+  /* An inset shadow, not a border: Chrome rounds borders down to whole pixels (Strong's 1.5px drew as 1px) */
+  box-shadow: inset 0 0 0 var(--wiii-text-border-width-normal) var(--radio-color);
   border-radius: 50%;
 }
 

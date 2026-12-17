@@ -30,7 +30,8 @@
     content: '';
     position: absolute;
     inset: 0;
-    border: var(--wiii-text-border-width-normal) solid var(--chip-border, transparent);
+    /* An inset shadow, not a border: Chrome rounds borders down to whole pixels (Strong's 1.5px drew as 1px) */
+    box-shadow: inset 0 0 0 var(--wiii-text-border-width-normal) var(--chip-border, transparent);
     border-radius: inherit;
     pointer-events: none;
   }

@@ -51,7 +51,8 @@
   box-sizing: border-box;
   width: 0.9375rem; /* 15px */
   height: 0.9375rem;
-  border: var(--wiii-text-border-width-normal) solid var(--checkbox-color);
+  /* An inset shadow, not a border: Chrome rounds borders down to whole pixels (Strong's 1.5px drew as 1px) */
+  box-shadow: inset 0 0 0 var(--wiii-text-border-width-normal) var(--checkbox-color);
   border-radius: 0.1042rem; /* 1.67px, the corner of the Figma square */
   color: var(--checkbox-mark);
 }
