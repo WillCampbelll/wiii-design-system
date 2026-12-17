@@ -90,13 +90,41 @@
   outline: none;
 }
 
+/* Its corners follow Shape/Corner Radius, with one exception: on Shape = Round with
+   Roundness = XLarge, they stop at Large's 6px. XLarge's 8px would make the 16px
+   square a circle. Every other Shape and Roundness is unchanged (Circular stays a circle).
+
+   CSS can't compare variable values, so the nearest data-shape and data-roundness
+   (the same ones the tokens use) each set a 0/1 switch, and the cap only applies
+   when both are 1. Otherwise the cap is so large that min() ignores it. */
+[data-shape] {
+  --combobox-clear-round: 0;
+}
+
+[data-shape='round'] {
+  --combobox-clear-round: 1;
+}
+
+[data-roundness] {
+  --combobox-clear-xlarge: 0;
+}
+
+[data-roundness='xlarge'] {
+  --combobox-clear-xlarge: 1;
+}
+
 .clearMark {
+  --combobox-clear-cap: calc(
+    var(--wiii-corner-radius-60) +
+      (1 - var(--combobox-clear-round, 0) * var(--combobox-clear-xlarge, 0)) * var(--wiii-corner-radius-circular)
+  );
+
   display: inline-flex;
   align-items: center;
   justify-content: center;
   width: var(--wiii-size-160);
   height: var(--wiii-size-160);
-  border-radius: var(--wiii-shape-corner-radius);
+  border-radius: min(var(--wiii-shape-corner-radius), var(--combobox-clear-cap));
   background: var(--wiii-background-default-inverted);
   color: var(--wiii-icon-default-inverted);
 }
