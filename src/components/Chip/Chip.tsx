@@ -77,7 +77,9 @@ export function Chip({
       </span>
       {onDismiss && (
         <button type="button" className={styles.dismiss} onClick={onDismiss} aria-label={label}>
-          <X aria-hidden="true" />
+          <span className={styles.dismissMark}>
+            <X aria-hidden="true" />
+          </span>
         </button>
       )}
     </span>

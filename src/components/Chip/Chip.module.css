@@ -60,23 +60,42 @@
   }
   
   /* ----------------------------------------------------------------
-     The dismiss (X) button: a square as tall as the chip,
-     pulled 4px left (Figma's -4 gap), with Neutral Ghost's hover
+     The dismiss (X) button. What you see is a square as tall as the chip,
+     pulled 4px left (Figma's -4 gap), with Neutral Ghost's hover.
+     The button itself is at least 24×24px, the smallest target WCAG 2.2
+     allows: on Medium (20px) and Small (16px) chips it reaches 2px or 4px
+     past the visible square on every side. Negative margins of the same
+     amount keep the chip's size and layout exactly as before.
   ---------------------------------------------------------------- */
   .dismiss {
+    --dismiss-target: max(var(--chip-height), var(--wiii-size-240));
+    /* How far the target reaches past the visible square (0 on Large) */
+    --dismiss-reach: calc((var(--dismiss-target) - var(--chip-height)) / 2);
+
     display: inline-flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
-    width: var(--chip-height);
-    height: var(--chip-height);
-    margin: 0 0 0 calc(-1 * var(--wiii-space-horizontal-xs));
+    width: var(--dismiss-target);
+    height: var(--dismiss-target);
+    margin: calc(-1 * var(--dismiss-reach)) calc(-1 * var(--dismiss-reach)) calc(-1 * var(--dismiss-reach))
+      calc(-1 * (var(--wiii-space-horizontal-xs) + var(--dismiss-reach)));
     padding: 0;
     border: none;
-    border-radius: var(--wiii-shape-corner-radius);
     background: transparent;
     color: var(--chip-icon);
     cursor: pointer;
+    outline: none;
+  }
+
+  /* The visible square: as tall as the chip */
+  .dismissMark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--chip-height);
+    height: var(--chip-height);
+    border-radius: var(--wiii-shape-corner-radius);
   }
   
   .dismiss svg {
@@ -90,14 +109,14 @@
     vector-effect: non-scaling-stroke;
   }
   
-  .dismiss:hover {
+  .dismiss:hover .dismissMark {
     /* The chip's own icon color at 16%, so the hover shows on every color */
     background: color-mix(in srgb, var(--chip-icon) 16%, transparent);
   }
   
-  /* Focus ring in the chip's own icon color, drawn inside the X button,
+  /* Focus ring in the chip's own icon color, drawn inside the visible square,
      so it always contrasts with the chip's background */
-  .dismiss:focus-visible {
+  .dismiss:focus-visible .dismissMark {
     outline: var(--wiii-text-border-width-thick) solid var(--chip-icon);
     outline-offset: calc(-1 * var(--wiii-text-border-width-thick));
   }
