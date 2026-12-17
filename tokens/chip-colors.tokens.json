@@ -527,7 +527,7 @@
           "figma-console-mcp": {
             "collectionId": "VariableCollectionId:1108:360894",
             "figmaResolvedType": "COLOR",
-            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedAt": "2026-12-17T21:45:00.000Z",
             "lastSyncedValue": {
               "Brand": {
                 "reference": "{surface.Surface.Brand Subtle}"
@@ -545,7 +545,7 @@
                 "reference": "{primitives.Colors.Orange.700}"
               },
               "Pink": {
-                "reference": "{primitives.Colors.Pink.700}"
+                "reference": "{primitives.Colors.Pink.800}"
               },
               "Purple": {
                 "reference": "{primitives.Colors.Purple.800}"
@@ -565,7 +565,7 @@
               "Danger": "{color.Background.Danger.Secondary}",
               "Lime": "{primitives.Colors.Lime.800}",
               "Orange": "{primitives.Colors.Orange.700}",
-              "Pink": "{primitives.Colors.Pink.700}",
+              "Pink": "{primitives.Colors.Pink.800}",
               "Purple": "{primitives.Colors.Purple.800}",
               "Sky": "{primitives.Colors.Sky.800}",
               "Success": "{color.Background.Success.Secondary}",
@@ -583,13 +583,13 @@
           "figma-console-mcp": {
             "collectionId": "VariableCollectionId:1108:360894",
             "figmaResolvedType": "COLOR",
-            "lastSyncedAt": "2026-10-21T19:32:19.609Z",
+            "lastSyncedAt": "2026-12-17T21:45:00.000Z",
             "lastSyncedValue": {
               "Brand": {
                 "reference": "{surface.Surface.Brand Subtle}"
               },
               "Danger": {
-                "reference": "{color.Background.Danger.Secondary}"
+                "reference": "{primitives.Colors.Red.100}"
               },
               "Lime": {
                 "reference": "{primitives.Colors.Lime.200}"
@@ -618,7 +618,7 @@
             },
             "modes": {
               "Brand": "{surface.Surface.Brand Subtle}",
-              "Danger": "{color.Background.Danger.Secondary}",
+              "Danger": "{primitives.Colors.Red.100}",
               "Lime": "{primitives.Colors.Lime.200}",
               "Orange": "{primitives.Colors.Orange.200}",
               "Pink": "{primitives.Colors.Pink.300}",

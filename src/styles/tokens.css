@@ -712,7 +712,7 @@
   --wiii-outlined-text-dark: var(--wiii-text-danger-primary);
   --wiii-outlined-text-light: var(--wiii-text-danger-primary);
   --wiii-tint-bg-dark: var(--wiii-background-danger-secondary);
-  --wiii-tint-bg-light: var(--wiii-background-danger-secondary);
+  --wiii-tint-bg-light: var(--wiii-colors-red-100);
   --wiii-tint-border-dark: var(--wiii-border-danger-primary);
   --wiii-tint-border-light: var(--wiii-border-danger-primary);
   --wiii-tint-icon-dark: var(--wiii-icon-danger-on-danger-secondary);
@@ -771,7 +771,7 @@
   --wiii-outlined-icon-light: var(--wiii-colors-pink-700);
   --wiii-outlined-text-dark: var(--wiii-colors-pink-300);
   --wiii-outlined-text-light: var(--wiii-colors-pink-700);
-  --wiii-tint-bg-dark: var(--wiii-colors-pink-700);
+  --wiii-tint-bg-dark: var(--wiii-colors-pink-800);
   --wiii-tint-bg-light: var(--wiii-colors-pink-300);
   --wiii-tint-border-dark: var(--wiii-colors-pink-200);
   --wiii-tint-border-light: var(--wiii-colors-pink-900);
