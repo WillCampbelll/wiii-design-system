@@ -1,10 +1,12 @@
-import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { createContext, useContext, useLayoutEffect, useRef, useState } from 'react'
 import type { ComponentPropsWithoutRef, ReactNode } from 'react'
 import * as RadixMenu from '@radix-ui/react-dropdown-menu'
 import { ChevronDown, ChevronRight, EllipsisVertical } from 'lucide-react'
 import { Button } from '../Button/Button'
 import type { ButtonVariant } from '../Button/Button'
 import list from '../OptionList/OptionList.module.css'
+import { useInputType, useLocalModes } from '../OptionList/hooks'
+import type { InputType, LocalModes } from '../OptionList/hooks'
 import styles from './Menu.module.css'
 
 // Radix Dropdown Menu handles the behavior: opening and closing, arrow keys and
@@ -27,7 +29,6 @@ const spacingClass: Record<MenuSpacing, string> = {
 // input says whether the person is using the keyboard or a mouse (see useInputType).
 // modes are the local modes around the trigger, passed on to the panels (see useLocalModes).
 // registerTrigger lets the menu find its trigger button.
-type LocalModes = { surface?: string; roundness?: string }
 const MenuContext = createContext<{
   size: MenuSize
   input: InputType
@@ -35,49 +36,6 @@ const MenuContext = createContext<{
   panelClass: string
   registerTrigger: (element: HTMLElement | null) => void
 }>({ size: 'large', input: 'pointer', modes: {}, panelClass: '', registerTrigger: () => {} })
-
-// The panel is drawn at the end of the page (a "portal"), so it can float above everything.
-// That takes it out of any <Surface> or data-roundness area the trigger sits in, so the menu
-// copies the nearest Surface and Roundness modes from around the trigger onto the panel.
-// That way the panel's Surface/Default matches the background it opened over.
-function useLocalModes() {
-  const triggerRef = useRef<HTMLElement | null>(null)
-  const [modes, setModes] = useState<LocalModes>({})
-  const read = useCallback(() => {
-    const trigger = triggerRef.current
-    if (!trigger) return
-    setModes({
-      surface: trigger.closest('[data-surface]')?.getAttribute('data-surface') ?? undefined,
-      roundness: trigger.closest('[data-roundness]')?.getAttribute('data-roundness') ?? undefined,
-    })
-  }, [])
-  const registerTrigger = useCallback((element: HTMLElement | null) => {
-    triggerRef.current = element
-  }, [])
-  return { modes, read, registerTrigger }
-}
-
-type InputType = 'keyboard' | 'pointer'
-
-// Radix moves focus to whichever item the mouse is over, so the browser can't tell
-// keyboard focus from mouse hover on its own. This keeps track of the last input used,
-// so the items can show Figma's Focus look (keyboard) or Hover look (mouse).
-function useInputType(): InputType {
-  const [input, setInput] = useState<InputType>('pointer')
-  useEffect(() => {
-    const keyboard = () => setInput('keyboard')
-    const pointer = () => setInput('pointer')
-    window.addEventListener('keydown', keyboard, true)
-    window.addEventListener('pointerdown', pointer, true)
-    window.addEventListener('pointermove', pointer, true)
-    return () => {
-      window.removeEventListener('keydown', keyboard, true)
-      window.removeEventListener('pointerdown', pointer, true)
-      window.removeEventListener('pointermove', pointer, true)
-    }
-  }, [])
-  return input
-}
 
 // The combo button tells the menu how far left to line the panel up (see MenuComboButton)
 const AlignOffsetContext = createContext<(offset: number) => void>(() => {})

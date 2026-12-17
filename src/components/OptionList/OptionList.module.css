@@ -1,6 +1,6 @@
 /* ----------------------------------------------------------------
    Option List: the shared look of floating lists.
-   Menu uses these classes now; Select and Combobox will too.
+   Menu and Select use these classes; Combobox will too.
    Matches the Option List page in Figma: Option List (the panel),
    Option List Item, Group Label and Option List Divider.
 ---------------------------------------------------------------- */
@@ -234,7 +234,7 @@
   background: var(--wiii-border-default-primary);
 }
 
-.small > .divider,
-.xsmall > .divider {
+.small .divider,
+.xsmall .divider {
   margin: var(--wiii-space-vertical-xs) 0;
 }

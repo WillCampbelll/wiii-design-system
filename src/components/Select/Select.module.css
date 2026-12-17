@@ -1,0 +1,149 @@
+/* ----------------------------------------------------------------
+   Select: the parts that aren't shared with Text Input or Option List.
+   The field gets its look (sizes, Filled/Outlined, Focus, Error,
+   Disabled) from TextInput.module.css; this file turns it into a button
+   with a chevron, and places the list.
+---------------------------------------------------------------- */
+
+/* Hover colors, from Figma's State=Hover. (The rest of each style comes from Text Input.) */
+.select {
+  --field-bg-hover: var(--wiii-surface-hover);
+  --icon-color: var(--wiii-icon-default-primary);
+}
+
+.select.outlined {
+  --field-bg-hover: var(--wiii-background-default-primary-hover);
+}
+
+/* The field is a <button>: clear the browser's button look, then lay out
+   the chosen text, the alert icon (Error) and the chevron, 8px apart */
+.trigger {
+  gap: var(--wiii-space-horizontal-s);
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  /* The same padding as Text Input's <input> (XLarge leaves room for the label at the top) */
+  padding: var(--input-padding-top, 0) var(--wiii-space-horizontal-l) var(--input-padding-bottom, 0);
+  border: 0;
+  outline: none;
+  cursor: pointer;
+
+  color: var(--text-color);
+  font-family: var(--wiii-body-font), sans-serif;
+  font-size: var(--wiii-body-size);
+  font-weight: var(--wiii-body-weight);
+  line-height: var(--wiii-body-line-height-compact);
+  text-align: left;
+}
+
+/* Hover: Surface/Hover (Filled) or Background/Default/Primary Hover (Outlined) */
+.trigger:hover:not(:disabled) {
+  --field-bg: var(--field-bg-hover);
+}
+
+/* Focus and Open share Figma's Focus look: the thicker brand border.
+   (Text Input's :focus-within covers focus; while the list is open, focus is in the list.) */
+.select:has(.trigger[data-state='open']) {
+  --border-width: var(--wiii-text-border-width-thick);
+  --border-color: var(--wiii-border-brand-primary);
+}
+
+/* Error stays red, even while open */
+.select.error,
+.select.error:has(.trigger[data-state='open']) {
+  --border-color: var(--wiii-border-danger-primary);
+}
+
+/* XLarge: the label inside the field runs the full width, above the chevron */
+.select.error .label {
+  right: var(--wiii-space-horizontal-l);
+}
+
+.trigger:disabled {
+  --icon-color: var(--wiii-icon-disabled-default);
+}
+
+/* The chosen option, or the placeholder. Long text ends with "…" */
+.value {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* The alert icon (Error), 8px before the chevron */
+.alertIcon {
+  flex-shrink: 0;
+  width: var(--wiii-size-160);
+  height: var(--wiii-size-160);
+  color: var(--wiii-icon-danger-primary);
+}
+
+/* The chevron points up while the list is open, like chevron-up in Figma */
+.chevron {
+  display: inline-flex;
+  flex-shrink: 0;
+  color: var(--icon-color);
+  transition: transform 150ms ease;
+}
+
+.chevron svg {
+  width: var(--wiii-size-160);
+  height: var(--wiii-size-160);
+  stroke-width: var(--wiii-text-border-width-normal);
+}
+
+.chevron svg * {
+  vector-effect: non-scaling-stroke;
+}
+
+.trigger[data-state='open'] .chevron {
+  transform: rotate(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chevron {
+    transition: none;
+  }
+}
+
+/* ----------------------------------------------------------------
+   The list
+---------------------------------------------------------------- */
+/* The same width as the field. It's as tall as its options, but never
+   taller than the room on screen; past that it scrolls. */
+.content {
+  width: var(--radix-select-trigger-width);
+  min-width: var(--radix-select-trigger-width);
+  max-height: calc(var(--radix-select-content-available-height) - var(--wiii-shape-floating-offset));
+}
+
+/* Attached on Square, floating 4px away on Round and Circular (Shape/Floating Offset).
+   If there's no room below, Radix opens the list above instead. */
+.content[data-side='bottom'] {
+  margin-top: var(--wiii-shape-floating-offset);
+}
+
+.content[data-side='top'] {
+  margin-bottom: var(--wiii-shape-floating-offset);
+}
+
+/* The list's fill and hover color match the field's, like in Figma */
+.content.outlined {
+  background: var(--wiii-background-default-primary);
+}
+
+.content.outlined .item {
+  --item-hover-bg: var(--wiii-background-default-primary-hover);
+}
+
+/* The first Group Label's extra space at the top (Option List's Top = Yes rule),
+   since here the options sit inside Radix's scrolling area */
+.viewport > :first-child > .groupLabel:first-child {
+  padding-top: max(0px, calc(var(--label-top) - var(--panel-padding-y)));
+}
+
+.item {
+  flex-shrink: 0;
+}
