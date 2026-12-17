@@ -53,8 +53,11 @@
   border-radius: 50%;
 }
 
-/* The 8px dot: hidden until selected */
+/* The 8px dot: hidden until selected.
+   Positioned absolutely (the circle still centers it), so it doesn't give the radio
+   a new baseline when it appears (without this, a picked radio sat 2px lower). */
 .dot {
+  position: absolute;
   display: none;
   width: var(--wiii-size-80);
   height: var(--wiii-size-80);
@@ -76,6 +79,8 @@
 
 /* Focus ring: a 2px circle around the 20px control, only for keyboard focus */
 .control:has(.input:focus-visible)::after {
+  /* A parent can turn the ring off with --radio-ring: none (selectable Card tiles show focus on the card) */
+  display: var(--radio-ring, block);
   content: '';
   position: absolute;
   inset: calc(-1 * var(--wiii-border-width-10));

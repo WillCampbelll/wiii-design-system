@@ -49,3 +49,53 @@
     outline: var(--wiii-text-border-width-thick) solid var(--wiii-border-brand-primary);
     outline-offset: calc(-1 * var(--wiii-text-border-width-thick));
   }
+/* ----------------------------------------------------------------
+   Selectable tiles: a checkbox or radio in the top-right corner,
+   24px in from the edges, like the Figma Card page examples.
+   The content and the mark share one grid cell, so the mark sits
+   on top of the content without taking space from it.
+---------------------------------------------------------------- */
+.selectable {
+  position: relative;
+  display: grid;
+  cursor: default;
+
+  /* The card shows focus, so the checkbox's or radio's own ring is off */
+  --checkbox-ring: none;
+  --radio-ring: none;
+}
+
+.selectContent,
+.selectMark {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+
+.selectMark {
+  justify-self: end;
+  align-self: start;
+  margin: var(--wiii-space-vertical-xxl) var(--wiii-space-horizontal-xxl);
+}
+
+/* The checkbox's or radio's label is stretched over the whole card,
+   so clicking anywhere on the card ticks it */
+.selectMark label::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+/* Focus lands on the hidden checkbox or radio; the card shows it (Figma's Focus state) */
+.selectable:has(input:focus-visible) {
+  outline: var(--wiii-text-border-width-thick) solid var(--wiii-border-brand-primary);
+  outline-offset: calc(-1 * var(--wiii-text-border-width-thick));
+}
+
+/* A disabled tile doesn't react to the pointer */
+.selectable:has(input:disabled) {
+  background: var(--card-bg);
+}
+
+.selectable:has(input:disabled) .selectMark label::before {
+  cursor: not-allowed;
+}

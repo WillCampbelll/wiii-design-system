@@ -20,10 +20,11 @@ type LabeledProps = BaseProps & {
 }
 
 // …or without one (Show Label off in Figma), which then needs an aria-label for screen readers
-type UnlabeledProps = BaseProps & {
-  label?: never
-  'aria-label': string
-}
+// (or an aria-labelledby that points at text elsewhere, as selectable Card tiles do)
+type UnlabeledProps = BaseProps & { label?: never } & (
+    | { 'aria-label': string }
+    | { 'aria-labelledby': string }
+  )
 
 export type CheckboxProps = LabeledProps | UnlabeledProps
 
