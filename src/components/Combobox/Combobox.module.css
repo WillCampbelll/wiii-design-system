@@ -1,0 +1,166 @@
+/* ----------------------------------------------------------------
+   Combobox: the parts that aren't shared with Text Input, Select,
+   Multi-Select or Option List. The field and its text box get their
+   look (sizes, Filled/Outlined, Focus, Error, Disabled) from
+   TextInput.module.css, the chevron and alert icon from Select, the
+   chip's spacing and the checkboxes from Multi-Select.
+   Like Text Input, there's no hover state.
+---------------------------------------------------------------- */
+
+.combobox {
+  /* 8px between the text and whatever follows it (alert icon, ×, chevron) */
+  --input-padding-right: var(--wiii-space-horizontal-s);
+}
+
+/* The chevron and alert icon gray out with the field */
+.combobox:has(.input:disabled) {
+  --icon-color: var(--wiii-icon-disabled-default);
+}
+
+/* The text box fills the field (Text Input's .input does the rest) */
+.input {
+  align-self: stretch;
+  height: auto;
+}
+
+/* Multi: 8px between the chip and the text */
+.hasChip .input {
+  padding-left: var(--wiii-space-horizontal-s);
+}
+
+/* ----------------------------------------------------------------
+   Multi: the chip, on the text line, before the text box.
+   It starts 12px from the edge on Large and Medium, 8px on Small,
+   16px on XLarge (--chip-inset, shared with Multi-Select).
+---------------------------------------------------------------- */
+.chip {
+  order: -1;
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  padding: var(--input-padding-top, 0px) 0 var(--input-padding-bottom, 0px) var(--chip-inset);
+  cursor: pointer;
+}
+
+/* Disabled with choices: the chip in Button's disabled colors, without the × (like Multi-Select) */
+.chip .chipDisabled {
+  --chip-bg: var(--wiii-background-disabled-default);
+  --chip-text: var(--wiii-text-disabled-on-disabled);
+  --chip-icon: var(--wiii-icon-disabled-on-disabled);
+}
+
+/* ----------------------------------------------------------------
+   The end of the field: alert icon (Error), then the × (Single with
+   a choice) or the chevron, 8px apart, on the text line
+---------------------------------------------------------------- */
+.trailing {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  gap: var(--wiii-space-horizontal-s);
+  padding: var(--input-padding-top, 0px) var(--wiii-space-horizontal-l) var(--input-padding-bottom, 0px) 0;
+}
+
+.chevron {
+  cursor: pointer;
+}
+
+/* Points up while the list is open, like Select */
+.chevron.open {
+  transform: rotate(180deg);
+}
+
+/* The × that clears the choice: a 16px Neutral icon button, as in Figma.
+   The button itself is 24px (the minimum size WCAG asks for) with the 16px
+   dark square drawn in its middle; the -4px margins keep the layout at 16px. */
+.clear {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: var(--wiii-size-240);
+  height: var(--wiii-size-240);
+  margin: calc(-1 * var(--wiii-space-horizontal-xs));
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  outline: none;
+}
+
+.clearMark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--wiii-size-160);
+  height: var(--wiii-size-160);
+  border-radius: var(--wiii-shape-corner-radius);
+  background: var(--wiii-background-default-inverted);
+  color: var(--wiii-icon-default-inverted);
+}
+
+.clear:hover .clearMark {
+  background: var(--wiii-background-default-inverted-hover);
+}
+
+/* Neutral Button's focus ring, around the square */
+.clear:focus-visible .clearMark {
+  outline: var(--wiii-text-border-width-thick) solid var(--wiii-border-default-strong);
+  outline-offset: var(--wiii-border-width-10);
+}
+
+.clearMark svg {
+  width: var(--wiii-size-160);
+  height: var(--wiii-size-160);
+  stroke-width: var(--wiii-text-border-width-normal);
+}
+
+.clearMark svg * {
+  vector-effect: non-scaling-stroke;
+}
+
+/* ----------------------------------------------------------------
+   The list
+---------------------------------------------------------------- */
+/* The same width as the field. It's as tall as its options, but never
+   taller than the room on screen; past that it scrolls. */
+.content {
+  width: var(--radix-popover-trigger-width);
+  min-width: var(--radix-popover-trigger-width);
+  max-height: calc(var(--radix-popover-content-available-height) - var(--wiii-shape-floating-offset));
+  overflow-y: auto;
+}
+
+/* Attached on Square, floating 4px away on Round and Circular (Shape/Floating Offset).
+   If there's no room below, the list opens above instead. */
+.content[data-side='bottom'] {
+  margin-top: var(--wiii-shape-floating-offset);
+}
+
+.content[data-side='top'] {
+  margin-bottom: var(--wiii-shape-floating-offset);
+}
+
+/* The list's fill and hover color match the field's, like Select */
+.content.outlined {
+  background: var(--wiii-background-default-primary);
+}
+
+.content.outlined .option {
+  --item-hover-bg: var(--wiii-background-default-primary-hover);
+}
+
+/* The first Group Label's extra space at the top (Option List's Top = Yes rule),
+   since here the options sit inside the listbox */
+.listbox > [role='group']:first-child > :first-child {
+  padding-top: max(0px, calc(var(--label-top) - var(--panel-padding-y)));
+}
+
+/* "No matches": an item-sized row in gray, not clickable.
+   Text/Default/Secondary, since Tertiary is too light on the gray Filled list (4.34:1). */
+.empty {
+  color: var(--wiii-text-default-secondary);
+  cursor: default;
+}
