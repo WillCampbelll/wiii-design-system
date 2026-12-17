@@ -1,6 +1,7 @@
-import { createContext, useContext } from 'react'
-import type { ComponentPropsWithoutRef, ReactNode } from 'react'
+import { createContext, useContext, useRef } from 'react'
+import type { ComponentPropsWithoutRef, KeyboardEvent, ReactNode } from 'react'
 import * as RadixTabs from '@radix-ui/react-tabs'
+import { X } from 'lucide-react'
 import styles from './Tabs.module.css'
 
 // Radix Tabs handles the behavior: which tab is selected, showing the matching panel,
@@ -72,29 +73,95 @@ type BaseTabProps = Omit<ComponentPropsWithoutRef<typeof RadixTabs.Trigger>, 'ch
   icon?: ReactNode
 }
 
-// A tab with a visible label…
-type LabeledTabProps = BaseTabProps & { children: ReactNode }
+// A tab with a visible label, which can also have a close button…
+type LabeledTabProps = BaseTabProps & {
+  children: ReactNode
+  /** Shows the × after the label (Show Close Button in Figma) and runs when the tab is closed:
+   *  by clicking the ×, or pressing Delete while the tab is focused. Remove the tab here,
+   *  and if it was the selected one, select another. */
+  onClose?: () => void
+}
 
-// …or an icon-only tab, which then needs an aria-label for screen readers
-type IconOnlyTabProps = BaseTabProps & { children?: never; icon: ReactNode; 'aria-label': string }
+// …or an icon-only tab, which then needs an aria-label for screen readers (no close button, as in Figma)
+type IconOnlyTabProps = BaseTabProps & {
+  children?: never
+  icon: ReactNode
+  'aria-label': string
+  onClose?: never
+}
 
 export type TabProps = LabeledTabProps | IconOnlyTabProps
 
-export function Tab({ icon, children, className, ...rest }: TabProps) {
+export function Tab({ icon, children, onClose, className, onKeyDown, disabled, ...rest }: TabProps) {
   const { variant, size } = useContext(TabsStyleContext)
+  const tabRef = useRef<HTMLButtonElement>(null)
   const iconOnly = !children
+  const closable = Boolean(onClose) && !iconOnly
   const classNames = [styles.tab, styles[variant], styles[size], iconOnly && styles.iconOnly, className]
     .filter(Boolean)
     .join(' ')
 
+  // Close this tab. If it had focus, focus moves to the next tab (or the previous one, if
+  // this was the last), as in the W3C tabs pattern. Radix then selects that tab.
+  const close = () => {
+    const tab = tabRef.current
+    if (!tab || !onClose) return
+    let next: HTMLElement | undefined
+    if (document.activeElement === tab) {
+      const tabs = [...(tab.closest('[role="tablist"]')?.querySelectorAll<HTMLElement>('[role="tab"]:not([disabled])') ?? [])]
+      const index = tabs.indexOf(tab)
+      next = tabs[index + 1] ?? tabs[index - 1]
+    }
+    onClose()
+    if (next) requestAnimationFrame(() => next?.focus())
+  }
+
   return (
-    <RadixTabs.Trigger {...rest} className={classNames}>
+    <RadixTabs.Trigger
+      {...rest}
+      ref={tabRef}
+      disabled={disabled}
+      className={classNames}
+      // Screen readers announce that Delete closes this tab
+      aria-keyshortcuts={closable ? 'Delete' : undefined}
+      onKeyDown={(event: KeyboardEvent<HTMLButtonElement>) => {
+        onKeyDown?.(event)
+        if (closable && event.key === 'Delete' && !event.defaultPrevented) {
+          event.preventDefault()
+          close()
+        }
+      }}
+    >
       {icon && (
         <span className={styles.icon} aria-hidden="true">
           {icon}
         </span>
       )}
       {children && <span className={styles.label}>{children}</span>}
+      {closable && (
+        // The × is for the mouse; keyboard and screen-reader users press Delete. It isn't a
+        // button of its own, since a tab is already a button and buttons can't hold buttons.
+        <span
+          className={styles.close}
+          aria-hidden="true"
+          // Radix selects a tab when it's pressed; pressing the × only closes it
+          onPointerDown={(event) => {
+            event.stopPropagation()
+            event.preventDefault()
+          }}
+          onMouseDown={(event) => {
+            event.stopPropagation()
+            event.preventDefault()
+          }}
+          onClick={(event) => {
+            event.stopPropagation()
+            event.preventDefault()
+            if (!disabled) close()
+          }}
+        >
+          <X />
+        </span>
+      )}
     </RadixTabs.Trigger>
   )
 }

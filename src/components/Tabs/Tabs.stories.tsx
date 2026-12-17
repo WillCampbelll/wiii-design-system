@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import type { Meta, StoryObj } from '@storybook/react-vite'
 import { Bell, Circle, CreditCard, User } from 'lucide-react'
+import { Button } from '../Button/Button'
 import { Tab, TabList, TabPanel, Tabs } from './Tabs'
 import type { TabsSize, TabsVariant } from './Tabs'
 
@@ -177,6 +178,84 @@ function EmptyPanels() {
 }
 
 // Every Figma variant except Hover and Focus (hover over a tab, or press Tab, to see those).
+// Closable tabs (Show Close Button in Figma), like open files in an editor.
+// Click a tab's ×, or focus a tab and press Delete. Closing the selected tab selects its neighbor.
+const files = ['Overview.md', 'Budget.xlsx', 'Roadmap.fig', 'Notes.txt']
+export const Closable: Story = {
+  args: { variant: 'contained', size: 'medium' },
+  render: function ClosableTabs(args) {
+    const [open, setOpen] = useState(files)
+    const [tab, setTab] = useState(files[0])
+    const closeTab = (name: string) => {
+      const index = open.indexOf(name)
+      const rest = open.filter((f) => f !== name)
+      setOpen(rest)
+      if (tab === name) setTab(rest[index] ?? rest[index - 1] ?? '')
+    }
+    return (
+      <div style={{ display: 'grid', gap: '1rem', justifyItems: 'start' }}>
+        <Tabs {...args} defaultValue={undefined} value={tab} onValueChange={setTab}>
+          <TabList aria-label="Open files">
+            {open.map((name) => (
+              <Tab key={name} value={name} onClose={() => closeTab(name)}>
+                {name}
+              </Tab>
+            ))}
+          </TabList>
+          {open.map((name) => (
+            <TabPanel key={name} value={name}>
+              <Panel>{`Contents of ${name}.`}</Panel>
+            </TabPanel>
+          ))}
+        </Tabs>
+        {open.length < files.length && (
+          <Button
+            variant="outline"
+            size="small"
+            onClick={() => {
+              setOpen(files)
+              setTab(files[0])
+            }}
+          >
+            Reset tabs
+          </Button>
+        )}
+      </div>
+    )
+  },
+}
+
+// Every style and size with the close button, including a disabled tab
+export const ClosableAllVariants: Story = {
+  render: () => (
+    <div style={{ display: 'grid', gap: '1.5rem' }}>
+      {(['underline', 'contained', 'pill'] as TabsVariant[]).map((variant) =>
+        (['large', 'medium', 'small'] as TabsSize[]).map((size) => (
+          <div key={`${variant}-${size}`} style={{ display: 'flex', gap: '3rem', alignItems: 'center' }}>
+            <Tabs variant={variant} size={size} defaultValue="a">
+              <TabList aria-label={`${variant} ${size} closable`}>
+                <Tab value="a" icon={<Circle />} onClose={() => {}}>
+                  Tab Label
+                </Tab>
+                <Tab value="b" icon={<Circle />} onClose={() => {}}>
+                  Tab Label
+                </Tab>
+                <Tab value="c" icon={<Circle />} onClose={() => {}} disabled>
+                  Tab Label
+                </Tab>
+              </TabList>
+              <EmptyPanels />
+            </Tabs>
+            <span style={{ fontSize: 'var(--wiii-caption-size)', color: 'var(--wiii-text-default-secondary)' }}>
+              {variant} {size}
+            </span>
+          </div>
+        )),
+      )}
+    </div>
+  ),
+}
+
 // Each row: a selected tab, an unselected tab, a disabled tab, then the same as icon-only.
 export const AllVariants: Story = {
   render: () => (

@@ -77,6 +77,52 @@
   vector-effect: non-scaling-stroke;
 }
 
+/* The close button (Show Close Button in Figma): a 16px ×, 8px after the label,
+   in the tab's icon color, so it follows every style and state (On Brand on a
+   selected or hovered Pill, gray when disabled). Its clickable area reaches 4px
+   further on every side (24px), the minimum size WCAG asks for. */
+.close {
+  position: relative;
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: var(--wiii-size-160);
+  height: var(--wiii-size-160);
+  border-radius: var(--wiii-shape-corner-radius);
+  color: var(--tab-icon);
+}
+
+.close::before {
+  content: '';
+  position: absolute;
+  inset: calc(-1 * var(--wiii-space-horizontal-xs));
+}
+
+.close svg {
+  width: var(--wiii-size-160);
+  height: var(--wiii-size-160);
+  stroke-width: var(--wiii-text-border-width-normal);
+}
+
+.close svg * {
+  vector-effect: non-scaling-stroke;
+}
+
+/* Hovering the × itself: a faint square in its own color, like the Chip's × */
+.tab:not(:disabled) .close:hover {
+  background: color-mix(in srgb, currentColor 16%, transparent);
+}
+
+.tab:disabled .close {
+  pointer-events: none;
+}
+
+/* On Pill tabs the × is a circle, like the pill around it (Corner Radius/Circular) */
+.pill .close {
+  border-radius: var(--wiii-corner-radius-circular);
+}
+
 /* Icon-only tabs are square, with the icon centered */
 .iconOnly {
   width: var(--tab-height);
