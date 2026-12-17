@@ -8,11 +8,16 @@
 /* The panel (Option List). Its background is Surface/Default, so it follows
    the Surface mode of wherever it opens (Menu copies that mode onto the panel). */
 .panel {
+  /* Padding: top/bottom and sides. By default both follow Shape/Panel Padding
+     (Square: 0, Round and Circular: 8px). Menu uses 4px top/bottom instead,
+     and the spacing options below set all four sides to one value. */
+  --panel-padding-y: var(--wiii-shape-panel-padding);
+  --panel-padding-x: var(--wiii-shape-panel-padding);
+
   box-sizing: border-box;
   min-width: 10rem; /* 160px */
   overflow: hidden;
-  /* Square: items run edge to edge. Round and Circular: 8px around the edges (Shape/Panel Padding) */
-  padding: var(--wiii-shape-panel-padding);
+  padding: var(--panel-padding-y) var(--panel-padding-x);
   /* Never a pill: on Circular, panels use 16px corners (Shape/Corner Radius Panel) */
   border-radius: var(--wiii-shape-corner-radius-panel);
   background: var(--wiii-surface-default);
@@ -20,6 +25,27 @@
   box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.3);
   color: var(--wiii-text-default-primary);
   outline: none;
+}
+
+/* Spacing in Figma: pick any spacing with any size */
+.panel.spacingNone {
+  --panel-padding-y: 0px;
+  --panel-padding-x: 0px;
+}
+
+.panel.spacing4 {
+  --panel-padding-y: var(--wiii-space-vertical-xs);
+  --panel-padding-x: var(--wiii-space-horizontal-xs);
+}
+
+.panel.spacing8 {
+  --panel-padding-y: var(--wiii-space-vertical-s);
+  --panel-padding-x: var(--wiii-space-horizontal-s);
+}
+
+.panel.spacing16 {
+  --panel-padding-y: var(--wiii-space-vertical-l);
+  --panel-padding-x: var(--wiii-space-horizontal-l);
 }
 
 /* ----------------------------------------------------------------
@@ -104,6 +130,19 @@
   vector-effect: non-scaling-stroke;
 }
 
+/* Option Item Decoration, Type = Blank: an empty 16px space, so an item without
+   an icon lines its text up with the items that have one */
+.inset::before {
+  content: '';
+  flex-shrink: 0;
+  width: var(--wiii-size-160);
+}
+
+/* The check on a chosen item (Option Item Decoration, Type = Icon, icon/check), on the right */
+.check {
+  margin-left: auto;
+}
+
 /* Option Item Decoration, Type = Text (e.g. a keyboard shortcut) */
 .shortcut {
   flex-shrink: 0;
@@ -183,7 +222,7 @@
 
 .panel > .groupLabel:first-child,
 .panel > :first-child > .groupLabel:first-child {
-  padding-top: calc(var(--label-top) - var(--wiii-shape-panel-padding));
+  padding-top: max(0px, calc(var(--label-top) - var(--panel-padding-y)));
 }
 
 /* ----------------------------------------------------------------

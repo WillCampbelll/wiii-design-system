@@ -13,6 +13,15 @@ import styles from './Menu.module.css'
 
 export type MenuSize = 'large' | 'medium' | 'small'
 export type MenuAlign = 'start' | 'end'
+/** Padding inside the panel, matching Spacing in Figma */
+export type MenuSpacing = 'none' | '4px' | '8px' | '16px'
+
+const spacingClass: Record<MenuSpacing, string> = {
+  none: list.spacingNone,
+  '4px': list.spacing4,
+  '8px': list.spacing8,
+  '16px': list.spacing16,
+}
 
 // Size is set once on <Menu> and shared with the trigger and every item.
 // input says whether the person is using the keyboard or a mouse (see useInputType).
@@ -23,8 +32,9 @@ const MenuContext = createContext<{
   size: MenuSize
   input: InputType
   modes: LocalModes
+  panelClass: string
   registerTrigger: (element: HTMLElement | null) => void
-}>({ size: 'large', input: 'pointer', modes: {}, registerTrigger: () => {} })
+}>({ size: 'large', input: 'pointer', modes: {}, panelClass: '', registerTrigger: () => {} })
 
 // The panel is drawn at the end of the page (a "portal"), so it can float above everything.
 // That takes it out of any <Surface> or data-roundness area the trigger sits in, so the menu
@@ -84,18 +94,23 @@ export type MenuProps = Omit<ComponentPropsWithoutRef<typeof RadixMenu.Root>, 'c
   size?: MenuSize
   /** Line the panel up with the trigger's left or right edge. Matches Menu Position in Figma. */
   align?: MenuAlign
+  /** Padding inside the panel (Spacing in Figma), with any size. Leave it out for the default:
+   *  4px above and below, and Shape/Panel Padding at the sides (0 on Square, 8px on Round and Circular). */
+  spacing?: MenuSpacing
 }
 
-export function Menu({ trigger, children, size = 'large', align = 'start', onOpenChange, ...rest }: MenuProps) {
+export function Menu({ trigger, children, size = 'large', align = 'start', spacing, onOpenChange, ...rest }: MenuProps) {
   const [alignOffset, setAlignOffset] = useState(0)
   const input = useInputType()
   const { modes, read, registerTrigger } = useLocalModes()
+  // The panel's classes, shared with any submenus so they match
+  const panelClass = [list.panel, list[size], styles.panel, spacing && spacingClass[spacing]].filter(Boolean).join(' ')
 
   // Read the modes once the trigger is on the page (for menus that start open)…
   useLayoutEffect(read, [read])
 
   return (
-    <MenuContext.Provider value={{ size, input, modes, registerTrigger }}>
+    <MenuContext.Provider value={{ size, input, modes, panelClass, registerTrigger }}>
       <AlignOffsetContext.Provider value={setAlignOffset}>
         <RadixMenu.Root
           {...rest}
@@ -114,7 +129,7 @@ export function Menu({ trigger, children, size = 'large', align = 'start', onOpe
               data-surface={modes.surface}
               data-roundness={modes.roundness}
               data-input={input}
-              className={[list.panel, list[size], styles.panel].join(' ')}
+              className={panelClass}
             >
               {children}
             </RadixMenu.Content>
@@ -227,6 +242,9 @@ export function MenuComboButton({
 type ItemContentProps = {
   /** Icon on the left (Option Item Decoration, Type = Icon). */
   icon?: ReactNode
+  /** Leaves an icon-sized space on the left, so the text lines up with items that have icons
+   *  (Option Item Decoration, Type = Blank). */
+  inset?: boolean
   /** A smaller second line. Matches Line 2 in Figma. */
   description?: ReactNode
   children: ReactNode
@@ -259,6 +277,7 @@ export type MenuItemProps = Omit<ComponentPropsWithoutRef<typeof RadixMenu.Item>
 /** One action. Use onSelect to run it; the menu closes afterwards. */
 export function MenuItem({
   icon,
+  inset,
   description,
   children,
   variant = 'default',
@@ -270,7 +289,9 @@ export function MenuItem({
   return (
     <RadixMenu.Item
       {...rest}
-      className={[list.item, list[size], variant === 'danger' && list.danger, className].filter(Boolean).join(' ')}
+      className={[list.item, list[size], variant === 'danger' && list.danger, inset && !icon && list.inset, className]
+        .filter(Boolean)
+        .join(' ')}
     >
       <ItemContent icon={icon} description={description}>
         {children}
@@ -308,11 +329,14 @@ export type MenuSubProps = Omit<ComponentPropsWithoutRef<typeof RadixMenu.Sub>, 
   }
 
 /** An item that opens another menu to the side */
-export function MenuSub({ icon, description, children, items, disabled, ...rest }: MenuSubProps) {
-  const { size, input, modes } = useContext(MenuContext)
+export function MenuSub({ icon, inset, description, children, items, disabled, ...rest }: MenuSubProps) {
+  const { size, input, modes, panelClass } = useContext(MenuContext)
   return (
     <RadixMenu.Sub {...rest}>
-      <RadixMenu.SubTrigger disabled={disabled} className={[list.item, list[size]].join(' ')}>
+      <RadixMenu.SubTrigger
+        disabled={disabled}
+        className={[list.item, list[size], inset && !icon && list.inset].filter(Boolean).join(' ')}
+      >
         <ItemContent icon={icon} description={description}>
           {children}
         </ItemContent>
@@ -326,7 +350,7 @@ export function MenuSub({ icon, description, children, items, disabled, ...rest 
           data-surface={modes.surface}
           data-roundness={modes.roundness}
           data-input={input}
-          className={[list.panel, list[size], styles.panel].join(' ')}
+          className={panelClass}
         >
           {items}
         </RadixMenu.SubContent>

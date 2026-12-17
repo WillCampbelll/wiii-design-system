@@ -19,7 +19,8 @@ const meta: Meta<typeof Menu> = {
   title: 'Components/Menu',
   component: Menu,
   tags: ['autodocs'],
-  args: { size: 'large', align: 'start' },
+  args: { size: 'large', align: 'start', spacing: undefined },
+  argTypes: { spacing: { control: 'select', options: [undefined, 'none', '4px', '8px', '16px'] } },
   // Leave room below for the menu to open into
   decorators: [
     (Story) => (
@@ -96,6 +97,7 @@ export const SampleMenu: Story = {
   render: (args) => (
     <Menu {...args} trigger={<MenuIconButton aria-label="File actions" />}>
       <MenuSub
+        inset
         items={
           <>
             <MenuItem onSelect={fn()}>Preview</MenuItem>

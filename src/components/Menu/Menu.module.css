@@ -2,6 +2,12 @@
    Menu: the parts that aren't shared with Option List
 ---------------------------------------------------------------- */
 
+/* Menus have 4px above and below the items (the sides follow Shape/Panel Padding).
+   A spacing option on <Menu> replaces this. */
+.panel {
+  --panel-padding-y: var(--wiii-space-vertical-xs);
+}
+
 /* The gap between trigger and panel: attached on Square, floating 4px away
    on Round and Circular (Shape/Floating Offset). Radix marks which side
    of the trigger the panel opened on, so the gap goes on that side. */
