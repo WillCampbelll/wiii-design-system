@@ -1,75 +1,75 @@
-# React + TypeScript + Vite
+# WIII Design System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+WIII is a personal design system, designed in Figma and built as a React component library. Every color, size, radius and type style in the code comes from a Figma variable, and every coded component matches its Figma component property for property.
 
-Currently, two official plugins are available:
+- **Storybook:** _link coming soon_
+- **Figma file:** [WIII on Figma](https://www.figma.com/design/nLTB84OEykCTgWvhiVxRl3/WIII)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Designed and built by Will Campbell.
 
-## React Compiler
+## What's inside
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**16 components**, each with Storybook stories and documentation:
 
-## Expanding the ESLint configuration
+| | | | |
+|---|---|---|---|
+| Button | Card (incl. selectable tiles) | Checkbox | Chip |
+| Combobox (single + multi) | Dialog (standard + alert) | Menu | Multi-Select |
+| Option List | Radio | Select | Supporting Text |
+| Surface | Tabs | Text Input | Toggle |
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+**1,347 design tokens** in 12 collections, exported straight from Figma variables.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## How the tokens work
 
 ```
+Figma variables  →  tokens/*.tokens.json  →  Style Dictionary  →  src/styles/tokens.css
+```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+1. **Figma is the source of truth.** Variables are organized in tiers: Primitives (raw values), Neutrals Theme and Brand Theme, then the semantic Color collection, and finally component-level collections such as Chip Colors and Option List.
+2. **Export.** The variables are exported to W3C-format token files in `tokens/`, keeping every Figma mode.
+3. **Build.** `npm run tokens` runs Style Dictionary with a custom format (`sd/css-modes.js`) that turns each Figma mode into a CSS block keyed by a `data-` attribute. Pixel values become rem, and token references stay as `var()` references, so switching a theme only changes the few variables that need to change.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Modes work the same way they do in Figma:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+| Global (set on `<html>`) | Local (set on any element) |
+|---|---|
+| `data-theme`: light, dark | `data-surface`: on primary, secondary or tertiary backgrounds |
+| `data-neutral`: neutral, slate, gray, zinc, stone | `data-roundness`: small to xlarge |
+| `data-brand`: neutral, blue | `data-chip-color`: 10 colors |
+| `data-typescale`: light, base, strong | `data-chip-text`: sans, mono |
+| `data-shape`: square, round, circular | `data-option-list`: xsmall to large |
 
+Storybook's toolbar switches all the global modes, so every component can be checked in every combination.
+
+## Accessibility
+
+- Interactive components are built on [Radix](https://www.radix-ui.com/) primitives or follow the W3C ARIA patterns directly (the Combobox keeps focus in the text box and uses `aria-activedescendant`).
+- Text colors were checked against WCAG AA in every theme. Failing pairs were fixed in Figma first, then exported, for example a new Neutral 550 step for tertiary text and darker tint backgrounds for two chip colors.
+- Small close buttons get an invisible 24px hit area (WCAG 2.2 target size) without changing how they look.
+- Storybook runs axe checks on every story through the accessibility addon.
+
+## Tech stack
+
+React 19 · TypeScript · Vite · CSS Modules · Radix UI · Style Dictionary 5 · Storybook 10 · lucide-react icons · DM Sans and DM Mono
+
+## Run it locally
+
+```bash
+npm install
+npm run storybook    # component workshop at http://localhost:6006
+npm run tokens       # rebuild src/styles/tokens.css from tokens/
+npm run lint
+npm run build
+```
+
+## Project structure
+
+```
+tokens/              Token files exported from Figma (one per collection)
+sd.config.js         Style Dictionary setup
+sd/css-modes.js      Custom format: Figma modes → data-attribute CSS blocks
+src/styles/          Generated tokens.css and font imports
+src/components/      One folder per component: .tsx, .module.css, .stories.tsx
+.storybook/          Storybook config and the mode toolbar
 ```
