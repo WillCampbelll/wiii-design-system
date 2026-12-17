@@ -186,9 +186,8 @@
   padding-top: max(0px, calc(var(--label-top) - var(--panel-padding-y)));
 }
 
-/* "No matches": an item-sized row in gray, not clickable.
-   Text/Default/Secondary, since Tertiary is too light on the gray Filled list (4.34:1). */
+/* "No matches": an item-sized row in gray, not clickable. Text/Default/Tertiary, like Group Labels */
 .empty {
-  color: var(--wiii-text-default-secondary);
+  color: var(--wiii-text-default-tertiary);
   cursor: default;
 }

@@ -1307,6 +1307,25 @@
           "$type": "color",
           "$value": "#6B7280"
         },
+        "550": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:4:2",
+              "description": "Between 500 and 600: Light-mode Text/Default/Tertiary reaches 4.5:1 on the 100 gray surfaces.",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-12-17T21:00:00.000Z",
+              "lastSyncedValue": {
+                "Value": {
+                  "literal": "#676F7D"
+                }
+              },
+              "primaryMode": "Value",
+              "variableId": "VariableID:1736:137963"
+            }
+          },
+          "$type": "color",
+          "$value": "#676F7D"
+        },
         "600": {
           "$extensions": {
             "figma-console-mcp": {
@@ -2106,6 +2125,25 @@
           },
           "$type": "color",
           "$value": "#737373"
+        },
+        "550": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:4:2",
+              "description": "Between 500 and 600: Light-mode Text/Default/Tertiary reaches 4.5:1 on the 100 gray surfaces.",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-12-17T21:00:00.000Z",
+              "lastSyncedValue": {
+                "Value": {
+                  "literal": "#6F6F6F"
+                }
+              },
+              "primaryMode": "Value",
+              "variableId": "VariableID:1736:137961"
+            }
+          },
+          "$type": "color",
+          "$value": "#6F6F6F"
         },
         "600": {
           "$extensions": {
@@ -3507,6 +3545,25 @@
           "$type": "color",
           "$value": "#64748B"
         },
+        "550": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:4:2",
+              "description": "Between 500 and 600: Light-mode Text/Default/Tertiary reaches 4.5:1 on the 100 gray surfaces.",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-12-17T21:00:00.000Z",
+              "lastSyncedValue": {
+                "Value": {
+                  "literal": "#607087"
+                }
+              },
+              "primaryMode": "Value",
+              "variableId": "VariableID:1736:137962"
+            }
+          },
+          "$type": "color",
+          "$value": "#607087"
+        },
         "600": {
           "$extensions": {
             "figma-console-mcp": {
@@ -3706,6 +3763,25 @@
           },
           "$type": "color",
           "$value": "#78716C"
+        },
+        "550": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:4:2",
+              "description": "Between 500 and 600: Light-mode Text/Default/Tertiary reaches 4.5:1 on the 100 gray surfaces.",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-12-17T21:00:00.000Z",
+              "lastSyncedValue": {
+                "Value": {
+                  "literal": "#746E69"
+                }
+              },
+              "primaryMode": "Value",
+              "variableId": "VariableID:1736:137965"
+            }
+          },
+          "$type": "color",
+          "$value": "#746E69"
         },
         "600": {
           "$extensions": {
@@ -4506,6 +4582,25 @@
           },
           "$type": "color",
           "$value": "#71717A"
+        },
+        "550": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:4:2",
+              "description": "Between 500 and 600: Light-mode Text/Default/Tertiary reaches 4.5:1 on the 100 gray surfaces.",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-12-17T21:00:00.000Z",
+              "lastSyncedValue": {
+                "Value": {
+                  "literal": "#6D6D76"
+                }
+              },
+              "primaryMode": "Value",
+              "variableId": "VariableID:1736:137964"
+            }
+          },
+          "$type": "color",
+          "$value": "#6D6D76"
         },
         "600": {
           "$extensions": {

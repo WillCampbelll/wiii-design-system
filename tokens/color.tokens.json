@@ -3044,13 +3044,13 @@
             "figma-console-mcp": {
               "collectionId": "VariableCollectionId:53:8",
               "figmaResolvedType": "COLOR",
-              "lastSyncedAt": "2026-10-21T19:32:19.608Z",
+              "lastSyncedAt": "2026-12-17T21:00:00.000Z",
               "lastSyncedValue": {
                 "Dark": {
                   "reference": "{neutrals-theme.Neutrals Theme.400}"
                 },
                 "Light": {
-                  "reference": "{neutrals-theme.Neutrals Theme.500}"
+                  "reference": "{neutrals-theme.Neutrals Theme.550}"
                 }
               },
               "modes": {
@@ -3064,7 +3064,7 @@
             }
           },
           "$type": "color",
-          "$value": "{neutrals-theme.Neutrals Theme.500}"
+          "$value": "{neutrals-theme.Neutrals Theme.550}"
         }
       },
       "Disabled": {

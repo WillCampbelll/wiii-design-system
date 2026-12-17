@@ -260,6 +260,48 @@
         "$type": "color",
         "$value": "{primitives.Colors.Neutral.500}"
       },
+      "550": {
+        "$extensions": {
+          "figma-console-mcp": {
+            "collectionId": "VariableCollectionId:59:50",
+            "description": "Light-mode Text/Default/Tertiary. A little darker than 500, so it reaches 4.5:1 on the 100 gray surfaces in every theme.",
+            "figmaResolvedType": "COLOR",
+            "lastSyncedAt": "2026-12-17T21:00:00.000Z",
+            "lastSyncedValue": {
+              "Gray": {
+                "reference": "{primitives.Colors.Gray.550}"
+              },
+              "Neutral": {
+                "reference": "{primitives.Colors.Neutral.550}"
+              },
+              "Slate": {
+                "reference": "{primitives.Colors.Slate.550}"
+              },
+              "Stone": {
+                "reference": "{primitives.Colors.Stone.550}"
+              },
+              "Zinc": {
+                "reference": "{primitives.Colors.Zinc.550}"
+              }
+            },
+            "modes": {
+              "Gray": "{primitives.Colors.Gray.550}",
+              "Slate": "{primitives.Colors.Slate.550}",
+              "Stone": "{primitives.Colors.Stone.550}",
+              "Zinc": "{primitives.Colors.Zinc.550}"
+            },
+            "primaryMode": "Neutral",
+            "scopes": [
+              "ALL_FILLS",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "variableId": "VariableID:1736:137966"
+          }
+        },
+        "$type": "color",
+        "$value": "{primitives.Colors.Neutral.550}"
+      },
       "600": {
         "$extensions": {
           "figma-console-mcp": {

@@ -143,7 +143,7 @@
   --wiii-text-default-inverted: var(--wiii-neutrals-theme-50);
   --wiii-text-default-primary: var(--wiii-neutrals-theme-900);
   --wiii-text-default-secondary: var(--wiii-neutrals-theme-700);
-  --wiii-text-default-tertiary: var(--wiii-neutrals-theme-500);
+  --wiii-text-default-tertiary: var(--wiii-neutrals-theme-550);
   --wiii-text-disabled-default: var(--wiii-neutrals-theme-400);
   --wiii-text-disabled-on-disabled: var(--wiii-neutrals-theme-400);
   --wiii-text-static-black: var(--wiii-neutrals-theme-900);
@@ -188,6 +188,7 @@
   --wiii-neutrals-theme-300: var(--wiii-colors-neutral-300);
   --wiii-neutrals-theme-400: var(--wiii-colors-neutral-400);
   --wiii-neutrals-theme-500: var(--wiii-colors-neutral-500);
+  --wiii-neutrals-theme-550: var(--wiii-colors-neutral-550);
   --wiii-neutrals-theme-600: var(--wiii-colors-neutral-600);
   --wiii-neutrals-theme-700: var(--wiii-colors-neutral-700);
   --wiii-neutrals-theme-800: var(--wiii-colors-neutral-800);
@@ -267,6 +268,7 @@
   --wiii-colors-gray-300: #d1d5db;
   --wiii-colors-gray-400: #9ca3af;
   --wiii-colors-gray-500: #6b7280;
+  --wiii-colors-gray-550: #676f7d;
   --wiii-colors-gray-600: #4b5563;
   --wiii-colors-gray-700: #374151;
   --wiii-colors-gray-800: #1f2937;
@@ -311,6 +313,7 @@
   --wiii-colors-neutral-300: #d4d4d4;
   --wiii-colors-neutral-400: #a3a3a3;
   --wiii-colors-neutral-500: #737373;
+  --wiii-colors-neutral-550: #6f6f6f;
   --wiii-colors-neutral-600: #525252;
   --wiii-colors-neutral-700: #404040;
   --wiii-colors-neutral-800: #262626;
@@ -388,6 +391,7 @@
   --wiii-colors-slate-300: #cbd5e1;
   --wiii-colors-slate-400: #94a3b8;
   --wiii-colors-slate-500: #64748b;
+  --wiii-colors-slate-550: #607087;
   --wiii-colors-slate-600: #475569;
   --wiii-colors-slate-700: #334155;
   --wiii-colors-slate-800: #1e293b;
@@ -399,6 +403,7 @@
   --wiii-colors-stone-300: #d6d3d1;
   --wiii-colors-stone-400: #a8a29e;
   --wiii-colors-stone-500: #78716c;
+  --wiii-colors-stone-550: #746e69;
   --wiii-colors-stone-600: #57534e;
   --wiii-colors-stone-700: #44403c;
   --wiii-colors-stone-800: #292524;
@@ -443,6 +448,7 @@
   --wiii-colors-zinc-300: #d4d4d8;
   --wiii-colors-zinc-400: #a1a1aa;
   --wiii-colors-zinc-500: #71717a;
+  --wiii-colors-zinc-550: #6d6d76;
   --wiii-colors-zinc-600: #52525b;
   --wiii-colors-zinc-700: #3f3f46;
   --wiii-colors-zinc-800: #27272a;
@@ -969,7 +975,7 @@
   --wiii-text-default-inverted: var(--wiii-neutrals-theme-50);
   --wiii-text-default-primary: var(--wiii-neutrals-theme-900);
   --wiii-text-default-secondary: var(--wiii-neutrals-theme-700);
-  --wiii-text-default-tertiary: var(--wiii-neutrals-theme-500);
+  --wiii-text-default-tertiary: var(--wiii-neutrals-theme-550);
   --wiii-text-disabled-default: var(--wiii-neutrals-theme-400);
   --wiii-text-disabled-on-disabled: var(--wiii-neutrals-theme-400);
   --wiii-text-static-black: var(--wiii-neutrals-theme-900);
@@ -1152,6 +1158,7 @@
   --wiii-neutrals-theme-300: var(--wiii-colors-neutral-300);
   --wiii-neutrals-theme-400: var(--wiii-colors-neutral-400);
   --wiii-neutrals-theme-500: var(--wiii-colors-neutral-500);
+  --wiii-neutrals-theme-550: var(--wiii-colors-neutral-550);
   --wiii-neutrals-theme-600: var(--wiii-colors-neutral-600);
   --wiii-neutrals-theme-700: var(--wiii-colors-neutral-700);
   --wiii-neutrals-theme-800: var(--wiii-colors-neutral-800);
@@ -1168,6 +1175,7 @@
   --wiii-neutrals-theme-300: var(--wiii-colors-gray-300);
   --wiii-neutrals-theme-400: var(--wiii-colors-gray-400);
   --wiii-neutrals-theme-500: var(--wiii-colors-gray-500);
+  --wiii-neutrals-theme-550: var(--wiii-colors-gray-550);
   --wiii-neutrals-theme-600: var(--wiii-colors-gray-600);
   --wiii-neutrals-theme-700: var(--wiii-colors-gray-700);
   --wiii-neutrals-theme-800: var(--wiii-colors-gray-800);
@@ -1184,6 +1192,7 @@
   --wiii-neutrals-theme-300: var(--wiii-colors-slate-300);
   --wiii-neutrals-theme-400: var(--wiii-colors-slate-400);
   --wiii-neutrals-theme-500: var(--wiii-colors-slate-500);
+  --wiii-neutrals-theme-550: var(--wiii-colors-slate-550);
   --wiii-neutrals-theme-600: var(--wiii-colors-slate-600);
   --wiii-neutrals-theme-700: var(--wiii-colors-slate-700);
   --wiii-neutrals-theme-800: var(--wiii-colors-slate-800);
@@ -1200,6 +1209,7 @@
   --wiii-neutrals-theme-300: var(--wiii-colors-stone-300);
   --wiii-neutrals-theme-400: var(--wiii-colors-stone-400);
   --wiii-neutrals-theme-500: var(--wiii-colors-stone-500);
+  --wiii-neutrals-theme-550: var(--wiii-colors-stone-550);
   --wiii-neutrals-theme-600: var(--wiii-colors-stone-600);
   --wiii-neutrals-theme-700: var(--wiii-colors-stone-700);
   --wiii-neutrals-theme-800: var(--wiii-colors-stone-800);
@@ -1216,6 +1226,7 @@
   --wiii-neutrals-theme-300: var(--wiii-colors-zinc-300);
   --wiii-neutrals-theme-400: var(--wiii-colors-zinc-400);
   --wiii-neutrals-theme-500: var(--wiii-colors-zinc-500);
+  --wiii-neutrals-theme-550: var(--wiii-colors-zinc-550);
   --wiii-neutrals-theme-600: var(--wiii-colors-zinc-600);
   --wiii-neutrals-theme-700: var(--wiii-colors-zinc-700);
   --wiii-neutrals-theme-800: var(--wiii-colors-zinc-800);
