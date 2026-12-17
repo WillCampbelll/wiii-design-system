@@ -65,6 +65,7 @@
   --wiii-background-default-secondary-hover: var(--wiii-neutrals-theme-300);
   --wiii-background-default-tertiary: var(--wiii-neutrals-theme-200);
   --wiii-background-default-tertiary-hover: var(--wiii-neutrals-theme-400);
+  --wiii-background-default-overlay: rgba(0, 0, 0, 0.4);
   --wiii-background-disabled-default: var(--wiii-neutrals-theme-300);
   --wiii-background-success-primary: var(--wiii-colors-green-500);
   --wiii-background-success-primary-hover: var(--wiii-colors-green-600);
@@ -890,6 +891,7 @@
   --wiii-background-default-secondary-hover: var(--wiii-neutrals-theme-300);
   --wiii-background-default-tertiary: var(--wiii-neutrals-theme-200);
   --wiii-background-default-tertiary-hover: var(--wiii-neutrals-theme-400);
+  --wiii-background-default-overlay: rgba(0, 0, 0, 0.4);
   --wiii-background-disabled-default: var(--wiii-neutrals-theme-300);
   --wiii-background-success-primary: var(--wiii-colors-green-500);
   --wiii-background-success-primary-hover: var(--wiii-colors-green-600);
@@ -1008,6 +1010,7 @@
   --wiii-background-default-secondary-hover: var(--wiii-neutrals-theme-600);
   --wiii-background-default-tertiary: var(--wiii-neutrals-theme-700);
   --wiii-background-default-tertiary-hover: var(--wiii-neutrals-theme-600);
+  --wiii-background-default-overlay: #00000099;
   --wiii-background-disabled-default: var(--wiii-neutrals-theme-700);
   --wiii-background-success-primary: var(--wiii-colors-green-500);
   --wiii-background-success-primary-hover: var(--wiii-colors-green-600);

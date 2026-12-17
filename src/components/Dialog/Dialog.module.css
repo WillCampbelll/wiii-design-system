@@ -1,0 +1,159 @@
+/* ----------------------------------------------------------------
+   Dialog: the overlay and the panel. Matches the Dialog component
+   set in Figma (Type = Standard / Alert, Size = Small / Medium / Large).
+---------------------------------------------------------------- */
+
+/* The dimmed layer over the whole page. Background/Default/Overlay:
+   black at 40% in Light mode, 60% in Dark. */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--wiii-background-default-overlay);
+}
+
+/* The panel, centered on screen. Never wider or taller than the screen
+   (16px clear on every side); past that, the body scrolls. */
+.dialog {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  width: min(var(--dialog-width), calc(100vw - 2 * var(--wiii-space-horizontal-l)));
+  max-height: calc(100vh - 2 * var(--wiii-space-horizontal-l));
+  overflow: hidden;
+  transform: translate(-50%, -50%);
+  border-radius: var(--wiii-shape-corner-radius-panel);
+  background: var(--wiii-background-default-primary);
+  /* Figma effect style "Shadows/Dialog" (effect styles aren't variables, so it's written here) */
+  box-shadow: 0 12px 32px -8px rgb(0 0 0 / 0.3);
+  color: var(--wiii-text-default-primary);
+  outline: none;
+}
+
+/* Sizes: the panel's width (Size in Figma). No Size tokens this large, so they're written in rem. */
+.small {
+  --dialog-width: 25rem; /* 400px */
+}
+
+.medium {
+  --dialog-width: 35rem; /* 560px */
+}
+
+.large {
+  --dialog-width: 45rem; /* 720px */
+}
+
+/* ----------------------------------------------------------------
+   Header: the title, and the × on Standard
+---------------------------------------------------------------- */
+.header {
+  display: flex;
+  align-items: center;
+  gap: var(--wiii-space-horizontal-m);
+  padding: var(--wiii-space-horizontal-xxl) var(--wiii-space-horizontal-xxl) 0;
+}
+
+/* With the ×, 16px on the right instead of 24px, so the 32px button sits in the corner */
+.withClose {
+  padding-right: var(--wiii-space-horizontal-l);
+}
+
+/* Title Md */
+.title {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  font-family: var(--wiii-title-md-font), sans-serif;
+  font-size: var(--wiii-title-md-size);
+  font-weight: var(--wiii-title-md-weight);
+  line-height: var(--wiii-title-md-line-height);
+}
+
+/* ----------------------------------------------------------------
+   Body: the description, then the Content slot. 8px below the title,
+   16px between its parts, and it scrolls if the screen is too short.
+---------------------------------------------------------------- */
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--wiii-space-horizontal-l);
+  min-height: 0;
+  overflow-y: auto;
+  padding: var(--wiii-space-horizontal-s) var(--wiii-space-horizontal-xxl) var(--wiii-space-horizontal-xxl);
+}
+
+/* Body, Text/Default/Secondary */
+.description {
+  margin: 0;
+  color: var(--wiii-text-default-secondary);
+  font-family: var(--wiii-body-font), sans-serif;
+  font-size: var(--wiii-body-size);
+  font-weight: var(--wiii-body-weight);
+  line-height: var(--wiii-body-line-height);
+}
+
+/* ----------------------------------------------------------------
+   Footer: the buttons, on the right, 8px apart
+---------------------------------------------------------------- */
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--wiii-space-horizontal-s);
+  padding: 0 var(--wiii-space-horizontal-xxl) var(--wiii-space-horizontal-xxl);
+}
+
+/* ----------------------------------------------------------------
+   Opening and closing: a quick fade, and the panel rises 8px.
+   (Radix waits for the closing animation before removing the dialog.)
+---------------------------------------------------------------- */
+.overlay[data-state='open'] {
+  animation: fade-in 150ms ease-out;
+}
+
+.overlay[data-state='closed'] {
+  animation: fade-out 100ms ease-in;
+}
+
+.dialog[data-state='open'] {
+  animation: dialog-in 150ms ease-out;
+}
+
+.dialog[data-state='closed'] {
+  animation: dialog-out 100ms ease-in;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, calc(-50% + var(--wiii-space-vertical-s)));
+  }
+}
+
+@keyframes dialog-out {
+  to {
+    opacity: 0;
+    transform: translate(-50%, calc(-50% + var(--wiii-space-vertical-s)));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .overlay[data-state],
+  .dialog[data-state] {
+    animation: none;
+  }
+}

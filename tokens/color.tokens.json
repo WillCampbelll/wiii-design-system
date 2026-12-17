@@ -622,6 +622,35 @@
           },
           "$type": "color",
           "$value": "{neutrals-theme.Neutrals Theme.400}"
+        },
+        "Overlay": {
+          "$extensions": {
+            "figma-console-mcp": {
+              "collectionId": "VariableCollectionId:53:8",
+              "description": "The dimmed layer behind a Dialog. Black at 40% (Light) and 60% (Dark).",
+              "figmaResolvedType": "COLOR",
+              "lastSyncedAt": "2026-12-17T19:15:57.000Z",
+              "lastSyncedValue": {
+                "Dark": {
+                  "literal": "#00000099"
+                },
+                "Light": {
+                  "literal": "#00000066"
+                }
+              },
+              "modes": {
+                "Dark": "#00000099"
+              },
+              "primaryMode": "Light",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ],
+              "variableId": "VariableID:1734:129572"
+            }
+          },
+          "$type": "color",
+          "$value": "#00000066"
         }
       },
       "Disabled": {
