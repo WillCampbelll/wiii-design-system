@@ -2,7 +2,7 @@
 
 WIII is a personal design system, designed in Figma and built as a React component library. Every color, size, radius and type style in the code comes from a Figma variable, and every coded component matches its Figma component property for property.
 
-- **Storybook:** _link coming soon_
+- **Storybook:** [wiii-design-system.vercel.app](https://wiii-design-system.vercel.app)
 - **Figma file:** [WIII on Figma](https://www.figma.com/design/nLTB84OEykCTgWvhiVxRl3/WIII)
 
 Designed and built by Will Campbell.
