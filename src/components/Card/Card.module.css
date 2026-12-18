@@ -7,7 +7,8 @@
     box-sizing: border-box;
     background: var(--card-bg);
     border: var(--wiii-border-width-normal) solid var(--card-border, transparent);
-    border-radius: var(--wiii-shape-corner-radius);
+    /* Corner Radius Panel: the Shape radius, but stops at 16px on Circular (like Menu, Select lists and Dialog) */
+    border-radius: var(--wiii-shape-corner-radius-panel);
     color: var(--wiii-text-default-primary);
   }
   
