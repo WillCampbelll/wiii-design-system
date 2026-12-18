@@ -69,7 +69,7 @@ export function TabList({ className, ...rest }: TabListProps) {
    <Tab>: one tab. Its value matches the <TabPanel> it shows.
 ---------------------------------------------------------------- */
 type BaseTabProps = Omit<ComponentPropsWithoutRef<typeof RadixTabs.Trigger>, 'children'> & {
-  /** Icon before the label, e.g. <User /> from lucide-react. Matches Show Icon + Icon in Figma. */
+  /** Icon before the label, e.g. `<User />` from lucide-react. Matches Show Icon + Icon in Figma. */
   icon?: ReactNode
 }
 

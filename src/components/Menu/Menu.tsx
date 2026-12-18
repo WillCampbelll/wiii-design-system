@@ -44,7 +44,7 @@ const AlignOffsetContext = createContext<(offset: number) => void>(() => {})
    <Menu>: the trigger plus the panel
 ---------------------------------------------------------------- */
 export type MenuProps = Omit<ComponentPropsWithoutRef<typeof RadixMenu.Root>, 'children'> & {
-  /** The button that opens the menu: <MenuButton>, <MenuIconButton> or <MenuComboButton>. */
+  /** The button that opens the menu: `<MenuButton>`, `<MenuIconButton>` or `<MenuComboButton>`. */
   trigger: ReactNode
   /** The menu's contents: items, groups, dividers, submenus. */
   children: ReactNode

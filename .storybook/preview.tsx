@@ -126,6 +126,12 @@ const preview: Preview = {
   ],
 
   parameters: {
+    options: {
+      // Sidebar order: the welcome page, then foundations, then components (A to Z)
+      storySort: {
+        order: ['Introduction', 'Foundations', 'Components'],
+      },
+    },
     controls: {
       matchers: {
         color: /(background|color)$/i,

@@ -9,6 +9,18 @@ const config: StorybookConfig = {
     "@storybook/addon-a11y",
     "@storybook/addon-docs"
   ],
-  "framework": "@storybook/react-vite"
+  "framework": "@storybook/react-vite",
+  // Read prop types with the TypeScript compiler, so union props like
+  // variant="primary" | "outline" list their options instead of "unknown"
+  "typescript": {
+    "reactDocgen": "react-docgen-typescript",
+    "reactDocgenTypescriptOptions": {
+      "tsconfigPath": "./tsconfig.app.json",
+      "shouldExtractLiteralValuesFromEnum": true,
+      "shouldRemoveUndefinedFromOptional": true,
+      // Leave out the dozens of props every <button>/<input> inherits from React's HTML types
+      "propFilter": (prop) => (prop.parent ? !/node_modules/.test(prop.parent.fileName) : true)
+    }
+  }
 };
 export default config;

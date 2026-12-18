@@ -20,7 +20,7 @@ type BaseProps = Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'children'> & {
   variant?: ButtonVariant
   /** Height and padding. Matches the Size property in Figma. */
   size?: ButtonSize
-  /** Icon before the label, e.g. <Plus /> from lucide-react */
+  /** Icon before the label, e.g. `<Plus />` from lucide-react */
   iconLeft?: ReactNode
   /** Icon after the label */
   iconRight?: ReactNode

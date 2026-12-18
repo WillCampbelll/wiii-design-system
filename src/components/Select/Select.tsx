@@ -22,7 +22,7 @@ export type SelectSize = 'xlarge' | 'large' | 'medium' | 'small'
 const itemSize = { xlarge: 'large', large: 'large', medium: 'medium', small: 'small' } as const
 
 type BaseProps = Omit<ComponentPropsWithoutRef<typeof RadixSelect.Root>, 'children' | 'dir'> & {
-  /** The options: <SelectItem>, <SelectGroup> and <SelectDivider>. */
+  /** The options: `<SelectItem>`, `<SelectGroup>` and `<SelectDivider>`. */
   children: ReactNode
   /** Shown until something is chosen. Matches Placeholder text in Figma. */
   placeholder?: ReactNode

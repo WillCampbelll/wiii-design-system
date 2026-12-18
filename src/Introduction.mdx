@@ -1,0 +1,45 @@
+import { Meta } from '@storybook/addon-docs/blocks'
+
+<Meta title="Introduction" />
+
+# WIII Design System
+
+WIII is a personal design system, designed in Figma and built as a React component library. Every color, size, radius and type style in these components comes from a Figma variable, and each component's props mirror its Figma component properties.
+
+[Figma file](https://www.figma.com/design/nLTB84OEykCTgWvhiVxRl3/WIII) · [Source on GitHub](https://github.com/WillCampbelll/wiii-design-system)
+
+Designed and built by Will Campbell.
+
+## Exploring the components
+
+Pick a component in the sidebar. Each one has a **Docs** page with every variant, and stories you can change live with the **Controls** panel.
+
+The toolbar above the preview switches the same modes as the Figma file, and every component responds:
+
+<table>
+  <thead>
+    <tr><th>Toolbar</th><th>Options</th><th>What it changes</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Theme</td><td>Light, Dark</td><td>Color mode</td></tr>
+    <tr><td>Neutrals</td><td>Neutral, Slate, Gray, Zinc, Stone</td><td>The gray palette</td></tr>
+    <tr><td>Brand</td><td>Neutral, Blue</td><td>The accent color</td></tr>
+    <tr><td>Typescale</td><td>Light, Base, Strong</td><td>Type weight and stroke width</td></tr>
+    <tr><td>Shape</td><td>Square, Round, Circular</td><td>Corner style</td></tr>
+    <tr><td>Roundness</td><td>Small to XLarge</td><td>How round corners are, on Round</td></tr>
+    <tr><td>Background</td><td>Primary, Secondary, Tertiary</td><td>The page color, with matching surface colors</td></tr>
+  </tbody>
+</table>
+
+The **Accessibility** tab under each story runs an axe check on it.
+
+## What's inside
+
+- **Foundations:** Surface (backgrounds that set the colors of everything inside them) and Option List (the shared rows behind Menu, Select and Combobox).
+- **Components:** Button, Card, Checkbox, Chip, Combobox, Dialog, Menu, Multi-Select, Radio, Select, Supporting Text, Tabs, Text Input and Toggle.
+
+## How it's built
+
+Figma variables are exported to token files, then Style Dictionary turns them into CSS custom properties. Each Figma mode becomes a CSS block keyed by a `data-` attribute (for example `data-theme="dark"` or `data-shape="round"`), so switching modes in code works the same way it does in Figma. Components use CSS Modules that only reference those tokens, and interactive pieces are built on Radix primitives or follow the W3C ARIA patterns.
+
+React 19 · TypeScript · Vite · CSS Modules · Radix UI · Style Dictionary · Storybook

@@ -24,7 +24,7 @@ type SharedProps = {
   description?: ReactNode
   /** Width: Small 400px, Medium 560px, Large 720px (never wider than the screen). Matches Size in Figma. */
   size?: DialogSize
-  /** What opens the dialog, e.g. <Button>Rename</Button>. Leave it out to open the dialog with open/onOpenChange instead. */
+  /** What opens the dialog, e.g. `<Button>Rename</Button>`. Leave it out to open the dialog with open/onOpenChange instead. */
   trigger?: ReactNode
   open?: boolean
   defaultOpen?: boolean
@@ -38,7 +38,7 @@ type SharedProps = {
 export type DialogProps = SharedProps & {
   /** Anything below the description, like form fields. Matches the Content slot in Figma. */
   children?: ReactNode
-  /** The buttons at the bottom, on the right. Wrap Cancel in <DialogClose> so it closes the dialog.
+  /** The buttons at the bottom, on the right. Wrap Cancel in `<DialogClose>` so it closes the dialog.
    *  Leave it out for no footer (Show Footer = No in Figma). */
   footer?: ReactNode
   /** What screen readers announce for the ×. */
@@ -88,7 +88,7 @@ export function Dialog({
   )
 }
 
-/** Closes the dialog when its child is clicked, e.g. <DialogClose asChild><Button>Cancel</Button></DialogClose> */
+/** Closes the dialog when its child is clicked, e.g. `<DialogClose asChild><Button>Cancel</Button></DialogClose>` */
 export function DialogClose(props: ComponentPropsWithoutRef<typeof RadixDialog.Close>) {
   return <RadixDialog.Close {...props} />
 }

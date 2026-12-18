@@ -10,7 +10,7 @@ type SurfaceElement = 'div' | 'section' | 'main' | 'aside' | 'header' | 'footer'
 export type SurfaceProps = HTMLAttributes<HTMLElement> & {
   /** Which background to paint: Background/Default/Primary, Secondary or Tertiary. */
   level?: SurfaceLevel
-  /** The HTML element to render. Defaults to a <div>. */
+  /** The HTML element to render. Defaults to a `<div>`. */
   as?: SurfaceElement
 }
 

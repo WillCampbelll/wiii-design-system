@@ -30,7 +30,7 @@ export type ChipProps = Omit<HTMLAttributes<HTMLSpanElement>, 'color'> & {
   /** Corner shape. Matches the Shape mode set on the chip in Figma.
    *  'inherit' follows the Shape mode around the chip instead (used inside Multi-Select's field). */
   shape?: 'square' | 'round' | 'circular' | 'inherit'
-  /** Icon before the text, e.g. <Tag /> from lucide-react */
+  /** Icon before the text, e.g. `<Tag />` from lucide-react */
   icon?: ReactNode
   /** Shows the dismiss (X) button, and runs when it's clicked */
   onDismiss?: () => void

@@ -34,7 +34,7 @@ const MultiSelectContext = createContext<{
 const defaultFormatCount = (count: number) => `${count} ${count === 1 ? 'Item' : 'Items'}`
 
 type BaseProps = Omit<ComponentPropsWithoutRef<typeof RadixMenu.Root>, 'children' | 'dir'> & {
-  /** The options: <MultiSelectItem>, <MultiSelectGroup> and <MultiSelectDivider>. */
+  /** The options: `<MultiSelectItem>`, `<MultiSelectGroup>` and `<MultiSelectDivider>`. */
   children: ReactNode
   /** The chosen values, if you keep track of them yourself. Use with onValueChange. */
   value?: string[]
